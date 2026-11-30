@@ -20,9 +20,23 @@ Three tasks, each building on the previous:
 - Parse once and persist; don't re-parse per question.
 - Stack: Python preferred (deviation must be justified in `DECISIONS.md`).
 
-## Required commands (to be created — keep this list in sync)
+## Commands
 
-From a fresh clone, the README must give one command each for: parse `data/`, ask a question, run the task on one solicitation + produce PDF, run evals, start the UI (with its URL). Update this section with the real commands once they exist.
+```bash
+source .venv/bin/activate              # Python 3.12; deps in requirements.txt; OCR needs system `tesseract-ocr`
+python -m qr parse                     # data/ -> parsed/chunks.jsonl + parsed/parse_report.{json,md} (~2 min, 6 workers)
+python -m qr parse --only FA460026Q0077 --no-verify   # one solicitation, skip OCR spot check
+pytest -q tests/test_parse.py          # parse regression checks (hand-verified facts); single test: -k bom
+```
+
+Still to add (README must give one command each): ask a question, run the task + PDF, run evals, start the UI.
+
+## Architecture
+
+- `qr/cli.py` is the single entry point (`python -m qr <cmd>`); UI and evals must call the same functions it calls.
+- `qr/parse/`: one parser per type (`pdf.py`, `docx_parser.py`, `xlsx_parser.py`, `notice.py`) producing `Chunk`s (`model.py`); `run.py` fans out files over a process pool and writes chunks + report. Chunk ids are stable hashes of solicitation/file/location/position — evals depend on that.
+- Chunk = `{solicitation, file (relative to solicitation folder), kind: text|table|table_row|form_field|notice_field, text, location {page|sheet+cells|section|table+row|paragraphs|json_path}, method: text_layer|ocr|acroform|docx|openpyxl|json, meta}`. Table rows are rendered "Heading: value | ..." so values stay attached to headings.
+- PDF quality logic: OCR when text layer < 50 chars; re-OCR text-layer pages that look like gibberish (common-word ratio + no-vowel ratio) and keep OCR only if it reads better; OCR spot check of 2 text-layer pages per file. `OMP_THREAD_LIMIT=1` is set because tesseract threads × workers oversubscribed the CPU (3× slower).
 
 ## Evals requirements (shape the code around these)
 

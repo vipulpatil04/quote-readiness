@@ -13,3 +13,12 @@ Decisions:
 - Thinking models are impractical per agent step on this CPU; no Ollama-only flags in code (keeps any OpenAI-compatible server swappable).
 - TODO: Ollama default context is 4096 tokens -> must raise (OLLAMA_CONTEXT_LENGTH / num_ctx) for agent prompts; measure RAM at 8k/16k.
 - Survey (bench/file_survey.txt): 2 PDFs need OCR (36C24526Q0502/2015-4265.pdf all 11 pages; FA460026Q0077 combined synopsis 25 of 29 pages), plus single scanned pages in 36C25626Q1283 BAA p7 and Brand Name Justification p1. Teleradiology cost worksheet has 5 hidden columns and a hidden sheet "List".
+
+## 2026-11-30 parser v1 (python -m qr parse)
+- 41 files (33 attachments + 8 notices) -> 2080 chunks; 37 good / 4 partial / 0 poor / 0 failed; all checksums match.
+- Time: 358 s first run -> 126 s after OMP_THREAD_LIMIT=1 + 6 workers (tesseract threads oversubscribed 8 cores). Peak RSS ~0.4 GB.
+- Caught by checks, then fixed:
+  1. Brand Name Justification.pdf p.2: font with +3 shifted encoding ("'XH WR WKH" = "Due to the"). Garble check (common-word ratio 0.074) missed it because
+     English header lines lifted the ratio; OCR spot check flagged 30% word overlap. Added no-vowel-token ratio (0.275) -> page re-read by OCR (conf 94.5).
+  2. Price Sheet xlsx: merged title row 4 chosen as header (every column = "Period: Option Base..."). Header detection now counts distinct values -> row 5 (CLIN/Title/...).
+- Known gaps: tables on OCR'd pages are text only (FA460026Q0077 synopsis pp.5-29, 2015-4265.pdf); DOCX has no page numbers.

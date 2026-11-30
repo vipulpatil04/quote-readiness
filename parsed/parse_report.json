@@ -1,0 +1,3401 @@
+{
+ "summary": {
+  "parser_version": "parse-v1",
+  "generated": "2026-11-30T13:21:15-0600",
+  "seconds": 130.8,
+  "files": 41,
+  "chunks": 2080,
+  "status_counts": {
+   "good": 37,
+   "partial": 4,
+   "poor": 0,
+   "failed": 0
+  },
+  "data_integrity": "all files match SHA256SUMS.json",
+  "verify_spot_check": true
+ },
+ "files": [
+  {
+   "solicitation": "140A2326Q0259",
+   "file": "notice.json",
+   "file_type": "json",
+   "status": "good",
+   "chunks": 18,
+   "seconds": 0.0,
+   "metrics": {
+    "notice_attachments_listed": 4,
+    "fields": 15
+   },
+   "issues": []
+  },
+  {
+   "solicitation": "140A2326Q0259",
+   "file": "attachments/Attachment_1_Characteristics__SIPI_Desktops.docx",
+   "file_type": "docx",
+   "status": "good",
+   "chunks": 40,
+   "seconds": 0.02,
+   "metrics": {
+    "paragraphs": 1,
+    "tables": 1,
+    "checkboxes": 0
+   },
+   "issues": [
+    {
+     "severity": "info",
+     "msg": "Word file: no fixed pages, so citations use section + paragraph/table index."
+    }
+   ]
+  },
+  {
+   "solicitation": "140A2326Q0259",
+   "file": "attachments/Attachment_2_DIAR_1452_280-2_Supplement.docx",
+   "file_type": "docx",
+   "status": "good",
+   "chunks": 3,
+   "seconds": 0.01,
+   "metrics": {
+    "paragraphs": 39,
+    "tables": 0,
+    "checkboxes": 0
+   },
+   "issues": [
+    {
+     "severity": "info",
+     "msg": "Word file: no fixed pages, so citations use section + paragraph/table index."
+    }
+   ]
+  },
+  {
+   "solicitation": "140A2326Q0259",
+   "file": "attachments/Attachment_3_IEE_Representation_Form.pdf",
+   "file_type": "pdf",
+   "status": "good",
+   "chunks": 11,
+   "seconds": 4.99,
+   "metrics": {
+    "pages": 1,
+    "text_layer_pages": 1,
+    "ocr_pages": 0,
+    "empty_pages": [],
+    "tables": 0,
+    "per_page": [
+     {
+      "page": 1,
+      "method": "text_layer",
+      "chars": 1945,
+      "garble": 0.328
+     }
+    ],
+    "form_fields": 9,
+    "spot_check": [
+     {
+      "page": 1,
+      "overlap": 0.99,
+      "ocr_conf": 95.3
+     }
+    ]
+   },
+   "issues": [
+    {
+     "severity": "info",
+     "msg": "9 fillable form fields read (2 filled)."
+    }
+   ]
+  },
+  {
+   "solicitation": "140A2326Q0259",
+   "file": "attachments/Sol_140A2326Q0259.pdf",
+   "file_type": "pdf",
+   "status": "good",
+   "chunks": 129,
+   "seconds": 35.96,
+   "metrics": {
+    "pages": 35,
+    "text_layer_pages": 35,
+    "ocr_pages": 0,
+    "empty_pages": [],
+    "tables": 5,
+    "per_page": [
+     {
+      "page": 1,
+      "method": "text_layer",
+      "chars": 5682,
+      "garble": 0.268
+     },
+     {
+      "page": 2,
+      "method": "text_layer",
+      "chars": 2391,
+      "garble": 0.184
+     },
+     {
+      "page": 3,
+      "method": "text_layer",
+      "chars": 2871,
+      "garble": 0.261
+     },
+     {
+      "page": 4,
+      "method": "text_layer",
+      "chars": 3098,
+      "garble": 0.268
+     },
+     {
+      "page": 5,
+      "method": "text_layer",
+      "chars": 2749,
+      "garble": 0.217
+     },
+     {
+      "page": 6,
+      "method": "text_layer",
+      "chars": 2445,
+      "garble": 0.137
+     },
+     {
+      "page": 7,
+      "method": "text_layer",
+      "chars": 2483,
+      "garble": 0.114
+     },
+     {
+      "page": 8,
+      "method": "text_layer",
+      "chars": 2480,
+      "garble": 0.169
+     },
+     {
+      "page": 9,
+      "method": "text_layer",
+      "chars": 3669,
+      "garble": 0.328
+     },
+     {
+      "page": 10,
+      "method": "text_layer",
+      "chars": 3015,
+      "garble": 0.263
+     },
+     {
+      "page": 11,
+      "method": "text_layer",
+      "chars": 3087,
+      "garble": 0.234
+     },
+     {
+      "page": 12,
+      "method": "text_layer",
+      "chars": 3458,
+      "garble": 0.361
+     },
+     {
+      "page": 13,
+      "method": "text_layer",
+      "chars": 3058,
+      "garble": 0.316
+     },
+     {
+      "page": 14,
+      "method": "text_layer",
+      "chars": 4370,
+      "garble": 0.401
+     },
+     {
+      "page": 15,
+      "method": "text_layer",
+      "chars": 3996,
+      "garble": 0.373
+     },
+     {
+      "page": 16,
+      "method": "text_layer",
+      "chars": 3491,
+      "garble": 0.348
+     },
+     {
+      "page": 17,
+      "method": "text_layer",
+      "chars": 3453,
+      "garble": 0.376
+     },
+     {
+      "page": 18,
+      "method": "text_layer",
+      "chars": 3385,
+      "garble": 0.363
+     },
+     {
+      "page": 19,
+      "method": "text_layer",
+      "chars": 2996,
+      "garble": 0.345
+     },
+     {
+      "page": 20,
+      "method": "text_layer",
+      "chars": 3246,
+      "garble": 0.358
+     },
+     {
+      "page": 21,
+      "method": "text_layer",
+      "chars": 3806,
+      "garble": 0.419
+     },
+     {
+      "page": 22,
+      "method": "text_layer",
+      "chars": 3717,
+      "garble": 0.386
+     },
+     {
+      "page": 23,
+      "method": "text_layer",
+      "chars": 3451,
+      "garble": 0.357
+     },
+     {
+      "page": 24,
+      "method": "text_layer",
+      "chars": 2930,
+      "garble": 0.268
+     },
+     {
+      "page": 25,
+      "method": "text_layer",
+      "chars": 1910,
+      "garble": 0.282
+     },
+     {
+      "page": 26,
+      "method": "text_layer",
+      "chars": 2111,
+      "garble": 0.254
+     },
+     {
+      "page": 27,
+      "method": "text_layer",
+      "chars": 4387,
+      "garble": 0.378
+     },
+     {
+      "page": 28,
+      "method": "text_layer",
+      "chars": 3360,
+      "garble": 0.373
+     },
+     {
+      "page": 29,
+      "method": "text_layer",
+      "chars": 3452,
+      "garble": 0.396
+     },
+     {
+      "page": 30,
+      "method": "text_layer",
+      "chars": 2243,
+      "garble": 0.417
+     },
+     {
+      "page": 31,
+      "method": "text_layer",
+      "chars": 3095,
+      "garble": 0.402
+     },
+     {
+      "page": 32,
+      "method": "text_layer",
+      "chars": 3410,
+      "garble": 0.396
+     },
+     {
+      "page": 33,
+      "method": "text_layer",
+      "chars": 3856,
+      "garble": 0.341
+     },
+     {
+      "page": 34,
+      "method": "text_layer",
+      "chars": 5494,
+      "garble": 0.431
+     },
+     {
+      "page": 35,
+      "method": "text_layer",
+      "chars": 1062,
+      "garble": 0.366
+     }
+    ],
+    "form_fields": 0,
+    "spot_check": [
+     {
+      "page": 1,
+      "overlap": 0.97,
+      "ocr_conf": 89.5
+     },
+     {
+      "page": 18,
+      "overlap": 1.0,
+      "ocr_conf": 95.6
+     }
+    ]
+   },
+   "issues": []
+  },
+  {
+   "solicitation": "2031JW26Q00082",
+   "file": "notice.json",
+   "file_type": "json",
+   "status": "good",
+   "chunks": 20,
+   "seconds": 0.0,
+   "metrics": {
+    "notice_attachments_listed": 6,
+    "fields": 15
+   },
+   "issues": []
+  },
+  {
+   "solicitation": "2031JW26Q00082",
+   "file": "attachments/2031JW26Q00082 Att. 1  Price Sheet_ Amendment 0001.xlsx",
+   "file_type": "xlsx",
+   "status": "good",
+   "chunks": 5,
+   "seconds": 0.02,
+   "metrics": {
+    "sheets": [
+     {
+      "sheet": "150 hours",
+      "state": "visible",
+      "rows": 5,
+      "cols": 10,
+      "hidden_cols": [],
+      "hidden_rows": []
+     }
+    ]
+   },
+   "issues": [
+    {
+     "severity": "info",
+     "msg": "sheet '150 hours': column headings found on row 5, not row 1."
+    }
+   ]
+  },
+  {
+   "solicitation": "2031JW26Q00082",
+   "file": "attachments/2031JW26Q00082 Att. 2 Initial Staffing Plan.docx",
+   "file_type": "docx",
+   "status": "good",
+   "chunks": 2,
+   "seconds": 0.02,
+   "metrics": {
+    "paragraphs": 6,
+    "tables": 1,
+    "checkboxes": 0
+   },
+   "issues": [
+    {
+     "severity": "info",
+     "msg": "Word file: no fixed pages, so citations use section + paragraph/table index."
+    }
+   ]
+  },
+  {
+   "solicitation": "2031JW26Q00082",
+   "file": "attachments/2031JW26Q00082 Att. 3 Monthly Workforce Report.docx",
+   "file_type": "docx",
+   "status": "good",
+   "chunks": 4,
+   "seconds": 0.01,
+   "metrics": {
+    "paragraphs": 3,
+    "tables": 2,
+    "checkboxes": 0
+   },
+   "issues": [
+    {
+     "severity": "info",
+     "msg": "Word file: no fixed pages, so citations use section + paragraph/table index."
+    }
+   ]
+  },
+  {
+   "solicitation": "2031JW26Q00082",
+   "file": "attachments/2031JW26Q00082_0001.pdf",
+   "file_type": "pdf",
+   "status": "good",
+   "chunks": 6,
+   "seconds": 11.3,
+   "metrics": {
+    "pages": 1,
+    "text_layer_pages": 1,
+    "ocr_pages": 0,
+    "empty_pages": [],
+    "tables": 1,
+    "per_page": [
+     {
+      "page": 1,
+      "method": "text_layer",
+      "chars": 4811,
+      "garble": 0.337
+     }
+    ],
+    "form_fields": 0,
+    "spot_check": [
+     {
+      "page": 1,
+      "overlap": 0.99,
+      "ocr_conf": 94.0
+     }
+    ]
+   },
+   "issues": []
+  },
+  {
+   "solicitation": "2031JW26Q00082",
+   "file": "attachments/2031JW26Q00082_RFQ_08.06.26.pdf",
+   "file_type": "pdf",
+   "status": "good",
+   "chunks": 371,
+   "seconds": 82.85,
+   "metrics": {
+    "pages": 110,
+    "text_layer_pages": 110,
+    "ocr_pages": 0,
+    "empty_pages": [],
+    "tables": 16,
+    "per_page": [
+     {
+      "page": 1,
+      "method": "text_layer",
+      "chars": 6189,
+      "garble": 0.253
+     },
+     {
+      "page": 2,
+      "method": "text_layer",
+      "chars": 2836,
+      "garble": 0.178
+     },
+     {
+      "page": 3,
+      "method": "text_layer",
+      "chars": 2244,
+      "garble": 0.11
+     },
+     {
+      "page": 4,
+      "method": "text_layer",
+      "chars": 2230,
+      "garble": 0.117
+     },
+     {
+      "page": 5,
+      "method": "text_layer",
+      "chars": 2219,
+      "garble": 0.113
+     },
+     {
+      "page": 6,
+      "method": "text_layer",
+      "chars": 2204,
+      "garble": 0.119
+     },
+     {
+      "page": 7,
+      "method": "text_layer",
+      "chars": 1540,
+      "garble": 0.136
+     },
+     {
+      "page": 8,
+      "method": "text_layer",
+      "chars": 1607,
+      "garble": 0.143
+     },
+     {
+      "page": 9,
+      "method": "text_layer",
+      "chars": 1928,
+      "garble": 0.073
+     },
+     {
+      "page": 10,
+      "method": "text_layer",
+      "chars": 1845,
+      "garble": 0.069
+     },
+     {
+      "page": 11,
+      "method": "text_layer",
+      "chars": 1853,
+      "garble": 0.074
+     },
+     {
+      "page": 12,
+      "method": "text_layer",
+      "chars": 1775,
+      "garble": 0.205
+     },
+     {
+      "page": 13,
+      "method": "text_layer",
+      "chars": 1968,
+      "garble": 0.269
+     },
+     {
+      "page": 14,
+      "method": "text_layer",
+      "chars": 2599,
+      "garble": 0.381
+     },
+     {
+      "page": 15,
+      "method": "text_layer",
+      "chars": 2870,
+      "garble": 0.372
+     },
+     {
+      "page": 16,
+      "method": "text_layer",
+      "chars": 2786,
+      "garble": 0.323
+     },
+     {
+      "page": 17,
+      "method": "text_layer",
+      "chars": 2934,
+      "garble": 0.388
+     },
+     {
+      "page": 18,
+      "method": "text_layer",
+      "chars": 1929,
+      "garble": 0.277
+     },
+     {
+      "page": 19,
+      "method": "text_layer",
+      "chars": 2931,
+      "garble": 0.214
+     },
+     {
+      "page": 20,
+      "method": "text_layer",
+      "chars": 2303,
+      "garble": 0.201
+     },
+     {
+      "page": 21,
+      "method": "text_layer",
+      "chars": 3281,
+      "garble": 0.193
+     },
+     {
+      "page": 22,
+      "method": "text_layer",
+      "chars": 2020,
+      "garble": 0.25
+     },
+     {
+      "page": 23,
+      "method": "text_layer",
+      "chars": 2131,
+      "garble": 0.364
+     },
+     {
+      "page": 24,
+      "method": "text_layer",
+      "chars": 2301,
+      "garble": 0.395
+     },
+     {
+      "page": 25,
+      "method": "text_layer",
+      "chars": 2293,
+      "garble": 0.392
+     },
+     {
+      "page": 26,
+      "method": "text_layer",
+      "chars": 2114,
+      "garble": 0.379
+     },
+     {
+      "page": 27,
+      "method": "text_layer",
+      "chars": 2423,
+      "garble": 0.426
+     },
+     {
+      "page": 28,
+      "method": "text_layer",
+      "chars": 2114,
+      "garble": 0.405
+     },
+     {
+      "page": 29,
+      "method": "text_layer",
+      "chars": 2193,
+      "garble": 0.416
+     },
+     {
+      "page": 30,
+      "method": "text_layer",
+      "chars": 2344,
+      "garble": 0.392
+     },
+     {
+      "page": 31,
+      "method": "text_layer",
+      "chars": 2041,
+      "garble": 0.374
+     },
+     {
+      "page": 32,
+      "method": "text_layer",
+      "chars": 2225,
+      "garble": 0.394
+     },
+     {
+      "page": 33,
+      "method": "text_layer",
+      "chars": 2052,
+      "garble": 0.36
+     },
+     {
+      "page": 34,
+      "method": "text_layer",
+      "chars": 2304,
+      "garble": 0.368
+     },
+     {
+      "page": 35,
+      "method": "text_layer",
+      "chars": 2217,
+      "garble": 0.393
+     },
+     {
+      "page": 36,
+      "method": "text_layer",
+      "chars": 2451,
+      "garble": 0.382
+     },
+     {
+      "page": 37,
+      "method": "text_layer",
+      "chars": 2467,
+      "garble": 0.34
+     },
+     {
+      "page": 38,
+      "method": "text_layer",
+      "chars": 2583,
+      "garble": 0.4
+     },
+     {
+      "page": 39,
+      "method": "text_layer",
+      "chars": 2219,
+      "garble": 0.387
+     },
+     {
+      "page": 40,
+      "method": "text_layer",
+      "chars": 1896,
+      "garble": 0.411
+     },
+     {
+      "page": 41,
+      "method": "text_layer",
+      "chars": 2027,
+      "garble": 0.393
+     },
+     {
+      "page": 42,
+      "method": "text_layer",
+      "chars": 1830,
+      "garble": 0.3
+     },
+     {
+      "page": 43,
+      "method": "text_layer",
+      "chars": 1602,
+      "garble": 0.356
+     },
+     {
+      "page": 44,
+      "method": "text_layer",
+      "chars": 2171,
+      "garble": 0.38
+     },
+     {
+      "page": 45,
+      "method": "text_layer",
+      "chars": 2402,
+      "garble": 0.376
+     },
+     {
+      "page": 46,
+      "method": "text_layer",
+      "chars": 2168,
+      "garble": 0.387
+     },
+     {
+      "page": 47,
+      "method": "text_layer",
+      "chars": 2134,
+      "garble": 0.384
+     },
+     {
+      "page": 48,
+      "method": "text_layer",
+      "chars": 2168,
+      "garble": 0.397
+     },
+     {
+      "page": 49,
+      "method": "text_layer",
+      "chars": 2355,
+      "garble": 0.385
+     },
+     {
+      "page": 50,
+      "method": "text_layer",
+      "chars": 1886,
+      "garble": 0.373
+     },
+     {
+      "page": 51,
+      "method": "text_layer",
+      "chars": 2245,
+      "garble": 0.375
+     },
+     {
+      "page": 52,
+      "method": "text_layer",
+      "chars": 2680,
+      "garble": 0.375
+     },
+     {
+      "page": 53,
+      "method": "text_layer",
+      "chars": 2264,
+      "garble": 0.39
+     },
+     {
+      "page": 54,
+      "method": "text_layer",
+      "chars": 2189,
+      "garble": 0.425
+     },
+     {
+      "page": 55,
+      "method": "text_layer",
+      "chars": 2150,
+      "garble": 0.348
+     },
+     {
+      "page": 56,
+      "method": "text_layer",
+      "chars": 2213,
+      "garble": 0.384
+     },
+     {
+      "page": 57,
+      "method": "text_layer",
+      "chars": 2484,
+      "garble": 0.429
+     },
+     {
+      "page": 58,
+      "method": "text_layer",
+      "chars": 2322,
+      "garble": 0.427
+     },
+     {
+      "page": 59,
+      "method": "text_layer",
+      "chars": 2323,
+      "garble": 0.396
+     },
+     {
+      "page": 60,
+      "method": "text_layer",
+      "chars": 2119,
+      "garble": 0.355
+     },
+     {
+      "page": 61,
+      "method": "text_layer",
+      "chars": 2028,
+      "garble": 0.327
+     },
+     {
+      "page": 62,
+      "method": "text_layer",
+      "chars": 2416,
+      "garble": 0.311
+     },
+     {
+      "page": 63,
+      "method": "text_layer",
+      "chars": 1687,
+      "garble": 0.353
+     },
+     {
+      "page": 64,
+      "method": "text_layer",
+      "chars": 1852,
+      "garble": 0.39
+     },
+     {
+      "page": 65,
+      "method": "text_layer",
+      "chars": 2549,
+      "garble": 0.348
+     },
+     {
+      "page": 66,
+      "method": "text_layer",
+      "chars": 2334,
+      "garble": 0.36
+     },
+     {
+      "page": 67,
+      "method": "text_layer",
+      "chars": 2354,
+      "garble": 0.349
+     },
+     {
+      "page": 68,
+      "method": "text_layer",
+      "chars": 2265,
+      "garble": 0.328
+     },
+     {
+      "page": 69,
+      "method": "text_layer",
+      "chars": 2520,
+      "garble": 0.374
+     },
+     {
+      "page": 70,
+      "method": "text_layer",
+      "chars": 2187,
+      "garble": 0.399
+     },
+     {
+      "page": 71,
+      "method": "text_layer",
+      "chars": 2493,
+      "garble": 0.413
+     },
+     {
+      "page": 72,
+      "method": "text_layer",
+      "chars": 2112,
+      "garble": 0.38
+     },
+     {
+      "page": 73,
+      "method": "text_layer",
+      "chars": 2182,
+      "garble": 0.263
+     },
+     {
+      "page": 74,
+      "method": "text_layer",
+      "chars": 2137,
+      "garble": 0.332
+     },
+     {
+      "page": 75,
+      "method": "text_layer",
+      "chars": 2006,
+      "garble": 0.198
+     },
+     {
+      "page": 76,
+      "method": "text_layer",
+      "chars": 2069,
+      "garble": 0.203
+     },
+     {
+      "page": 77,
+      "method": "text_layer",
+      "chars": 2078,
+      "garble": 0.364
+     },
+     {
+      "page": 78,
+      "method": "text_layer",
+      "chars": 2652,
+      "garble": 0.329
+     },
+     {
+      "page": 79,
+      "method": "text_layer",
+      "chars": 1933,
+      "garble": 0.399
+     },
+     {
+      "page": 80,
+      "method": "text_layer",
+      "chars": 1385,
+      "garble": 0.361
+     },
+     {
+      "page": 81,
+      "method": "text_layer",
+      "chars": 2649,
+      "garble": 0.454
+     },
+     {
+      "page": 82,
+      "method": "text_layer",
+      "chars": 2292,
+      "garble": 0.352
+     },
+     {
+      "page": 83,
+      "method": "text_layer",
+      "chars": 1995,
+      "garble": 0.391
+     },
+     {
+      "page": 84,
+      "method": "text_layer",
+      "chars": 2818,
+      "garble": 0.373
+     },
+     {
+      "page": 85,
+      "method": "text_layer",
+      "chars": 2667,
+      "garble": 0.392
+     },
+     {
+      "page": 86,
+      "method": "text_layer",
+      "chars": 2713,
+      "garble": 0.419
+     },
+     {
+      "page": 87,
+      "method": "text_layer",
+      "chars": 2385,
+      "garble": 0.411
+     },
+     {
+      "page": 88,
+      "method": "text_layer",
+      "chars": 1983,
+      "garble": 0.385
+     },
+     {
+      "page": 89,
+      "method": "text_layer",
+      "chars": 3140,
+      "garble": 0.387
+     },
+     {
+      "page": 90,
+      "method": "text_layer",
+      "chars": 2539,
+      "garble": 0.382
+     },
+     {
+      "page": 91,
+      "method": "text_layer",
+      "chars": 2093,
+      "garble": 0.391
+     },
+     {
+      "page": 92,
+      "method": "text_layer",
+      "chars": 1973,
+      "garble": 0.351
+     },
+     {
+      "page": 93,
+      "method": "text_layer",
+      "chars": 2213,
+      "garble": 0.287
+     },
+     {
+      "page": 94,
+      "method": "text_layer",
+      "chars": 2273,
+      "garble": 0.355
+     },
+     {
+      "page": 95,
+      "method": "text_layer",
+      "chars": 1665,
+      "garble": 0.413
+     },
+     {
+      "page": 96,
+      "method": "text_layer",
+      "chars": 1522,
+      "garble": 0.369
+     },
+     {
+      "page": 97,
+      "method": "text_layer",
+      "chars": 1516,
+      "garble": 0.298
+     },
+     {
+      "page": 98,
+      "method": "text_layer",
+      "chars": 2560,
+      "garble": 0.415
+     },
+     {
+      "page": 99,
+      "method": "text_layer",
+      "chars": 1919,
+      "garble": 0.39
+     },
+     {
+      "page": 100,
+      "method": "text_layer",
+      "chars": 1870,
+      "garble": 0.362
+     },
+     {
+      "page": 101,
+      "method": "text_layer",
+      "chars": 2240,
+      "garble": 0.292
+     },
+     {
+      "page": 102,
+      "method": "text_layer",
+      "chars": 1871,
+      "garble": 0.376
+     },
+     {
+      "page": 103,
+      "method": "text_layer",
+      "chars": 2705,
+      "garble": 0.45
+     },
+     {
+      "page": 104,
+      "method": "text_layer",
+      "chars": 2390,
+      "garble": 0.342
+     },
+     {
+      "page": 105,
+      "method": "text_layer",
+      "chars": 2055,
+      "garble": 0.401
+     },
+     {
+      "page": 106,
+      "method": "text_layer",
+      "chars": 2055,
+      "garble": 0.398
+     },
+     {
+      "page": 107,
+      "method": "text_layer",
+      "chars": 1847,
+      "garble": 0.338
+     },
+     {
+      "page": 108,
+      "method": "text_layer",
+      "chars": 1980,
+      "garble": 0.365
+     },
+     {
+      "page": 109,
+      "method": "text_layer",
+      "chars": 2180,
+      "garble": 0.425
+     },
+     {
+      "page": 110,
+      "method": "text_layer",
+      "chars": 1153,
+      "garble": 0.447
+     }
+    ],
+    "form_fields": 0,
+    "spot_check": [
+     {
+      "page": 1,
+      "overlap": 0.95,
+      "ocr_conf": 91.0
+     },
+     {
+      "page": 56,
+      "overlap": 0.98,
+      "ocr_conf": 94.9
+     }
+    ]
+   },
+   "issues": [
+    {
+     "severity": "info",
+     "msg": "joined tables that continue across pages: p.3->p.4, p.3->p.5, p.3->p.6, p.3->p.7, p.8->p.9, p.9->p.10, p.10->p.11, p.11->p.12, p.19->p.20"
+    }
+   ]
+  },
+  {
+   "solicitation": "2031JW26Q00082",
+   "file": "attachments/Redacted_TSF-1013 Sole Source Justification_Brand Name_Final_Redacted.pdf",
+   "file_type": "pdf",
+   "status": "good",
+   "chunks": 9,
+   "seconds": 12.28,
+   "metrics": {
+    "pages": 4,
+    "text_layer_pages": 4,
+    "ocr_pages": 0,
+    "empty_pages": [],
+    "tables": 0,
+    "per_page": [
+     {
+      "page": 1,
+      "method": "text_layer",
+      "chars": 2717,
+      "garble": 0.262
+     },
+     {
+      "page": 2,
+      "method": "text_layer",
+      "chars": 2941,
+      "garble": 0.271
+     },
+     {
+      "page": 3,
+      "method": "text_layer",
+      "chars": 2944,
+      "garble": 0.386
+     },
+     {
+      "page": 4,
+      "method": "text_layer",
+      "chars": 94,
+      "garble": null
+     }
+    ],
+    "form_fields": 0,
+    "spot_check": [
+     {
+      "page": 1,
+      "overlap": 0.99,
+      "ocr_conf": 93.0
+     },
+     {
+      "page": 2,
+      "overlap": 1.0,
+      "ocr_conf": 95.2
+     }
+    ]
+   },
+   "issues": []
+  },
+  {
+   "solicitation": "36C24526Q0502",
+   "file": "notice.json",
+   "file_type": "json",
+   "status": "good",
+   "chunks": 20,
+   "seconds": 0.0,
+   "metrics": {
+    "notice_attachments_listed": 4,
+    "fields": 15
+   },
+   "issues": []
+  },
+  {
+   "solicitation": "36C24526Q0502",
+   "file": "attachments/2015-4265.pdf",
+   "file_type": "pdf",
+   "status": "partial",
+   "chunks": 26,
+   "seconds": 80.49,
+   "metrics": {
+    "pages": 11,
+    "text_layer_pages": 0,
+    "ocr_pages": 11,
+    "empty_pages": [],
+    "tables": 0,
+    "per_page": [
+     {
+      "page": 1,
+      "method": "ocr",
+      "chars": 1669,
+      "ocr_conf": 88.9,
+      "ocr_low_conf_share": 0.081
+     },
+     {
+      "page": 2,
+      "method": "ocr",
+      "chars": 2138,
+      "ocr_conf": 88.7,
+      "ocr_low_conf_share": 0.055
+     },
+     {
+      "page": 3,
+      "method": "ocr",
+      "chars": 2405,
+      "ocr_conf": 93.4,
+      "ocr_low_conf_share": 0.014
+     },
+     {
+      "page": 4,
+      "method": "ocr",
+      "chars": 2492,
+      "ocr_conf": 90.2,
+      "ocr_low_conf_share": 0.05
+     },
+     {
+      "page": 5,
+      "method": "ocr",
+      "chars": 2411,
+      "ocr_conf": 92.3,
+      "ocr_low_conf_share": 0.025
+     },
+     {
+      "page": 6,
+      "method": "ocr",
+      "chars": 2161,
+      "ocr_conf": 91.9,
+      "ocr_low_conf_share": 0.027
+     },
+     {
+      "page": 7,
+      "method": "ocr",
+      "chars": 2553,
+      "ocr_conf": 90.8,
+      "ocr_low_conf_share": 0.028
+     },
+     {
+      "page": 8,
+      "method": "ocr",
+      "chars": 3919,
+      "ocr_conf": 94.7,
+      "ocr_low_conf_share": 0.008
+     },
+     {
+      "page": 9,
+      "method": "ocr",
+      "chars": 3848,
+      "ocr_conf": 95.3,
+      "ocr_low_conf_share": 0.0
+     },
+     {
+      "page": 10,
+      "method": "ocr",
+      "chars": 4237,
+      "ocr_conf": 95.4,
+      "ocr_low_conf_share": 0.002
+     },
+     {
+      "page": 11,
+      "method": "ocr",
+      "chars": 1685,
+      "ocr_conf": 95.4,
+      "ocr_low_conf_share": 0.0
+     }
+    ],
+    "form_fields": 0,
+    "ocr_mean_conf": 92.5,
+    "spot_check": []
+   },
+   "issues": [
+    {
+     "severity": "warn",
+     "msg": "pages 1-11 have no text layer (scanned); read by OCR, mean confidence 92.5. Tables on these pages are kept as plain text, not rows/columns."
+    }
+   ]
+  },
+  {
+   "solicitation": "36C24526Q0502",
+   "file": "attachments/36C24526Q0502.pdf",
+   "file_type": "pdf",
+   "status": "good",
+   "chunks": 313,
+   "seconds": 73.97,
+   "metrics": {
+    "pages": 102,
+    "text_layer_pages": 102,
+    "ocr_pages": 0,
+    "empty_pages": [],
+    "tables": 5,
+    "per_page": [
+     {
+      "page": 1,
+      "method": "text_layer",
+      "chars": 7681,
+      "garble": 0.241
+     },
+     {
+      "page": 2,
+      "method": "text_layer",
+      "chars": 4105,
+      "garble": 0.176
+     },
+     {
+      "page": 3,
+      "method": "text_layer",
+      "chars": 1547,
+      "garble": 0.133
+     },
+     {
+      "page": 4,
+      "method": "text_layer",
+      "chars": 1365,
+      "garble": 0.357
+     },
+     {
+      "page": 5,
+      "method": "text_layer",
+      "chars": 1958,
+      "garble": 0.248
+     },
+     {
+      "page": 6,
+      "method": "text_layer",
+      "chars": 1563,
+      "garble": 0.189
+     },
+     {
+      "page": 7,
+      "method": "text_layer",
+      "chars": 2077,
+      "garble": 0.223
+     },
+     {
+      "page": 8,
+      "method": "text_layer",
+      "chars": 2226,
+      "garble": 0.218
+     },
+     {
+      "page": 9,
+      "method": "text_layer",
+      "chars": 2070,
+      "garble": 0.197
+     },
+     {
+      "page": 10,
+      "method": "text_layer",
+      "chars": 1979,
+      "garble": 0.237
+     },
+     {
+      "page": 11,
+      "method": "text_layer",
+      "chars": 2371,
+      "garble": 0.201
+     },
+     {
+      "page": 12,
+      "method": "text_layer",
+      "chars": 2255,
+      "garble": 0.194
+     },
+     {
+      "page": 13,
+      "method": "text_layer",
+      "chars": 2399,
+      "garble": 0.269
+     },
+     {
+      "page": 14,
+      "method": "text_layer",
+      "chars": 2231,
+      "garble": 0.324
+     },
+     {
+      "page": 15,
+      "method": "text_layer",
+      "chars": 2372,
+      "garble": 0.335
+     },
+     {
+      "page": 16,
+      "method": "text_layer",
+      "chars": 2028,
+      "garble": 0.202
+     },
+     {
+      "page": 17,
+      "method": "text_layer",
+      "chars": 1525,
+      "garble": 0.173
+     },
+     {
+      "page": 18,
+      "method": "text_layer",
+      "chars": 3062,
+      "garble": 0.228
+     },
+     {
+      "page": 19,
+      "method": "text_layer",
+      "chars": 2011,
+      "garble": 0.148
+     },
+     {
+      "page": 20,
+      "method": "text_layer",
+      "chars": 2040,
+      "garble": 0.09
+     },
+     {
+      "page": 21,
+      "method": "text_layer",
+      "chars": 1954,
+      "garble": 0.081
+     },
+     {
+      "page": 22,
+      "method": "text_layer",
+      "chars": 1998,
+      "garble": 0.094
+     },
+     {
+      "page": 23,
+      "method": "text_layer",
+      "chars": 1988,
+      "garble": 0.08
+     },
+     {
+      "page": 24,
+      "method": "text_layer",
+      "chars": 2055,
+      "garble": 0.101
+     },
+     {
+      "page": 25,
+      "method": "text_layer",
+      "chars": 2020,
+      "garble": 0.109
+     },
+     {
+      "page": 26,
+      "method": "text_layer",
+      "chars": 2009,
+      "garble": 0.099
+     },
+     {
+      "page": 27,
+      "method": "text_layer",
+      "chars": 1994,
+      "garble": 0.094
+     },
+     {
+      "page": 28,
+      "method": "text_layer",
+      "chars": 2002,
+      "garble": 0.085
+     },
+     {
+      "page": 29,
+      "method": "text_layer",
+      "chars": 2052,
+      "garble": 0.101
+     },
+     {
+      "page": 30,
+      "method": "text_layer",
+      "chars": 1995,
+      "garble": 0.108
+     },
+     {
+      "page": 31,
+      "method": "text_layer",
+      "chars": 2055,
+      "garble": 0.087
+     },
+     {
+      "page": 32,
+      "method": "text_layer",
+      "chars": 2051,
+      "garble": 0.095
+     },
+     {
+      "page": 33,
+      "method": "text_layer",
+      "chars": 2037,
+      "garble": 0.1
+     },
+     {
+      "page": 34,
+      "method": "text_layer",
+      "chars": 1967,
+      "garble": 0.109
+     },
+     {
+      "page": 35,
+      "method": "text_layer",
+      "chars": 2081,
+      "garble": 0.098
+     },
+     {
+      "page": 36,
+      "method": "text_layer",
+      "chars": 922,
+      "garble": 0.133
+     },
+     {
+      "page": 37,
+      "method": "text_layer",
+      "chars": 3201,
+      "garble": 0.388
+     },
+     {
+      "page": 38,
+      "method": "text_layer",
+      "chars": 2491,
+      "garble": 0.36
+     },
+     {
+      "page": 39,
+      "method": "text_layer",
+      "chars": 2609,
+      "garble": 0.404
+     },
+     {
+      "page": 40,
+      "method": "text_layer",
+      "chars": 2904,
+      "garble": 0.446
+     },
+     {
+      "page": 41,
+      "method": "text_layer",
+      "chars": 2982,
+      "garble": 0.439
+     },
+     {
+      "page": 42,
+      "method": "text_layer",
+      "chars": 2384,
+      "garble": 0.37
+     },
+     {
+      "page": 43,
+      "method": "text_layer",
+      "chars": 3165,
+      "garble": 0.357
+     },
+     {
+      "page": 44,
+      "method": "text_layer",
+      "chars": 3123,
+      "garble": 0.422
+     },
+     {
+      "page": 45,
+      "method": "text_layer",
+      "chars": 2452,
+      "garble": 0.35
+     },
+     {
+      "page": 46,
+      "method": "text_layer",
+      "chars": 2511,
+      "garble": 0.397
+     },
+     {
+      "page": 47,
+      "method": "text_layer",
+      "chars": 3462,
+      "garble": 0.391
+     },
+     {
+      "page": 48,
+      "method": "text_layer",
+      "chars": 2638,
+      "garble": 0.378
+     },
+     {
+      "page": 49,
+      "method": "text_layer",
+      "chars": 2760,
+      "garble": 0.323
+     },
+     {
+      "page": 50,
+      "method": "text_layer",
+      "chars": 2907,
+      "garble": 0.347
+     },
+     {
+      "page": 51,
+      "method": "text_layer",
+      "chars": 2518,
+      "garble": 0.375
+     },
+     {
+      "page": 52,
+      "method": "text_layer",
+      "chars": 2882,
+      "garble": 0.349
+     },
+     {
+      "page": 53,
+      "method": "text_layer",
+      "chars": 3177,
+      "garble": 0.364
+     },
+     {
+      "page": 54,
+      "method": "text_layer",
+      "chars": 2935,
+      "garble": 0.329
+     },
+     {
+      "page": 55,
+      "method": "text_layer",
+      "chars": 3043,
+      "garble": 0.384
+     },
+     {
+      "page": 56,
+      "method": "text_layer",
+      "chars": 2729,
+      "garble": 0.388
+     },
+     {
+      "page": 57,
+      "method": "text_layer",
+      "chars": 3093,
+      "garble": 0.418
+     },
+     {
+      "page": 58,
+      "method": "text_layer",
+      "chars": 2992,
+      "garble": 0.318
+     },
+     {
+      "page": 59,
+      "method": "text_layer",
+      "chars": 1285,
+      "garble": 0.399
+     },
+     {
+      "page": 60,
+      "method": "text_layer",
+      "chars": 3384,
+      "garble": 0.378
+     },
+     {
+      "page": 61,
+      "method": "text_layer",
+      "chars": 2768,
+      "garble": 0.293
+     },
+     {
+      "page": 62,
+      "method": "text_layer",
+      "chars": 3362,
+      "garble": 0.381
+     },
+     {
+      "page": 63,
+      "method": "text_layer",
+      "chars": 3358,
+      "garble": 0.42
+     },
+     {
+      "page": 64,
+      "method": "text_layer",
+      "chars": 3321,
+      "garble": 0.408
+     },
+     {
+      "page": 65,
+      "method": "text_layer",
+      "chars": 2867,
+      "garble": 0.41
+     },
+     {
+      "page": 66,
+      "method": "text_layer",
+      "chars": 2703,
+      "garble": 0.339
+     },
+     {
+      "page": 67,
+      "method": "text_layer",
+      "chars": 2688,
+      "garble": 0.244
+     },
+     {
+      "page": 68,
+      "method": "text_layer",
+      "chars": 581,
+      "garble": null
+     },
+     {
+      "page": 69,
+      "method": "text_layer",
+      "chars": 269,
+      "garble": null
+     },
+     {
+      "page": 70,
+      "method": "text_layer",
+      "chars": 2334,
+      "garble": 0.333
+     },
+     {
+      "page": 71,
+      "method": "text_layer",
+      "chars": 3355,
+      "garble": 0.398
+     },
+     {
+      "page": 72,
+      "method": "text_layer",
+      "chars": 3431,
+      "garble": 0.391
+     },
+     {
+      "page": 73,
+      "method": "text_layer",
+      "chars": 2796,
+      "garble": 0.385
+     },
+     {
+      "page": 74,
+      "method": "text_layer",
+      "chars": 2953,
+      "garble": 0.439
+     },
+     {
+      "page": 75,
+      "method": "text_layer",
+      "chars": 2012,
+      "garble": 0.301
+     },
+     {
+      "page": 76,
+      "method": "text_layer",
+      "chars": 2516,
+      "garble": 0.338
+     },
+     {
+      "page": 77,
+      "method": "text_layer",
+      "chars": 3419,
+      "garble": 0.448
+     },
+     {
+      "page": 78,
+      "method": "text_layer",
+      "chars": 3060,
+      "garble": 0.372
+     },
+     {
+      "page": 79,
+      "method": "text_layer",
+      "chars": 2509,
+      "garble": 0.363
+     },
+     {
+      "page": 80,
+      "method": "text_layer",
+      "chars": 2247,
+      "garble": 0.36
+     },
+     {
+      "page": 81,
+      "method": "text_layer",
+      "chars": 3279,
+      "garble": 0.395
+     },
+     {
+      "page": 82,
+      "method": "text_layer",
+      "chars": 2597,
+      "garble": 0.338
+     },
+     {
+      "page": 83,
+      "method": "text_layer",
+      "chars": 2274,
+      "garble": 0.289
+     },
+     {
+      "page": 84,
+      "method": "text_layer",
+      "chars": 2483,
+      "garble": 0.352
+     },
+     {
+      "page": 85,
+      "method": "text_layer",
+      "chars": 2815,
+      "garble": 0.369
+     },
+     {
+      "page": 86,
+      "method": "text_layer",
+      "chars": 2362,
+      "garble": 0.353
+     },
+     {
+      "page": 87,
+      "method": "text_layer",
+      "chars": 2786,
+      "garble": 0.352
+     },
+     {
+      "page": 88,
+      "method": "text_layer",
+      "chars": 2896,
+      "garble": 0.359
+     },
+     {
+      "page": 89,
+      "method": "text_layer",
+      "chars": 3271,
+      "garble": 0.405
+     },
+     {
+      "page": 90,
+      "method": "text_layer",
+      "chars": 3246,
+      "garble": 0.396
+     },
+     {
+      "page": 91,
+      "method": "text_layer",
+      "chars": 2999,
+      "garble": 0.345
+     },
+     {
+      "page": 92,
+      "method": "text_layer",
+      "chars": 2831,
+      "garble": 0.268
+     },
+     {
+      "page": 93,
+      "method": "text_layer",
+      "chars": 2205,
+      "garble": 0.264
+     },
+     {
+      "page": 94,
+      "method": "text_layer",
+      "chars": 2382,
+      "garble": 0.377
+     },
+     {
+      "page": 95,
+      "method": "text_layer",
+      "chars": 3186,
+      "garble": 0.352
+     },
+     {
+      "page": 96,
+      "method": "text_layer",
+      "chars": 2629,
+      "garble": 0.39
+     },
+     {
+      "page": 97,
+      "method": "text_layer",
+      "chars": 3118,
+      "garble": 0.404
+     },
+     {
+      "page": 98,
+      "method": "text_layer",
+      "chars": 1820,
+      "garble": 0.397
+     },
+     {
+      "page": 99,
+      "method": "text_layer",
+      "chars": 2775,
+      "garble": 0.437
+     },
+     {
+      "page": 100,
+      "method": "text_layer",
+      "chars": 2703,
+      "garble": 0.399
+     },
+     {
+      "page": 101,
+      "method": "text_layer",
+      "chars": 3052,
+      "garble": 0.361
+     },
+     {
+      "page": 102,
+      "method": "text_layer",
+      "chars": 416,
+      "garble": 0.333
+     }
+    ],
+    "form_fields": 0,
+    "spot_check": [
+     {
+      "page": 1,
+      "overlap": 0.99,
+      "ocr_conf": 92.2
+     },
+     {
+      "page": 51,
+      "overlap": 1.0,
+      "ocr_conf": 95.4
+     }
+    ]
+   },
+   "issues": [
+    {
+     "severity": "info",
+     "msg": "joined tables that continue across pages: p.67->p.68, p.83->p.84"
+    }
+   ]
+  },
+  {
+   "solicitation": "36C24526Q0502",
+   "file": "attachments/36C24526Q0502_1.docx",
+   "file_type": "docx",
+   "status": "good",
+   "chunks": 34,
+   "seconds": 0.1,
+   "metrics": {
+    "paragraphs": 43,
+    "tables": 4,
+    "checkboxes": 0
+   },
+   "issues": [
+    {
+     "severity": "info",
+     "msg": "Word file: no fixed pages, so citations use section + paragraph/table index."
+    }
+   ]
+  },
+  {
+   "solicitation": "36C24526Q0502",
+   "file": "attachments/ROBOTIC NEUROLOGY EQUIPMENT SOFTWARE LINE ITEMS.xlsx",
+   "file_type": "xlsx",
+   "status": "good",
+   "chunks": 113,
+   "seconds": 0.16,
+   "metrics": {
+    "sheets": [
+     {
+      "sheet": "Sheet1",
+      "state": "visible",
+      "rows": 112,
+      "cols": 9,
+      "hidden_cols": [],
+      "hidden_rows": []
+     }
+    ]
+   },
+   "issues": [
+    {
+     "severity": "info",
+     "msg": "sheet 'Sheet1': column headings found on row 5, not row 1."
+    }
+   ]
+  },
+  {
+   "solicitation": "36C25626Q1283",
+   "file": "notice.json",
+   "file_type": "json",
+   "status": "good",
+   "chunks": 20,
+   "seconds": 0.0,
+   "metrics": {
+    "notice_attachments_listed": 6,
+    "fields": 15
+   },
+   "issues": []
+  },
+  {
+   "solicitation": "36C25626Q1283",
+   "file": "attachments/36C25626Q1283 0001_1.docx",
+   "file_type": "docx",
+   "status": "good",
+   "chunks": 28,
+   "seconds": 0.03,
+   "metrics": {
+    "paragraphs": 10,
+    "tables": 4,
+    "checkboxes": 0
+   },
+   "issues": [
+    {
+     "severity": "info",
+     "msg": "Word file: no fixed pages, so citations use section + paragraph/table index."
+    }
+   ]
+  },
+  {
+   "solicitation": "36C25626Q1283",
+   "file": "attachments/36C25626Q1283_1.docx",
+   "file_type": "docx",
+   "status": "good",
+   "chunks": 28,
+   "seconds": 0.04,
+   "metrics": {
+    "paragraphs": 13,
+    "tables": 4,
+    "checkboxes": 0
+   },
+   "issues": [
+    {
+     "severity": "info",
+     "msg": "Word file: no fixed pages, so citations use section + paragraph/table index."
+    }
+   ]
+  },
+  {
+   "solicitation": "36C25626Q1283",
+   "file": "attachments/Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf",
+   "file_type": "pdf",
+   "status": "good",
+   "chunks": 4,
+   "seconds": 10.94,
+   "metrics": {
+    "pages": 1,
+    "text_layer_pages": 1,
+    "ocr_pages": 0,
+    "empty_pages": [],
+    "tables": 0,
+    "per_page": [
+     {
+      "page": 1,
+      "method": "text_layer",
+      "chars": 5638,
+      "garble": 0.325
+     }
+    ],
+    "form_fields": 0,
+    "spot_check": [
+     {
+      "page": 1,
+      "overlap": 0.98,
+      "ocr_conf": 92.2
+     }
+    ]
+   },
+   "issues": []
+  },
+  {
+   "solicitation": "36C25626Q1283",
+   "file": "attachments/Attachment D.1  BAA.pdf",
+   "file_type": "pdf",
+   "status": "good",
+   "chunks": 13,
+   "seconds": 12.96,
+   "metrics": {
+    "pages": 7,
+    "text_layer_pages": 7,
+    "ocr_pages": 0,
+    "empty_pages": [],
+    "tables": 0,
+    "per_page": [
+     {
+      "page": 1,
+      "method": "text_layer",
+      "chars": 2488,
+      "garble": 0.348
+     },
+     {
+      "page": 2,
+      "method": "text_layer",
+      "chars": 2185,
+      "garble": 0.334
+     },
+     {
+      "page": 3,
+      "method": "text_layer",
+      "chars": 2341,
+      "garble": 0.39
+     },
+     {
+      "page": 4,
+      "method": "text_layer",
+      "chars": 2465,
+      "garble": 0.354
+     },
+     {
+      "page": 5,
+      "method": "text_layer",
+      "chars": 2492,
+      "garble": 0.357
+     },
+     {
+      "page": 6,
+      "method": "text_layer",
+      "chars": 1950,
+      "garble": 0.348
+     },
+     {
+      "page": 7,
+      "method": "text_layer",
+      "chars": 46,
+      "garble": null
+     }
+    ],
+    "form_fields": 0,
+    "spot_check": [
+     {
+      "page": 1,
+      "overlap": 1.0,
+      "ocr_conf": 95.2
+     },
+     {
+      "page": 4,
+      "overlap": 1.0,
+      "ocr_conf": 95.4
+     }
+    ]
+   },
+   "issues": []
+  },
+  {
+   "solicitation": "36C25626Q1283",
+   "file": "attachments/Brand Name Justification.pdf",
+   "file_type": "pdf",
+   "status": "partial",
+   "chunks": 3,
+   "seconds": 15.48,
+   "metrics": {
+    "pages": 2,
+    "text_layer_pages": 0,
+    "ocr_pages": 2,
+    "empty_pages": [],
+    "tables": 0,
+    "per_page": [
+     {
+      "page": 1,
+      "method": "ocr",
+      "chars": 2761,
+      "ocr_conf": 93.6,
+      "ocr_low_conf_share": 0.022
+     },
+     {
+      "page": 2,
+      "method": "ocr",
+      "chars": 500,
+      "ocr_conf": 94.5,
+      "ocr_low_conf_share": 0.0
+     }
+    ],
+    "form_fields": 0,
+    "ocr_mean_conf": 94.0,
+    "spot_check": []
+   },
+   "issues": [
+    {
+     "severity": "warn",
+     "msg": "p.2: text layer is gibberish (common-word ratio 0.074, no-vowel words 0.275); replaced by OCR (ratio 0.314, confidence 94.5)."
+    },
+    {
+     "severity": "warn",
+     "msg": "pages 1-2 have no text layer (scanned); read by OCR, mean confidence 94.0. Tables on these pages are kept as plain text, not rows/columns."
+    }
+   ]
+  },
+  {
+   "solicitation": "36C25626Q1283",
+   "file": "attachments/Combined Synopsis RFQ 36C256261283 - BCMA Barcode Scanners.pdf",
+   "file_type": "pdf",
+   "status": "good",
+   "chunks": 174,
+   "seconds": 39.78,
+   "metrics": {
+    "pages": 38,
+    "text_layer_pages": 38,
+    "ocr_pages": 0,
+    "empty_pages": [],
+    "tables": 3,
+    "per_page": [
+     {
+      "page": 1,
+      "method": "text_layer",
+      "chars": 2313,
+      "garble": 0.267
+     },
+     {
+      "page": 2,
+      "method": "text_layer",
+      "chars": 1713,
+      "garble": 0.342
+     },
+     {
+      "page": 3,
+      "method": "text_layer",
+      "chars": 3665,
+      "garble": 0.348
+     },
+     {
+      "page": 4,
+      "method": "text_layer",
+      "chars": 3929,
+      "garble": 0.356
+     },
+     {
+      "page": 5,
+      "method": "text_layer",
+      "chars": 3942,
+      "garble": 0.342
+     },
+     {
+      "page": 6,
+      "method": "text_layer",
+      "chars": 3511,
+      "garble": 0.314
+     },
+     {
+      "page": 7,
+      "method": "text_layer",
+      "chars": 3591,
+      "garble": 0.363
+     },
+     {
+      "page": 8,
+      "method": "text_layer",
+      "chars": 3709,
+      "garble": 0.349
+     },
+     {
+      "page": 9,
+      "method": "text_layer",
+      "chars": 3508,
+      "garble": 0.351
+     },
+     {
+      "page": 10,
+      "method": "text_layer",
+      "chars": 3499,
+      "garble": 0.367
+     },
+     {
+      "page": 11,
+      "method": "text_layer",
+      "chars": 3698,
+      "garble": 0.343
+     },
+     {
+      "page": 12,
+      "method": "text_layer",
+      "chars": 1773,
+      "garble": 0.31
+     },
+     {
+      "page": 13,
+      "method": "text_layer",
+      "chars": 2636,
+      "garble": 0.268
+     },
+     {
+      "page": 14,
+      "method": "text_layer",
+      "chars": 1172,
+      "garble": 0.447
+     },
+     {
+      "page": 15,
+      "method": "text_layer",
+      "chars": 1775,
+      "garble": 0.114
+     },
+     {
+      "page": 16,
+      "method": "text_layer",
+      "chars": 2465,
+      "garble": 0.233
+     },
+     {
+      "page": 17,
+      "method": "text_layer",
+      "chars": 2679,
+      "garble": 0.239
+     },
+     {
+      "page": 18,
+      "method": "text_layer",
+      "chars": 2936,
+      "garble": 0.362
+     },
+     {
+      "page": 19,
+      "method": "text_layer",
+      "chars": 2501,
+      "garble": 0.31
+     },
+     {
+      "page": 20,
+      "method": "text_layer",
+      "chars": 3001,
+      "garble": 0.322
+     },
+     {
+      "page": 21,
+      "method": "text_layer",
+      "chars": 2574,
+      "garble": 0.373
+     },
+     {
+      "page": 22,
+      "method": "text_layer",
+      "chars": 2882,
+      "garble": 0.382
+     },
+     {
+      "page": 23,
+      "method": "text_layer",
+      "chars": 3041,
+      "garble": 0.373
+     },
+     {
+      "page": 24,
+      "method": "text_layer",
+      "chars": 3212,
+      "garble": 0.35
+     },
+     {
+      "page": 25,
+      "method": "text_layer",
+      "chars": 2998,
+      "garble": 0.327
+     },
+     {
+      "page": 26,
+      "method": "text_layer",
+      "chars": 2988,
+      "garble": 0.397
+     },
+     {
+      "page": 27,
+      "method": "text_layer",
+      "chars": 2705,
+      "garble": 0.4
+     },
+     {
+      "page": 28,
+      "method": "text_layer",
+      "chars": 2368,
+      "garble": 0.381
+     },
+     {
+      "page": 29,
+      "method": "text_layer",
+      "chars": 545,
+      "garble": 0.367
+     },
+     {
+      "page": 30,
+      "method": "text_layer",
+      "chars": 379,
+      "garble": null
+     },
+     {
+      "page": 31,
+      "method": "text_layer",
+      "chars": 2565,
+      "garble": 0.298
+     },
+     {
+      "page": 32,
+      "method": "text_layer",
+      "chars": 3561,
+      "garble": 0.41
+     },
+     {
+      "page": 33,
+      "method": "text_layer",
+      "chars": 2452,
+      "garble": 0.365
+     },
+     {
+      "page": 34,
+      "method": "text_layer",
+      "chars": 3014,
+      "garble": 0.334
+     },
+     {
+      "page": 35,
+      "method": "text_layer",
+      "chars": 2763,
+      "garble": 0.396
+     },
+     {
+      "page": 36,
+      "method": "text_layer",
+      "chars": 3531,
+      "garble": 0.416
+     },
+     {
+      "page": 37,
+      "method": "text_layer",
+      "chars": 2678,
+      "garble": 0.387
+     },
+     {
+      "page": 38,
+      "method": "text_layer",
+      "chars": 820,
+      "garble": 0.39
+     }
+    ],
+    "form_fields": 0,
+    "spot_check": [
+     {
+      "page": 1,
+      "overlap": 0.99,
+      "ocr_conf": 95.0
+     },
+     {
+      "page": 20,
+      "overlap": 1.0,
+      "ocr_conf": 95.3
+     }
+    ]
+   },
+   "issues": [
+    {
+     "severity": "info",
+     "msg": "joined tables that continue across pages: p.16->p.17"
+    }
+   ]
+  },
+  {
+   "solicitation": "36C26226Q1184",
+   "file": "notice.json",
+   "file_type": "json",
+   "status": "good",
+   "chunks": 18,
+   "seconds": 0.0,
+   "metrics": {
+    "notice_attachments_listed": 4,
+    "fields": 15
+   },
+   "issues": []
+  },
+  {
+   "solicitation": "36C26226Q1184",
+   "file": "attachments/36C26226Q1184.docx",
+   "file_type": "docx",
+   "status": "good",
+   "chunks": 30,
+   "seconds": 0.02,
+   "metrics": {
+    "paragraphs": 19,
+    "tables": 4,
+    "checkboxes": 0
+   },
+   "issues": [
+    {
+     "severity": "info",
+     "msg": "Word file: no fixed pages, so citations use section + paragraph/table index."
+    }
+   ]
+  },
+  {
+   "solicitation": "36C26226Q1184",
+   "file": "attachments/Announcment Info Teleradiology Interpretation Services.pdf",
+   "file_type": "pdf",
+   "status": "good",
+   "chunks": 3,
+   "seconds": 17.66,
+   "metrics": {
+    "pages": 1,
+    "text_layer_pages": 1,
+    "ocr_pages": 0,
+    "empty_pages": [],
+    "tables": 0,
+    "per_page": [
+     {
+      "page": 1,
+      "method": "text_layer",
+      "chars": 3453,
+      "garble": 0.342
+     }
+    ],
+    "form_fields": 0,
+    "spot_check": [
+     {
+      "page": 1,
+      "overlap": 1.0,
+      "ocr_conf": 95.2
+     }
+    ]
+   },
+   "issues": []
+  },
+  {
+   "solicitation": "36C26226Q1184",
+   "file": "attachments/Draft Cost WorksheetTeleradradiology Interpretation Services.xlsx",
+   "file_type": "xlsx",
+   "status": "partial",
+   "chunks": 122,
+   "seconds": 0.09,
+   "metrics": {
+    "sheets": [
+     {
+      "sheet": "Total all sites",
+      "state": "visible",
+      "rows": 14,
+      "cols": 14,
+      "hidden_cols": [
+       "H",
+       "J",
+       "L",
+       "M",
+       "N"
+      ],
+      "hidden_rows": []
+     },
+     {
+      "sheet": "List",
+      "state": "hidden",
+      "rows": 106,
+      "cols": 2,
+      "hidden_cols": [],
+      "hidden_rows": []
+     }
+    ]
+   },
+   "issues": [
+    {
+     "severity": "warn",
+     "msg": "sheet 'Total all sites': hidden columns H, J, L, M, N \u2014 included in the parse and marked as hidden."
+    },
+    {
+     "severity": "info",
+     "msg": "sheet 'Total all sites': column headings found on row 5, not row 1."
+    },
+    {
+     "severity": "warn",
+     "msg": "sheet 'List': sheet is hidden \u2014 included in the parse and marked as hidden."
+    }
+   ]
+  },
+  {
+   "solicitation": "36C26226Q1184",
+   "file": "attachments/Draft PWS Teleradiology Interpretation Services.pdf",
+   "file_type": "pdf",
+   "status": "good",
+   "chunks": 104,
+   "seconds": 38.71,
+   "metrics": {
+    "pages": 27,
+    "text_layer_pages": 27,
+    "ocr_pages": 0,
+    "empty_pages": [],
+    "tables": 2,
+    "per_page": [
+     {
+      "page": 1,
+      "method": "text_layer",
+      "chars": 3671,
+      "garble": 0.232
+     },
+     {
+      "page": 2,
+      "method": "text_layer",
+      "chars": 2553,
+      "garble": 0.22
+     },
+     {
+      "page": 3,
+      "method": "text_layer",
+      "chars": 2733,
+      "garble": 0.311
+     },
+     {
+      "page": 4,
+      "method": "text_layer",
+      "chars": 3308,
+      "garble": 0.281
+     },
+     {
+      "page": 5,
+      "method": "text_layer",
+      "chars": 3060,
+      "garble": 0.319
+     },
+     {
+      "page": 6,
+      "method": "text_layer",
+      "chars": 3407,
+      "garble": 0.33
+     },
+     {
+      "page": 7,
+      "method": "text_layer",
+      "chars": 3508,
+      "garble": 0.398
+     },
+     {
+      "page": 8,
+      "method": "text_layer",
+      "chars": 3744,
+      "garble": 0.383
+     },
+     {
+      "page": 9,
+      "method": "text_layer",
+      "chars": 3067,
+      "garble": 0.408
+     },
+     {
+      "page": 10,
+      "method": "text_layer",
+      "chars": 3275,
+      "garble": 0.342
+     },
+     {
+      "page": 11,
+      "method": "text_layer",
+      "chars": 2870,
+      "garble": 0.385
+     },
+     {
+      "page": 12,
+      "method": "text_layer",
+      "chars": 2951,
+      "garble": 0.374
+     },
+     {
+      "page": 13,
+      "method": "text_layer",
+      "chars": 3346,
+      "garble": 0.35
+     },
+     {
+      "page": 14,
+      "method": "text_layer",
+      "chars": 2877,
+      "garble": 0.3
+     },
+     {
+      "page": 15,
+      "method": "text_layer",
+      "chars": 3151,
+      "garble": 0.347
+     },
+     {
+      "page": 16,
+      "method": "text_layer",
+      "chars": 2839,
+      "garble": 0.297
+     },
+     {
+      "page": 17,
+      "method": "text_layer",
+      "chars": 2951,
+      "garble": 0.372
+     },
+     {
+      "page": 18,
+      "method": "text_layer",
+      "chars": 3052,
+      "garble": 0.368
+     },
+     {
+      "page": 19,
+      "method": "text_layer",
+      "chars": 2865,
+      "garble": 0.301
+     },
+     {
+      "page": 20,
+      "method": "text_layer",
+      "chars": 2657,
+      "garble": 0.262
+     },
+     {
+      "page": 21,
+      "method": "text_layer",
+      "chars": 2866,
+      "garble": 0.29
+     },
+     {
+      "page": 22,
+      "method": "text_layer",
+      "chars": 3265,
+      "garble": 0.374
+     },
+     {
+      "page": 23,
+      "method": "text_layer",
+      "chars": 2896,
+      "garble": 0.406
+     },
+     {
+      "page": 24,
+      "method": "text_layer",
+      "chars": 3390,
+      "garble": 0.406
+     },
+     {
+      "page": 25,
+      "method": "text_layer",
+      "chars": 3157,
+      "garble": 0.358
+     },
+     {
+      "page": 26,
+      "method": "text_layer",
+      "chars": 2983,
+      "garble": 0.295
+     },
+     {
+      "page": 27,
+      "method": "text_layer",
+      "chars": 1725,
+      "garble": 0.372
+     }
+    ],
+    "form_fields": 0,
+    "spot_check": [
+     {
+      "page": 1,
+      "overlap": 0.99,
+      "ocr_conf": 94.7
+     },
+     {
+      "page": 14,
+      "overlap": 1.0,
+      "ocr_conf": 95.5
+     }
+    ]
+   },
+   "issues": [
+    {
+     "severity": "info",
+     "msg": "joined tables that continue across pages: p.10->p.11"
+    }
+   ]
+  },
+  {
+   "solicitation": "70Z02326Q72130001",
+   "file": "notice.json",
+   "file_type": "json",
+   "status": "good",
+   "chunks": 21,
+   "seconds": 0.0,
+   "metrics": {
+    "notice_attachments_listed": 4,
+    "fields": 15
+   },
+   "issues": []
+  },
+  {
+   "solicitation": "70Z02326Q72130001",
+   "file": "attachments/Pricing Worksheet.xlsx",
+   "file_type": "xlsx",
+   "status": "good",
+   "chunks": 6,
+   "seconds": 0.05,
+   "metrics": {
+    "sheets": [
+     {
+      "sheet": "Sheet1",
+      "state": "visible",
+      "rows": 7,
+      "cols": 4,
+      "hidden_cols": [],
+      "hidden_rows": []
+     }
+    ]
+   },
+   "issues": [
+    {
+     "severity": "info",
+     "msg": "sheet 'Sheet1': column headings found on row 3, not row 1."
+    }
+   ]
+  },
+  {
+   "solicitation": "70Z02326Q72130001",
+   "file": "attachments/Questions for RFQ 70Z02326Q72110005.xlsx",
+   "file_type": "xlsx",
+   "status": "good",
+   "chunks": 7,
+   "seconds": 0.06,
+   "metrics": {
+    "sheets": [
+     {
+      "sheet": "Sheet1",
+      "state": "visible",
+      "rows": 7,
+      "cols": 2,
+      "hidden_cols": [],
+      "hidden_rows": []
+     }
+    ]
+   },
+   "issues": []
+  },
+  {
+   "solicitation": "70Z02326Q72130001",
+   "file": "attachments/Statement of Requirements.docx",
+   "file_type": "docx",
+   "status": "good",
+   "chunks": 83,
+   "seconds": 0.12,
+   "metrics": {
+    "paragraphs": 59,
+    "tables": 2,
+    "checkboxes": 0
+   },
+   "issues": [
+    {
+     "severity": "info",
+     "msg": "Word file: no fixed pages, so citations use section + paragraph/table index."
+    }
+   ]
+  },
+  {
+   "solicitation": "70Z02326Q72130001",
+   "file": "attachments/final Combined Synopsis Solicitation.pdf",
+   "file_type": "pdf",
+   "status": "good",
+   "chunks": 18,
+   "seconds": 13.72,
+   "metrics": {
+    "pages": 7,
+    "text_layer_pages": 7,
+    "ocr_pages": 0,
+    "empty_pages": [],
+    "tables": 0,
+    "per_page": [
+     {
+      "page": 1,
+      "method": "text_layer",
+      "chars": 2853,
+      "garble": 0.33
+     },
+     {
+      "page": 2,
+      "method": "text_layer",
+      "chars": 1958,
+      "garble": 0.353
+     },
+     {
+      "page": 3,
+      "method": "text_layer",
+      "chars": 1737,
+      "garble": 0.3
+     },
+     {
+      "page": 4,
+      "method": "text_layer",
+      "chars": 1574,
+      "garble": 0.308
+     },
+     {
+      "page": 5,
+      "method": "text_layer",
+      "chars": 1829,
+      "garble": 0.396
+     },
+     {
+      "page": 6,
+      "method": "text_layer",
+      "chars": 2227,
+      "garble": 0.275
+     },
+     {
+      "page": 7,
+      "method": "text_layer",
+      "chars": 465,
+      "garble": 0.231
+     }
+    ],
+    "form_fields": 0,
+    "spot_check": [
+     {
+      "page": 1,
+      "overlap": 0.99,
+      "ocr_conf": 95.3
+     },
+     {
+      "page": 4,
+      "overlap": 0.98,
+      "ocr_conf": 94.2
+     }
+    ]
+   },
+   "issues": []
+  },
+  {
+   "solicitation": "7571TE26Q00072",
+   "file": "notice.json",
+   "file_type": "json",
+   "status": "good",
+   "chunks": 18,
+   "seconds": 0.0,
+   "metrics": {
+    "notice_attachments_listed": 3,
+    "fields": 15
+   },
+   "issues": []
+  },
+  {
+   "solicitation": "7571TE26Q00072",
+   "file": "attachments/BOM.xlsx",
+   "file_type": "xlsx",
+   "status": "good",
+   "chunks": 88,
+   "seconds": 0.05,
+   "metrics": {
+    "sheets": [
+     {
+      "sheet": "BoM",
+      "state": "visible",
+      "rows": 86,
+      "cols": 6,
+      "hidden_cols": [],
+      "hidden_rows": []
+     }
+    ]
+   },
+   "issues": []
+  },
+  {
+   "solicitation": "7571TE26Q00072",
+   "file": "attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+   "file_type": "pdf",
+   "status": "good",
+   "chunks": 56,
+   "seconds": 16.42,
+   "metrics": {
+    "pages": 7,
+    "text_layer_pages": 7,
+    "ocr_pages": 0,
+    "empty_pages": [],
+    "tables": 2,
+    "per_page": [
+     {
+      "page": 1,
+      "method": "text_layer",
+      "chars": 3496,
+      "garble": 0.297
+     },
+     {
+      "page": 2,
+      "method": "text_layer",
+      "chars": 3630,
+      "garble": 0.3
+     },
+     {
+      "page": 3,
+      "method": "text_layer",
+      "chars": 4219,
+      "garble": 0.255
+     },
+     {
+      "page": 4,
+      "method": "text_layer",
+      "chars": 4134,
+      "garble": 0.375
+     },
+     {
+      "page": 5,
+      "method": "text_layer",
+      "chars": 222,
+      "garble": null
+     },
+     {
+      "page": 6,
+      "method": "text_layer",
+      "chars": 2982,
+      "garble": 0.371
+     },
+     {
+      "page": 7,
+      "method": "text_layer",
+      "chars": 2931,
+      "garble": 0.373
+     }
+    ],
+    "form_fields": 0,
+    "spot_check": [
+     {
+      "page": 1,
+      "overlap": 1.0,
+      "ocr_conf": 92.9
+     },
+     {
+      "page": 4,
+      "overlap": 1.0,
+      "ocr_conf": 95.7
+     }
+    ]
+   },
+   "issues": [
+    {
+     "severity": "info",
+     "msg": "joined tables that continue across pages: p.1->p.2"
+    }
+   ]
+  },
+  {
+   "solicitation": "7571TE26Q00072",
+   "file": "attachments/SOW Cisco Network Hardware and Software.pdf",
+   "file_type": "pdf",
+   "status": "good",
+   "chunks": 15,
+   "seconds": 9.18,
+   "metrics": {
+    "pages": 4,
+    "text_layer_pages": 4,
+    "ocr_pages": 0,
+    "empty_pages": [],
+    "tables": 2,
+    "per_page": [
+     {
+      "page": 1,
+      "method": "text_layer",
+      "chars": 1932,
+      "garble": 0.29
+     },
+     {
+      "page": 2,
+      "method": "text_layer",
+      "chars": 2393,
+      "garble": 0.311
+     },
+     {
+      "page": 3,
+      "method": "text_layer",
+      "chars": 2260,
+      "garble": 0.307
+     },
+     {
+      "page": 4,
+      "method": "text_layer",
+      "chars": 379,
+      "garble": null
+     }
+    ],
+    "form_fields": 0,
+    "spot_check": [
+     {
+      "page": 1,
+      "overlap": 1.0,
+      "ocr_conf": 95.8
+     },
+     {
+      "page": 3,
+      "overlap": 1.0,
+      "ocr_conf": 95.6
+     }
+    ]
+   },
+   "issues": []
+  },
+  {
+   "solicitation": "FA460026Q0077",
+   "file": "notice.json",
+   "file_type": "json",
+   "status": "good",
+   "chunks": 17,
+   "seconds": 0.0,
+   "metrics": {
+    "notice_attachments_listed": 2,
+    "fields": 15
+   },
+   "issues": []
+  },
+  {
+   "solicitation": "FA460026Q0077",
+   "file": "attachments/Attachment 01 - Statement of Need - 26 June 2026.pdf",
+   "file_type": "pdf",
+   "status": "good",
+   "chunks": 2,
+   "seconds": 5.02,
+   "metrics": {
+    "pages": 2,
+    "text_layer_pages": 2,
+    "ocr_pages": 0,
+    "empty_pages": [],
+    "tables": 0,
+    "per_page": [
+     {
+      "page": 1,
+      "method": "text_layer",
+      "chars": 1135,
+      "garble": 0.183
+     },
+     {
+      "page": 2,
+      "method": "text_layer",
+      "chars": 812,
+      "garble": 0.12
+     }
+    ],
+    "form_fields": 0,
+    "spot_check": [
+     {
+      "page": 1,
+      "overlap": 0.99,
+      "ocr_conf": 93.4
+     },
+     {
+      "page": 2,
+      "overlap": 0.97,
+      "ocr_conf": 93.5
+     }
+    ]
+   },
+   "issues": []
+  },
+  {
+   "solicitation": "FA460026Q0077",
+   "file": "attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+   "file_type": "pdf",
+   "status": "partial",
+   "chunks": 78,
+   "seconds": 53.85,
+   "metrics": {
+    "pages": 29,
+    "text_layer_pages": 5,
+    "ocr_pages": 24,
+    "empty_pages": [],
+    "tables": 0,
+    "per_page": [
+     {
+      "page": 1,
+      "method": "text_layer",
+      "chars": 1849,
+      "garble": 0.34
+     },
+     {
+      "page": 2,
+      "method": "text_layer",
+      "chars": 2720,
+      "garble": 0.41
+     },
+     {
+      "page": 3,
+      "method": "text_layer",
+      "chars": 2182,
+      "garble": 0.415
+     },
+     {
+      "page": 4,
+      "method": "text_layer",
+      "chars": 3156,
+      "garble": 0.422
+     },
+     {
+      "page": 5,
+      "method": "text_layer",
+      "chars": 22,
+      "garble": null
+     },
+     {
+      "page": 6,
+      "method": "ocr",
+      "chars": 233,
+      "ocr_conf": 92.5,
+      "ocr_low_conf_share": 0.03
+     },
+     {
+      "page": 7,
+      "method": "ocr",
+      "chars": 162,
+      "ocr_conf": 93.8,
+      "ocr_low_conf_share": 0.0
+     },
+     {
+      "page": 8,
+      "method": "ocr",
+      "chars": 421,
+      "ocr_conf": 94.6,
+      "ocr_low_conf_share": 0.0
+     },
+     {
+      "page": 9,
+      "method": "ocr",
+      "chars": 356,
+      "ocr_conf": 94.5,
+      "ocr_low_conf_share": 0.0
+     },
+     {
+      "page": 10,
+      "method": "ocr",
+      "chars": 3386,
+      "ocr_conf": 94.0,
+      "ocr_low_conf_share": 0.01
+     },
+     {
+      "page": 11,
+      "method": "ocr",
+      "chars": 910,
+      "ocr_conf": 91.9,
+      "ocr_low_conf_share": 0.05
+     },
+     {
+      "page": 12,
+      "method": "ocr",
+      "chars": 1038,
+      "ocr_conf": 94.3,
+      "ocr_low_conf_share": 0.014
+     },
+     {
+      "page": 13,
+      "method": "ocr",
+      "chars": 3280,
+      "ocr_conf": 95.0,
+      "ocr_low_conf_share": 0.002
+     },
+     {
+      "page": 14,
+      "method": "ocr",
+      "chars": 4018,
+      "ocr_conf": 95.6,
+      "ocr_low_conf_share": 0.0
+     },
+     {
+      "page": 15,
+      "method": "ocr",
+      "chars": 3832,
+      "ocr_conf": 95.5,
+      "ocr_low_conf_share": 0.0
+     },
+     {
+      "page": 16,
+      "method": "ocr",
+      "chars": 4237,
+      "ocr_conf": 95.6,
+      "ocr_low_conf_share": 0.0
+     },
+     {
+      "page": 17,
+      "method": "ocr",
+      "chars": 4248,
+      "ocr_conf": 94.5,
+      "ocr_low_conf_share": 0.005
+     },
+     {
+      "page": 18,
+      "method": "ocr",
+      "chars": 4118,
+      "ocr_conf": 94.0,
+      "ocr_low_conf_share": 0.016
+     },
+     {
+      "page": 19,
+      "method": "ocr",
+      "chars": 4162,
+      "ocr_conf": 95.4,
+      "ocr_low_conf_share": 0.005
+     },
+     {
+      "page": 20,
+      "method": "ocr",
+      "chars": 4934,
+      "ocr_conf": 95.4,
+      "ocr_low_conf_share": 0.004
+     },
+     {
+      "page": 21,
+      "method": "ocr",
+      "chars": 3095,
+      "ocr_conf": 95.0,
+      "ocr_low_conf_share": 0.007
+     },
+     {
+      "page": 22,
+      "method": "ocr",
+      "chars": 3117,
+      "ocr_conf": 95.4,
+      "ocr_low_conf_share": 0.002
+     },
+     {
+      "page": 23,
+      "method": "ocr",
+      "chars": 2722,
+      "ocr_conf": 94.9,
+      "ocr_low_conf_share": 0.005
+     },
+     {
+      "page": 24,
+      "method": "ocr",
+      "chars": 102,
+      "ocr_conf": 94.8,
+      "ocr_low_conf_share": 0.0
+     },
+     {
+      "page": 25,
+      "method": "ocr",
+      "chars": 3122,
+      "ocr_conf": 94.1,
+      "ocr_low_conf_share": 0.015
+     },
+     {
+      "page": 26,
+      "method": "ocr",
+      "chars": 4847,
+      "ocr_conf": 95.0,
+      "ocr_low_conf_share": 0.006
+     },
+     {
+      "page": 27,
+      "method": "ocr",
+      "chars": 720,
+      "ocr_conf": 95.6,
+      "ocr_low_conf_share": 0.0
+     },
+     {
+      "page": 28,
+      "method": "ocr",
+      "chars": 634,
+      "ocr_conf": 87.3,
+      "ocr_low_conf_share": 0.085
+     },
+     {
+      "page": 29,
+      "method": "ocr",
+      "chars": 61,
+      "ocr_conf": 95.6,
+      "ocr_low_conf_share": 0.0
+     }
+    ],
+    "form_fields": 0,
+    "ocr_mean_conf": 94.3,
+    "spot_check": [
+     {
+      "page": 1,
+      "overlap": 1.0,
+      "ocr_conf": 95.2
+     },
+     {
+      "page": 3,
+      "overlap": 0.99,
+      "ocr_conf": 95.6
+     }
+    ]
+   },
+   "issues": [
+    {
+     "severity": "warn",
+     "msg": "pages 6-29 have no text layer (scanned); read by OCR, mean confidence 94.3. Tables on these pages are kept as plain text, not rows/columns."
+    }
+   ]
+  }
+ ]
+}
