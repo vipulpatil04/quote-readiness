@@ -1,0 +1,16 @@
+== qwen3:4b
+== qwen3:4b
+== qwen3:8b
+[{'id': 'call_dtwh7sbf', 'index': 0, 'type': 'function', 'function': {'name': 'search_docs', 'arguments': '{"query":"response deadline","solicitation":"140A2326Q0259"}'}}]
+== qwen3:4b think=false
+[{'id': 'call_6a8i1b3e', 'function': {'index': 0, 'name': 'search_docs', 'arguments': {'query': 'response deadline', 'solicitation': '140A2326Q0259'}}}]
+tokens_out: 776
+== qwen3:8b think=false
+[{'id': 'call_orb51ncd', 'function': {'index': 0, 'name': 'search_docs', 'arguments': {'query': 'response deadline', 'solicitation': '140A2326Q0259'}}}]
+tokens_out: 41
+== qwen3:4b-instruct run 1
+[{'id': 'Sz9vRRhmelDB5c1JMblTA9a78W6lYdDz', 'function': {'index': 0, 'name': 'search_docs', 'arguments': {'query': 'response deadline', 'solicitation': '140A2326Q0259'}}}]
+tokens_out: 41 load_s: 2.5
+== qwen3:4b-instruct run 2
+[{'id': 'B28p1rxhiyQ3C6noNpfkwHArMiGdrve2', 'function': {'index': 0, 'name': 'search_docs', 'arguments': {'query': 'response deadline', 'solicitation': '140A2326Q0259'}}}]
+tokens_out: 41 load_s: 0.0

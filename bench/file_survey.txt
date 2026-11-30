@@ -1,0 +1,37 @@
+/home/pitbull/BD_AI/quote-readiness/.venv/lib/python3.12/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+DOCX 140A2326Q0259/attachments/Attachment_1_Characteristics__SIPI_Desktops.docx       paras=1 tables=1
+DOCX 140A2326Q0259/attachments/Attachment_2_DIAR_1452_280-2_Supplement.docx           paras=39 tables=0
+PDF  140A2326Q0259/attachments/Attachment_3_IEE_Representation_Form.pdf               pages=  1 no_text_pages=[]
+PDF  140A2326Q0259/attachments/Sol_140A2326Q0259.pdf                                  pages= 35 no_text_pages=[]
+XLSX 2031JW26Q00082/attachments/2031JW26Q00082 Att. 1  Price Sheet_ Amendment 0001.xl [('150 hours', 'visible', '9x10', 'hidden_cols=0', 'hidden_rows=0')]
+DOCX 2031JW26Q00082/attachments/2031JW26Q00082 Att. 2 Initial Staffing Plan.docx      paras=6 tables=1
+DOCX 2031JW26Q00082/attachments/2031JW26Q00082 Att. 3 Monthly Workforce Report.docx   paras=3 tables=2
+PDF  2031JW26Q00082/attachments/2031JW26Q00082_0001.pdf                               pages=  1 no_text_pages=[]
+PDF  2031JW26Q00082/attachments/2031JW26Q00082_RFQ_08.06.26.pdf                       pages=110 no_text_pages=[]
+PDF  2031JW26Q00082/attachments/Redacted_TSF-1013 Sole Source Justification_Brand Nam pages=  4 no_text_pages=[]
+PDF  36C24526Q0502/attachments/2015-4265.pdf                                          pages= 11 no_text_pages=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+PDF  36C24526Q0502/attachments/36C24526Q0502.pdf                                      pages=102 no_text_pages=[]
+DOCX 36C24526Q0502/attachments/36C24526Q0502_1.docx                                   paras=43 tables=4
+XLSX 36C24526Q0502/attachments/ROBOTIC NEUROLOGY EQUIPMENT SOFTWARE LINE ITEMS.xlsx   [('Sheet1', 'visible', '120x9', 'hidden_cols=0', 'hidden_rows=0')]
+DOCX 36C25626Q1283/attachments/36C25626Q1283 0001_1.docx                              paras=10 tables=4
+DOCX 36C25626Q1283/attachments/36C25626Q1283_1.docx                                   paras=13 tables=4
+PDF  36C25626Q1283/attachments/Amendment 36C25626Q1283 0001 - RFQ Cancellation.pdf    pages=  1 no_text_pages=[]
+PDF  36C25626Q1283/attachments/Attachment D.1  BAA.pdf                                pages=  7 no_text_pages=[7]
+PDF  36C25626Q1283/attachments/Brand Name Justification.pdf                           pages=  2 no_text_pages=[1]
+PDF  36C25626Q1283/attachments/Combined Synopsis RFQ 36C256261283 - BCMA Barcode Scan pages= 38 no_text_pages=[]
+DOCX 36C26226Q1184/attachments/36C26226Q1184.docx                                     paras=19 tables=4
+PDF  36C26226Q1184/attachments/Announcment Info Teleradiology Interpretation Services pages=  1 no_text_pages=[]
+XLSX 36C26226Q1184/attachments/Draft Cost WorksheetTeleradradiology Interpretation Se [('Total all sites', 'visible', '17x14', 'hidden_cols=5', 'hidden_rows=0'), ('List', 'hidden', '106x2', 'hidden_cols=0', 'hidden_rows=0')]
+PDF  36C26226Q1184/attachments/Draft PWS Teleradiology Interpretation Services.pdf    pages= 27 no_text_pages=[]
+XLSX 70Z02326Q72130001/attachments/Pricing Worksheet.xlsx                             [('Sheet1', 'visible', '7x4', 'hidden_cols=0', 'hidden_rows=0')]
+XLSX 70Z02326Q72130001/attachments/Questions for RFQ 70Z02326Q72110005.xlsx           [('Sheet1', 'visible', '7x2', 'hidden_cols=0', 'hidden_rows=0')]
+DOCX 70Z02326Q72130001/attachments/Statement of Requirements.docx                     paras=59 tables=2
+PDF  70Z02326Q72130001/attachments/final Combined Synopsis Solicitation.pdf           pages=  7 no_text_pages=[]
+XLSX 7571TE26Q00072/attachments/BOM.xlsx                                              [('BoM', 'visible', '95x6', 'hidden_cols=0', 'hidden_rows=0')]
+PDF  7571TE26Q00072/attachments/Combined Synopsis Cisco Network Hardware and Software pages=  7 no_text_pages=[]
+PDF  7571TE26Q00072/attachments/SOW Cisco Network Hardware and Software.pdf           pages=  4 no_text_pages=[]
+PDF  FA460026Q0077/attachments/Attachment 01 - Statement of Need - 26 June 2026.pdf   pages=  2 no_text_pages=[]
+PDF  FA460026Q0077/attachments/Combined Synopsis and Solicitation - FA460026Q00770002 pages= 29 no_text_pages=[5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]...(25)
+
+# Garble check: pages with text but few real English words (ratio of common words)
