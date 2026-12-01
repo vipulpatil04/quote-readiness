@@ -1,0 +1,27 @@
+{
+ "run_id": "20261130-222536-14d01a",
+ "run_type": "question",
+ "started": "2026-11-30T22:25:36-0600",
+ "prompt_version": "qa-v1",
+ "status": "finished",
+ "question": "On the SIPI Dell desktops (140A2326Q0259), what hardware support has to be included with each machine, and for how long?",
+ "scope": "all",
+ "model": "qwen3-4b-instruct-16k",
+ "server": "http://localhost:11434/v1",
+ "llm": {
+  "base_url": "http://localhost:11434/v1",
+  "model": "qwen3-4b-instruct-16k",
+  "temperature": 0.2,
+  "max_tokens": 1200
+ },
+ "reason": "all 2 citations verified against source text",
+ "seconds": 145.6,
+ "finished": "2026-11-30T22:28:02-0600",
+ "steps": 10,
+ "tokens_in": 10722,
+ "tokens_out": 424,
+ "tool_errors": 0,
+ "repeated_calls": 0,
+ "model_calls": 3,
+ "tool_calls": 0
+}

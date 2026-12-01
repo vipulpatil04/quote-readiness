@@ -29,7 +29,17 @@ def main(argv=None):
     p.add_argument("--max-steps", type=int, default=8)
     p.add_argument("--json", action="store_true", help="print the full result as JSON")
 
+    p = sub.add_parser("eval", help="run eval cases and save scored results to evals/results/")
+    p.add_argument("--set", default="qa_examples.jsonl", help="case file in evals/cases/")
+    p.add_argument("--only", nargs="*", help="case ids")
+    p.add_argument("--repeat", type=int, default=1)
+    p.add_argument("--scope", default="all")
+
     a = ap.parse_args(argv)
+    if a.cmd == "eval":
+        from .evals.run import run_qa
+        run_qa(a.set, a.only, a.scope, a.repeat)
+        return
     if a.cmd == "parse":
         from .parse.run import parse_all
         summary = parse_all(a.data, a.out, a.only, verify=not a.no_verify, workers=a.workers)

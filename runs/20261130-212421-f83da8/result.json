@@ -1,0 +1,46 @@
+{
+ "question": "On the BOM for the IHS Cisco buy (7571TE26Q00072), what part is line 1.10 and how many are needed?",
+ "rewritten": null,
+ "scope": "all",
+ "answer": "The part for line 1.10 is IOSXE-CTRL-MODE with a quantity of 4.",
+ "citations": [
+  {
+   "chunk_id": "55bd6b19e3b6e5e1",
+   "quote": "Line Number: 1.10 | Part Number: IOSXE-CTRL-MODE | Description: IOS XE SD-WAN boot up mode for Unified image | Service Duration (Months): --- | Qty: 4",
+   "verified": true,
+   "match": "exact",
+   "ratio": 1.0,
+   "solicitation": "7571TE26Q00072",
+   "file": "attachments/BOM.xlsx",
+   "location": "sheet 'BoM', cells A13:F13, row 13",
+   "reason": null,
+   "text": "Line Number: 1.10 | Part Number: IOSXE-CTRL-MODE | Description: IOS XE SD-WAN boot up mode for Unified image | Service Duration (Months): --- | Qty: 4",
+   "location_detail": {
+    "sheet": "BoM",
+    "cells": "A13:F13",
+    "row": 13
+   },
+   "parse_method": "openpyxl"
+  }
+ ],
+ "failed_citations": [],
+ "searched": [
+  {
+   "query": "On the BOM for the IHS Cisco buy (7571TE26Q00072), what part is line 1.10 and how many are needed?",
+   "solicitation": "all",
+   "results": 6
+  },
+  {
+   "query": "line 1.10 part number and quantity",
+   "solicitation": "7571TE26Q00072",
+   "results": 4
+  }
+ ],
+ "status": "answered",
+ "decision_reason": "all 1 citations verified against source text",
+ "run_id": "20261130-212421-f83da8",
+ "model": "qwen3-4b-instruct-16k",
+ "server": "http://localhost:11434/v1",
+ "prompt_version": "qa-v1",
+ "seconds": 95.2
+}

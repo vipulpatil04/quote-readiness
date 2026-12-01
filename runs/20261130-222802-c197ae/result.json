@@ -1,0 +1,68 @@
+{
+ "question": "How many cranial patient reference arrays does the VA Baltimore neurosurgery navigation RFQ (36C24526Q0502) ask us to price, and which line item is it?",
+ "rewritten": null,
+ "scope": "all",
+ "answer": "The VA Baltimore neurosurgery navigation RFQ (36C24526Q0502) asks for 4 cranial patient reference arrays, listed in line item description 'PATIENT REFERENCE ARRAY CRANIAL'.",
+ "citations": [
+  {
+   "chunk_id": "24d1ff1eb32e5328",
+   "quote": "1.1. CHARACTERISTICS:: 1.25. includes Software platform to map complex paths by integrating target deep-brain structures with patient-specific vascular and functional maps for multiple trajectories for neurosurgical approaches. | LINE ITEM DESCRIPTION: PATIENT REFERENCE ARRAY CRANIAL. | LINE ITEM Qty: 4",
+   "verified": true,
+   "match": "exact",
+   "ratio": 1.0,
+   "solicitation": "36C24526Q0502",
+   "file": "attachments/ROBOTIC NEUROLOGY EQUIPMENT SOFTWARE LINE ITEMS.xlsx",
+   "location": "sheet 'Sheet1', cells A30:I30, row 30",
+   "reason": null,
+   "text": "1.1. CHARACTERISTICS:: 1.25. includes Software platform to map complex paths by integrating target deep-brain structures with patient-specific vascular and functional maps for multiple trajectories for neurosurgical approaches. | LINE ITEM DESCRIPTION: PATIENT REFERENCE ARRAY CRANIAL. | LINE ITEM Qty: 4",
+   "location_detail": {
+    "sheet": "Sheet1",
+    "cells": "A30:I30",
+    "row": 30
+   },
+   "parse_method": "openpyxl"
+  },
+  {
+   "chunk_id": "2048a96232db8926",
+   "quote": "PATIENT REFERENCE ARRAY CRANIAL.",
+   "verified": true,
+   "match": "exact",
+   "ratio": 1.0,
+   "solicitation": "36C24526Q0502",
+   "file": "attachments/36C24526Q0502.pdf",
+   "location": "p. 26, section 'STORAGE BOX REGISTRATION ACCESSORIES'",
+   "reason": null,
+   "text": "36C24526Q0502\n\n PATIENT REFERENCE ARRAY CRANIAL.\n Contract Period: Base\n POP Begin:\n POP End:\n PRINCIPAL NAICS CODE: 541519 - Other Computer Related\n Services\n PRODUCT/SERVICE CODE: DA10 - IT and Telecom -\n Business Application/Application Development Software As A\n Service\n\n0026 2.00 EA ________________ ________________\n __ __\n\n STERILIZATION TRAY ACCESSORIES CRANIAL (1 OF 2).\n Contract Period: Base\n POP Begin:\n POP End:\n PRINCIPAL NAICS CODE: 541519 - Other Computer Related\n Services\n PRODUCT/SERVICE CODE: DA10 - IT and Telecom -\n Business Application/Application Development Software As A\n Service\n\n0027 2.00 EA ________________ ________________\n __ __\n\n PATIENT REFERENCE ATTACHMENT ARM.\n Contract Period: Base\n POP Begin:\n POP End:\n PRINCIPAL NAICS CODE: 541519 - Other Computer Related\n Services\n PRODUCT/SERVICE CODE: DA10 - IT and Telecom -\n Business Application/Application Development Software As A\n Service\n\n0028 2.00 EA ________________ ________________\n __ __\n\n STORAGE BOX UNSTERILE ACCESSORIES CRANIAL.\n Contract Period: Base\n POP Begin:\n POP End:\n PRINCIPAL NAICS CODE: 541519 - Other Computer Related\n Services\n PRODUCT/SERVICE CODE: DA10 - IT and Telecom -\n Business Application/Application Development Software As A\n Service\n\n0029 2.00 EA ________________ ________________\n\n Page 26 of 102",
+   "location_detail": {
+    "page": 26,
+    "section": "STORAGE BOX REGISTRATION ACCESSORIES"
+   },
+   "parse_method": "text_layer"
+  }
+ ],
+ "failed_citations": [],
+ "searched": [
+  {
+   "query": "How many cranial patient reference arrays does the VA Baltimore neurosurgery navigation RFQ (36C24526Q0502) ask us to price, and which line item is it?",
+   "solicitation": "all",
+   "results": 6
+  },
+  {
+   "query": "cranial patient reference arrays line item quantity",
+   "solicitation": "36C24526Q0502",
+   "results": 6
+  },
+  {
+   "query": "cranial reference arrays line item description",
+   "solicitation": "36C24526Q0502",
+   "results": 6
+  }
+ ],
+ "status": "answered",
+ "decision_reason": "all 2 citations verified against source text",
+ "run_id": "20261130-222802-c197ae",
+ "model": "qwen3-4b-instruct-16k",
+ "server": "http://localhost:11434/v1",
+ "prompt_version": "qa-v1",
+ "seconds": 133.2
+}

@@ -1,0 +1,27 @@
+{
+ "run_id": "20261130-215838-fbf502",
+ "run_type": "question",
+ "started": "2026-11-30T21:58:38-0600",
+ "prompt_version": "qa-v1",
+ "status": "stopped_at_limit",
+ "question": "For the Coast Guard forensic laptops RFQ, what are the minimum RAM, storage capacity and GPU memory an 'or equal' laptop has to have?",
+ "scope": "all",
+ "model": "qwen3-4b-instruct-16k",
+ "server": "http://localhost:11434/v1",
+ "llm": {
+  "base_url": "http://localhost:11434/v1",
+  "model": "qwen3-4b-instruct-16k",
+  "temperature": 0.2,
+  "max_tokens": 1200
+ },
+ "reason": "run ended: stopped_at_limit — no accepted final answer within 8 model turns",
+ "seconds": 269.7,
+ "finished": "2026-11-30T22:03:07-0600",
+ "steps": 20,
+ "tokens_in": 52335,
+ "tokens_out": 373,
+ "tool_errors": 0,
+ "repeated_calls": 0,
+ "model_calls": 8,
+ "tool_calls": 1
+}

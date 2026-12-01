@@ -1,0 +1,69 @@
+{
+ "question": "On the SIPI Dell desktops (140A2326Q0259), what hardware support has to be included with each machine, and for how long?",
+ "rewritten": null,
+ "scope": "all",
+ "answer": "The SIPI Dell desktops (140A2326Q0259) require two hardware support services: (1) Dell Limited Hardware Warranty Plus Service (SKU 717-8576), and (2) Onsite/In-Home Service After Remote Diagnosis (SKU 717-8534) for 3 years. The 3-year duration is specified in the table under 'Standard Hardware Support Service' with the description 'Onsite/In-Home Service After Remote Diagnosis, 3 Years'.",
+ "citations": [
+  {
+   "chunk_id": "81a681afaaa2101f",
+   "quote": "Module: Standard Hardware Support Service | Description: Onsite/In-Home Service After Remote Diagnosis, 3 Years | SKU: 717-8534",
+   "verified": true,
+   "match": "exact",
+   "ratio": 1.0,
+   "solicitation": "140A2326Q0259",
+   "file": "attachments/Attachment_1_Characteristics__SIPI_Desktops.docx",
+   "location": "table 1, row 36",
+   "reason": null,
+   "text": "Module: Standard Hardware Support Service | Description: Onsite/In-Home Service After Remote Diagnosis, 3 Years | SKU: 717-8534",
+   "location_detail": {
+    "section": null,
+    "table": 1,
+    "row": 36
+   },
+   "parse_method": "docx"
+  },
+  {
+   "chunk_id": "dff78a8447beda01",
+   "quote": "Module: Standard Hardware Support Service | Description: Dell Limited Hardware Warranty Plus Service | SKU: 717-8576",
+   "verified": true,
+   "match": "exact",
+   "ratio": 1.0,
+   "solicitation": "140A2326Q0259",
+   "file": "attachments/Attachment_1_Characteristics__SIPI_Desktops.docx",
+   "location": "table 1, row 37",
+   "reason": null,
+   "text": "Module: Standard Hardware Support Service | Description: Dell Limited Hardware Warranty Plus Service | SKU: 717-8576",
+   "location_detail": {
+    "section": null,
+    "table": 1,
+    "row": 37
+   },
+   "parse_method": "docx"
+  }
+ ],
+ "failed_citations": [],
+ "searched": [
+  {
+   "query": "On the SIPI Dell desktops (140A2326Q0259), what hardware support has to be included with each machine, and for how long?",
+   "solicitation": "all",
+   "results": 6
+  },
+  {
+   "query": "hardware support service duration for SIPI Dell desktops 140A2326Q0259",
+   "solicitation": "140A2326Q0259",
+   "results": 6
+  },
+  {
+   "query": "standard hardware support service description and duration for SIPI Dell desktops",
+   "solicitation": "140A2326Q0259",
+   "results": 6
+  }
+ ],
+ "status": "answered",
+ "decision_reason": "all 2 citations verified against source text",
+ "run_id": "20261130-222536-14d01a",
+ "model": "qwen3-4b-instruct-16k",
+ "server": "http://localhost:11434/v1",
+ "prompt_version": "qa-v1",
+ "seconds": 145.6
+}

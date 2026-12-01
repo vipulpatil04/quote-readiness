@@ -1,0 +1,27 @@
+{
+ "run_id": "20261130-222309-e5a6c8",
+ "run_type": "question",
+ "started": "2026-11-30T22:23:09-0600",
+ "prompt_version": "qa-v1",
+ "status": "finished",
+ "question": "For the OCC Palo Alto Unit 42 RFQ, 2031JW26Q00082, where do we send our quote, and can we mail a hard copy?",
+ "scope": "all",
+ "model": "qwen3-4b-instruct-16k",
+ "server": "http://localhost:11434/v1",
+ "llm": {
+  "base_url": "http://localhost:11434/v1",
+  "model": "qwen3-4b-instruct-16k",
+  "temperature": 0.2,
+  "max_tokens": 1200
+ },
+ "reason": "model reported the documents do not contain the answer; searched 3 queries",
+ "seconds": 106.8,
+ "finished": "2026-11-30T22:24:56-0600",
+ "steps": 11,
+ "tokens_in": 16171,
+ "tokens_out": 211,
+ "tool_errors": 0,
+ "repeated_calls": 0,
+ "model_calls": 4,
+ "tool_calls": 0
+}

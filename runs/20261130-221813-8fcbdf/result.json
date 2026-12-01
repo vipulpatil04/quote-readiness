@@ -1,0 +1,60 @@
+{
+ "question": "When are quotes due on the Offutt spectrum analyzer RFQ, FA460026Q0077?",
+ "rewritten": null,
+ "scope": "all",
+ "answer": "Quotes are due on August 18, 2026, at 11:00 AM Chicago time.",
+ "citations": [
+  {
+   "chunk_id": "c6756a3ce99e028d",
+   "quote": "response_deadline: 2026-08-18T11:00:00-05:00",
+   "verified": true,
+   "match": "exact",
+   "ratio": 1.0,
+   "solicitation": "FA460026Q0077",
+   "file": "notice.json",
+   "location": "field response_deadline",
+   "reason": null,
+   "text": "response_deadline: 2026-08-18T11:00:00-05:00",
+   "location_detail": {
+    "json_path": "response_deadline"
+   },
+   "parse_method": "json"
+  },
+  {
+   "chunk_id": "fccfccec88f36f67",
+   "quote": "response_deadline_time_zone: America/Chicago",
+   "verified": true,
+   "match": "exact",
+   "ratio": 1.0,
+   "solicitation": "FA460026Q0077",
+   "file": "notice.json",
+   "location": "field response_deadline_time_zone",
+   "reason": null,
+   "text": "response_deadline_time_zone: America/Chicago",
+   "location_detail": {
+    "json_path": "response_deadline_time_zone"
+   },
+   "parse_method": "json"
+  }
+ ],
+ "failed_citations": [],
+ "searched": [
+  {
+   "query": "When are quotes due on the Offutt spectrum analyzer RFQ, FA460026Q0077?",
+   "solicitation": "all",
+   "results": 6
+  },
+  {
+   "query": "quote deadline or submission date",
+   "solicitation": "FA460026Q0077",
+   "results": 6
+  }
+ ],
+ "status": "answered",
+ "decision_reason": "all 2 citations verified against source text",
+ "run_id": "20261130-221813-8fcbdf",
+ "model": "qwen3-4b-instruct-16k",
+ "server": "http://localhost:11434/v1",
+ "prompt_version": "qa-v1",
+ "seconds": 65.2
+}

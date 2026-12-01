@@ -1,0 +1,27 @@
+{
+ "run_id": "20261130-221120-37b03c",
+ "run_type": "question",
+ "started": "2026-11-30T22:11:20-0600",
+ "prompt_version": "qa-v1",
+ "status": "no_final",
+ "question": "What is the small business size standard for the Offutt spectrum analyzer set-aside, FA460026Q0077?",
+ "scope": "all",
+ "model": "qwen3-4b-instruct-16k",
+ "server": "http://localhost:11434/v1",
+ "llm": {
+  "base_url": "http://localhost:11434/v1",
+  "model": "qwen3-4b-instruct-16k",
+  "temperature": 0.2,
+  "max_tokens": 1200
+ },
+ "reason": "run ended: no_final — model answered in plain text twice instead of calling the final tool",
+ "seconds": 413.3,
+ "finished": "2026-11-30T22:18:13-0600",
+ "steps": 15,
+ "tokens_in": 41219,
+ "tokens_out": 536,
+ "tool_errors": 0,
+ "repeated_calls": 0,
+ "model_calls": 6,
+ "tool_calls": 1
+}

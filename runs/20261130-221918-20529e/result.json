@@ -1,0 +1,64 @@
+{
+ "question": "On the VA teleradiology cost worksheet, how many CT exam reads a year does the VA estimate, and what is the total across all exam types?",
+ "rewritten": null,
+ "scope": "all",
+ "answer": "The VA estimates 15,173 CT exam reads per year. The total across all exam types is not explicitly stated in the documents, but the worksheet lists CT exams at 15,173, general radiology at 30,931, ultrasound at 4,211, and MR exams at 1,983.",
+ "citations": [
+  {
+   "chunk_id": "e6201d1791977d38",
+   "quote": "Item #: 2 | Description: CT Exams | Qty: 15173 | Unit: EA",
+   "verified": true,
+   "match": "exact",
+   "ratio": 1.0,
+   "solicitation": "36C26226Q1184",
+   "file": "attachments/Draft Cost WorksheetTeleradradiology Interpretation Services.xlsx",
+   "location": "sheet 'Total all sites', cells A7:N7, row 7",
+   "reason": null,
+   "text": "Item #: 2 | Description: CT Exams | Qty: 15173 | Unit: EA | Total $: 0 | OY1 ↑: 0 | OY2 ↑: 0 | calc2 (hidden column): 0",
+   "location_detail": {
+    "sheet": "Total all sites",
+    "cells": "A7:N7",
+    "row": 7
+   },
+   "parse_method": "openpyxl"
+  },
+  {
+   "chunk_id": "c27c3feb435dbd5d",
+   "quote": "Item # | Description | Qty | Unit | Est. Cost | Total $ | OY1 ↑ | calc (hidden column) | OY2 ↑ | calc2 (hidden column) | Column K | Column L | Column M | Column N",
+   "verified": true,
+   "match": "exact",
+   "ratio": 1.0,
+   "solicitation": "36C26226Q1184",
+   "file": "attachments/Draft Cost WorksheetTeleradradiology Interpretation Services.xlsx",
+   "location": "sheet 'Total all sites', cells A5:N16",
+   "reason": null,
+   "text": "| Item # | Description | Qty | Unit | Est. Cost | Total $ | OY1 ↑ | calc (hidden column) | OY2 ↑ | calc2 (hidden column) | Column K | Column L | Column M | Column N |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | General Radiology (Plain Film & X-Ray) | 30931 | EA |  | 0 | 0 | 35 | 0 | 35 |  |  |  |  |\n| 2 | CT Exams | 15173 | EA |  | 0 | 0 |  | 0 | 0 |  |  |  |  |\n| 3 | Ultrasound (US) Exams | 4211 | EA |  | 0 | 0 | 95 | 0 | 95 |  |  |  |  |\n| 4 | MR Exams | 1983 | EA |  | 0 | 0 |  | 0 | 0 |  |  |  |  |\n| 5 | MRI Cardiac - cpt code 75557, 75559 & 75561 | 1 | EA |  | 0 | 0 | 340 | 0 | 340 |  |  |  |  |\n| 6 | Nuclear Medicine | 501 | EA |  | 0 | 0 | 200 | 0 | 200 |  |  |  |  |\n| 7 | PET/CT | 1 | EA |  | 0 | 0 | 280 | 0 | 280 |  |  |  |  |\n| 8 | 3D Mammography | 800 | EA |  | 0 | 0 | 200 | 0 | 200 |  |  |  |  |\n| 9 | Computer Tomography, Heart with 75572 | 1 | EA |  | 0 | 0 | 290 | 0 | 290 |  |  |  |  |\n| 10 | Computer Tomography, Heart with 75573 | 1 | EA |  | 0 | 0 | 395 | 0 |  |  |  |  |  |\n|  |  | 53603 |  | TOTAL | 0 | 0 |  | 0 |  |  |  |  |  |",
+   "location_detail": {
+    "sheet": "Total all sites",
+    "cells": "A5:N16",
+    "header_row": 5
+   },
+   "parse_method": "openpyxl"
+  }
+ ],
+ "failed_citations": [],
+ "searched": [
+  {
+   "query": "On the VA teleradiology cost worksheet, how many CT exam reads a year does the VA estimate, and what is the total across all exam types?",
+   "solicitation": "all",
+   "results": 6
+  },
+  {
+   "query": "VA teleradiology cost worksheet CT exam reads per year total across all exam types",
+   "solicitation": "36C26226Q1184",
+   "results": 6
+  }
+ ],
+ "status": "answered",
+ "decision_reason": "all 2 citations verified against source text",
+ "run_id": "20261130-221918-20529e",
+ "model": "qwen3-4b-instruct-16k",
+ "server": "http://localhost:11434/v1",
+ "prompt_version": "qa-v1",
+ "seconds": 231.0
+}

@@ -1,0 +1,27 @@
+{
+ "run_id": "20261130-212421-f83da8",
+ "run_type": "question",
+ "started": "2026-11-30T21:24:21-0600",
+ "prompt_version": "qa-v1",
+ "status": "finished",
+ "question": "On the BOM for the IHS Cisco buy (7571TE26Q00072), what part is line 1.10 and how many are needed?",
+ "scope": "all",
+ "model": "qwen3-4b-instruct-16k",
+ "server": "http://localhost:11434/v1",
+ "llm": {
+  "base_url": "http://localhost:11434/v1",
+  "model": "qwen3-4b-instruct-16k",
+  "temperature": 0.2,
+  "max_tokens": 1200
+ },
+ "reason": "all 1 citations verified against source text",
+ "seconds": 95.2,
+ "finished": "2026-11-30T21:25:56-0600",
+ "steps": 7,
+ "tokens_in": 4254,
+ "tokens_out": 180,
+ "tool_errors": 0,
+ "repeated_calls": 0,
+ "model_calls": 2,
+ "tool_calls": 0
+}

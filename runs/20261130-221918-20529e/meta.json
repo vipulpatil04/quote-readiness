@@ -1,0 +1,27 @@
+{
+ "run_id": "20261130-221918-20529e",
+ "run_type": "question",
+ "started": "2026-11-30T22:19:18-0600",
+ "prompt_version": "qa-v1",
+ "status": "finished",
+ "question": "On the VA teleradiology cost worksheet, how many CT exam reads a year does the VA estimate, and what is the total across all exam types?",
+ "scope": "all",
+ "model": "qwen3-4b-instruct-16k",
+ "server": "http://localhost:11434/v1",
+ "llm": {
+  "base_url": "http://localhost:11434/v1",
+  "model": "qwen3-4b-instruct-16k",
+  "temperature": 0.2,
+  "max_tokens": 1200
+ },
+ "reason": "all 2 citations verified against source text",
+ "seconds": 231.0,
+ "finished": "2026-11-30T22:23:09-0600",
+ "steps": 11,
+ "tokens_in": 21882,
+ "tokens_out": 357,
+ "tool_errors": 0,
+ "repeated_calls": 0,
+ "model_calls": 4,
+ "tool_calls": 1
+}

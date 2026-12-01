@@ -1,0 +1,42 @@
+{
+ "question": "What time on September 11, 2026 are quotes due for the Coast Guard forensic laptops RFQ 70Z02326Q72110005?",
+ "scope": "all",
+ "status": "declined",
+ "citations": [],
+ "failed_citations": [],
+ "searched": [
+  {
+   "query": "What time on September 11, 2026 are quotes due for the Coast Guard forensic laptops RFQ 70Z02326Q72110005?",
+   "solicitation": "all",
+   "results": 6
+  },
+  {
+   "query": "quotes due time for Coast Guard forensic laptops RFQ 70Z02326Q72110005",
+   "solicitation": "70Z02326Q72130001",
+   "results": 6
+  },
+  {
+   "query": "response deadline time for RFQ 70Z02326Q72110005",
+   "solicitation": "70Z02326Q72130001",
+   "results": 6
+  },
+  {
+   "query": "deadline time for RFQ 70Z02326Q72110005 in September 2026",
+   "solicitation": "70Z02326Q72130001",
+   "results": 6
+  },
+  {
+   "query": "response deadline time for RFQ 70Z02326Q72110005 in September 2026",
+   "solicitation": "70Z02326Q72130001",
+   "results": 6
+  }
+ ],
+ "answer": "I could not produce a verified answer.",
+ "decision_reason": "run ended: no_final — model answered in plain text twice instead of calling the final tool",
+ "draft_answer": "{ \"answer\": \"Quotes for the Coast Guard forensic laptops RFQ 70Z02326Q72110005 are due at 13:00 (1:00 PM) on September 11, 2026, in the America/New_York time zone.\", \"found\": true, \"citations\": [ {\"chunk_id\": \"ab6604c04bd36317\", \"quote\": \"response_deadline: 2026-09-11T13:00:00-04:00\"}, {\"chunk_id\": \"ab6604c04bd36317\", \"quote\": \"response_deadline_time_zone: America/New_York\"} ] }",
+ "run_id": "20261130-220307-99b409",
+ "model": "qwen3-4b-instruct-16k",
+ "server": "http://localhost:11434/v1",
+ "prompt_version": "qa-v1",
+ "seconds": 492.3
+}

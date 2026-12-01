@@ -1,0 +1,645 @@
+{
+ "input": {},
+ "output": [
+  {
+   "chunk_id": "a51f4be2e057cfb4",
+   "file": "notice.json",
+   "location": "field solicitation_number",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "6f3e1cbd92b1ddfe",
+   "file": "notice.json",
+   "location": "field title",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "edc742912f8f6878",
+   "file": "notice.json",
+   "location": "field notice_type",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "83fbd05ddebf760d",
+   "file": "notice.json",
+   "location": "field posted",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "238646f6bee47034",
+   "file": "notice.json",
+   "location": "field response_deadline",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "7d0132944a54a34d",
+   "file": "notice.json",
+   "location": "field response_deadline_time_zone",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "2cffac99d083b722",
+   "file": "notice.json",
+   "location": "field set_aside",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "dc114c6b38c2a4ba",
+   "file": "notice.json",
+   "location": "field naics",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "4b8973cc188b6a50",
+   "file": "notice.json",
+   "location": "field product_service_code",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "5090a7ba88801429",
+   "file": "notice.json",
+   "location": "field place_of_performance",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "b36e4c0146289242",
+   "file": "notice.json",
+   "location": "field solicitation_number",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "a074168a2c326237",
+   "file": "notice.json",
+   "location": "field title",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "b1a3d909397663de",
+   "file": "notice.json",
+   "location": "field notice_type",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "bad6c9c341019597",
+   "file": "notice.json",
+   "location": "field posted",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "f55faf8185c1dff2",
+   "file": "notice.json",
+   "location": "field response_deadline",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "abd6314084466328",
+   "file": "notice.json",
+   "location": "field response_deadline_time_zone",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "ac73bb9c8e298935",
+   "file": "notice.json",
+   "location": "field set_aside",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "e423f2c504c3c325",
+   "file": "notice.json",
+   "location": "field naics",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "7e7d95a9f9ed4989",
+   "file": "notice.json",
+   "location": "field product_service_code",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "fbc86374d0e1fc4a",
+   "file": "notice.json",
+   "location": "field place_of_performance",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "ef588b93310b41d3",
+   "file": "notice.json",
+   "location": "field solicitation_number",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "6f2b3fd9a49f8e62",
+   "file": "notice.json",
+   "location": "field title",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "6e7f59c822e58647",
+   "file": "notice.json",
+   "location": "field notice_type",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "edb36f92697a9e32",
+   "file": "notice.json",
+   "location": "field posted",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "9e09917250285f1f",
+   "file": "notice.json",
+   "location": "field response_deadline",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "1e2778aa005b5246",
+   "file": "notice.json",
+   "location": "field response_deadline_time_zone",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "ee14f8ab81bdf96b",
+   "file": "notice.json",
+   "location": "field set_aside",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "6c28f844d6dddb50",
+   "file": "notice.json",
+   "location": "field naics",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "ddb1c1eae207a5ee",
+   "file": "notice.json",
+   "location": "field product_service_code",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "62ecdcd90c0a1488",
+   "file": "notice.json",
+   "location": "field place_of_performance",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "eb80db146f81f5c3",
+   "file": "notice.json",
+   "location": "field solicitation_number",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "3d3f85d69fb23b17",
+   "file": "notice.json",
+   "location": "field title",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "8eeb31800c6e6b89",
+   "file": "notice.json",
+   "location": "field notice_type",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "6c2af68df131ae96",
+   "file": "notice.json",
+   "location": "field posted",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "aebbef984d764965",
+   "file": "notice.json",
+   "location": "field response_deadline",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "c54fb80248221035",
+   "file": "notice.json",
+   "location": "field response_deadline_time_zone",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "97f094934934314a",
+   "file": "notice.json",
+   "location": "field set_aside",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "c8da636d0299cca9",
+   "file": "notice.json",
+   "location": "field naics",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "6d8a20f3ee85e477",
+   "file": "notice.json",
+   "location": "field product_service_code",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "a5f1894ae537c117",
+   "file": "notice.json",
+   "location": "field place_of_performance",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "a6394c9e6c7c655f",
+   "file": "notice.json",
+   "location": "field solicitation_number",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "0a47ea569a8b21af",
+   "file": "notice.json",
+   "location": "field title",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "f5a5506fbb0fbe44",
+   "file": "notice.json",
+   "location": "field notice_type",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "13c0159d843ef142",
+   "file": "notice.json",
+   "location": "field posted",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "e5d37be93c15c13b",
+   "file": "notice.json",
+   "location": "field response_deadline",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "98078dd2f590fc0b",
+   "file": "notice.json",
+   "location": "field response_deadline_time_zone",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "20a519b042971825",
+   "file": "notice.json",
+   "location": "field set_aside",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "0f6d23f1184f2f34",
+   "file": "notice.json",
+   "location": "field naics",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "bdc29d3a1417450e",
+   "file": "notice.json",
+   "location": "field product_service_code",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "7c2d437c1d7dd061",
+   "file": "notice.json",
+   "location": "field place_of_performance",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "ba8905332ef7f1ee",
+   "file": "notice.json",
+   "location": "field solicitation_number",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "22f3bb93119b7732",
+   "file": "notice.json",
+   "location": "field title",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "7495e40e823c5d77",
+   "file": "notice.json",
+   "location": "field notice_type",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "4778b4826c69e33e",
+   "file": "notice.json",
+   "location": "field posted",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "ab6604c04bd36317",
+   "file": "notice.json",
+   "location": "field response_deadline",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "2d6e589fa034ad73",
+   "file": "notice.json",
+   "location": "field response_deadline_time_zone",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "6c63dfec169d7b1a",
+   "file": "notice.json",
+   "location": "field set_aside",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "20cf281d087a0120",
+   "file": "notice.json",
+   "location": "field naics",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "a79b3786951363af",
+   "file": "notice.json",
+   "location": "field product_service_code",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "91935bcb044db503",
+   "file": "notice.json",
+   "location": "field place_of_performance",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "d3accb0427117d68",
+   "file": "notice.json",
+   "location": "field solicitation_number",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "f4d2e957849eb120",
+   "file": "notice.json",
+   "location": "field title",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "486f4c04bc5add82",
+   "file": "notice.json",
+   "location": "field notice_type",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "67dd52eb3e527753",
+   "file": "notice.json",
+   "location": "field posted",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "8afc2456350cc1d2",
+   "file": "notice.json",
+   "location": "field response_deadline",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "c0e8918622fe9cb9",
+   "file": "notice.json",
+   "location": "field response_deadline_time_zone",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "07fb6407c2206e57",
+   "file": "notice.json",
+   "location": "field set_aside",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "ea25beef19633ecc",
+   "file": "notice.json",
+   "location": "field naics",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "46b702adce8f8ecb",
+   "file": "notice.json",
+   "location": "field product_service_code",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "912754fb0b4f4309",
+   "file": "notice.json",
+   "location": "field place_of_performance",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "588becaefb527c70",
+   "file": "notice.json",
+   "location": "field solicitation_number",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "012867c9fe1fce9c",
+   "file": "notice.json",
+   "location": "field title",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "d827c339c5c9fc8e",
+   "file": "notice.json",
+   "location": "field notice_type",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "9afeebbccf80b3ee",
+   "file": "notice.json",
+   "location": "field posted",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "c6756a3ce99e028d",
+   "file": "notice.json",
+   "location": "field response_deadline",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "fccfccec88f36f67",
+   "file": "notice.json",
+   "location": "field response_deadline_time_zone",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "f567a15c26fb3e64",
+   "file": "notice.json",
+   "location": "field set_aside",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "bcfae82f10c68291",
+   "file": "notice.json",
+   "location": "field naics",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "eb921c62d19ec927",
+   "file": "notice.json",
+   "location": "field product_service_code",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  },
+  {
+   "chunk_id": "1046d3e6e0fdf561",
+   "file": "notice.json",
+   "location": "field place_of_performance",
+   "found_by": null,
+   "scores": null,
+   "fused": null
+  }
+ ]
+}
