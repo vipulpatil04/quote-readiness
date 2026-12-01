@@ -22,3 +22,11 @@ Decisions:
      English header lines lifted the ratio; OCR spot check flagged 30% word overlap. Added no-vowel-token ratio (0.275) -> page re-read by OCR (conf 94.5).
   2. Price Sheet xlsx: merged title row 4 chosen as header (every column = "Period: Option Base..."). Header detection now counts distinct values -> row 5 (CLIN/Title/...).
 - Known gaps: tables on OCR'd pages are text only (FA460026Q0077 synopsis pp.5-29, 2015-4265.pdf); DOCX has no page numbers.
+
+## 2026-11-30 agent v1 first run (E7, BOM line 1.10)
+- Correct answer, 1 exact verified citation, 3 model turns (search -> read_more -> final_answer), 199 s total.
+- Prompt processing dominates: turn 1 = 2095 tokens in / 54 out took 120 s. Measured prompt eval fell from 56 tok/s (fresh) to ~26 tok/s
+  because the machine was swapping (3.3 GB swap used; Chrome ~3 GB; 16k-context model 5.4 GB RSS). Embedding calls do NOT evict the LLM.
+- Actions: initial passages 8x700 -> 6x600 chars; retest with browser closed. Option to measure: 8k context variant (-1.2 GB KV cache).
+- Retrieval fix found while testing: per-file cap (4) made rows of one big BOM unreachable; added exact-identifier ranking list
+  (part/line/CLIN numbers) to RRF -> line 1.10 now rank 1.
