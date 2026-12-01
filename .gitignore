@@ -6,3 +6,4 @@ models/
 *.gguf
 cache/
 .claude/
+.claude/

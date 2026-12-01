@@ -1,0 +1,21 @@
+2026-11-30 21:05:29 qwen3-4b-instruct-16k        gpu0   wall= 117.7s load= 44.0s prompt=3018 tok @   41.2 tok/s  gen @   9.1 tok/s
+2026-11-30 21:05:58 qwen3-4b-instruct-16k        gpu1   wall=  29.7s load=  0.0s prompt=3018 tok @  103.7 tok/s  gen @   8.9 tok/s
+2026-11-30 21:06:40 qwen3-4b-instruct-16k        gpu2   wall=  41.4s load=  0.0s prompt=3018 tok @   80.0 tok/s  gen @   0.9 tok/s
+NAME                            ID              SIZE      PROCESSOR          CONTEXT    RUNNER      UNTIL              
+qwen3-4b-instruct-16k:latest    331be2a4505d    3.3 GB    82%/18% CPU/GPU    16384      llamacpp    4 minutes from now    
+
+memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+661 MiB, 2048 MiB, 0 %
+
+== fair comparison 2026-11-30 21:09:20
+qwen3-4b-instruct-16k    cpu-only427  wall=  87.0s prompt=3028@  48.3 tok/s gen=75@  4.9 tok/s vram=0 MiB | 5.1 GB 100% CPU
+qwen3-4b-instruct-16k    cpu-only168  wall=  99.6s prompt=3028@  35.6 tok/s gen=69@  4.9 tok/s vram=0 MiB | 5.1 GB 100% CPU
+qwen3-4b-instruct-16k    gpu-auto389  wall= 139.0s prompt=3028@  26.7 tok/s gen=71@  3.0 tok/s vram=0 MiB | 5.1 GB 100% CPU
+qwen3-4b-instruct-16k    gpu-auto053  wall= 115.9s prompt=3028@  31.7 tok/s gen=79@  4.8 tok/s vram=0 MiB | 5.1 GB 100% CPU
+qwen3-4b-instruct-8k     gpu-auto045  wall=  51.9s prompt=3028@ 107.9 tok/s gen=79@  5.3 tok/s vram=697 MiB | 2.1 GB 71%/29% CPU/GPU
+qwen3-4b-instruct-8k     gpu-auto556  wall=  43.1s prompt=3028@ 105.9 tok/s gen=72@  5.0 tok/s vram=697 MiB | 2.1 GB 71%/29% CPU/GPU
+[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25h== rerun after unload (browser closed) 2026-11-30 21:18:48
+qwen3-4b-instruct-16k    gpu16k-a225  wall=  47.6s prompt=3031@ 108.3 tok/s gen=78@  4.8 tok/s vram=657 MiB | 3.3 GB 82%/18% CPU/GPU
+qwen3-4b-instruct-16k    gpu16k-b424  wall=  42.6s prompt=3031@ 105.6 tok/s gen=70@  5.1 tok/s vram=657 MiB | 3.3 GB 82%/18% CPU/GPU
+qwen3-4b-instruct-16k    cpu16k-a094  wall= 112.9s prompt=3031@  33.1 tok/s gen=88@  4.9 tok/s vram=0 MiB | 5.1 GB 100% CPU
+qwen3-4b-instruct-16k    cpu16k-b551  wall= 110.6s prompt=3031@  32.8 tok/s gen=87@  4.9 tok/s vram=0 MiB | 5.1 GB 100% CPU

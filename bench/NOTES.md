@@ -30,3 +30,18 @@ Decisions:
 - Actions: initial passages 8x700 -> 6x600 chars; retest with browser closed. Option to measure: 8k context variant (-1.2 GB KV cache).
 - Retrieval fix found while testing: per-file cap (4) made rows of one big BOM unreachable; added exact-identifier ranking list
   (part/line/CLIN numbers) to RRF -> line 1.10 now rank 1.
+
+## 2026-11-30 GPU enabled (GeForce MX450, 2 GB, CUDA 13.2, driver 595.99 open)
+Root cause it was unused: NVIDIA kernel module installed only for old kernel 7.0.0-31; running 7.0.0-42 had none.
+Fix: `apt install linux-modules-nvidia-595-open-$(uname -r)` + hwe meta package; `modprobe nvidia`; restart ollama (Ollama sees 1.6 GiB usable).
+
+Same 3k-token prompt, qwen3-4b-instruct Q4_K_M, browser closed, model unloaded between configs (raw: bench/gpu_vs_cpu.txt):
+| config | layers on GPU | VRAM | RAM (ollama ps) | prompt tok/s | gen tok/s | wall |
+|---|---|---|---|---|---|---|
+| 16k ctx, CPU only (num_gpu 0) | 0% | 0 | 5.1 GB | 33 | 4.9 | 111 s |
+| 16k ctx, GPU auto | 18% | 657 MiB | 3.3 GB | 106 | 5.0 | 45 s |
+| 8k ctx, GPU auto | 29% | 697 MiB | 2.1 GB | 106 | 5.1 | 47 s |
+- Prompt processing 3.2x faster with only 18% of layers offloaded (CUDA does the big matmuls of prompt eval); generation unchanged (memory-bandwidth bound on CPU).
+- 8k gave no extra speed -> keep 16k for context headroom.
+- Pitfall: first comparison was invalid: after a num_gpu=0 request Ollama kept the CPU-only runner for later requests. Unload between configs.
+- E7 end-to-end: 199 s (CPU, swapping) -> 95 s (GPU, no swap). Model turns 27 s + 26 s.
