@@ -1,0 +1,36 @@
+{
+ "solicitation": "7571TE26Q00072",
+ "checked_by_human": false,
+ "drafted_by": "Claude (AI) from notice.json, Combined Synopsis pp.1-2, SOW and BOM; author must verify each line against the documents and then set checked_by_human=true",
+ "fields": {
+  "solicitation_number": {"any_of": ["7571TE26Q00072"]},
+  "title": {"any_of": ["cisco"]},
+  "notice_type": {"any_of": ["combined"]},
+  "agency": {"any_of": ["indian health", "ihs", "health and human", "hhs"]},
+  "office": {"any_of": ["indian health", "ihs", "hhs", "rockville"]},
+  "contacts": {"any_of": ["carlton taylor", "carlton.taylor"]},
+  "issue_date": {"any_of": ["2026-07-13", "july 13", "13 july"]},
+  "response_deadline": {"all_of": [["2026-07-22", "july 22", "22 july", "7/22"], ["12:00", "12 pm", "12pm", "noon"]]},
+  "questions_deadline": {"all_of": [["2026-07-17", "7/17", "july 17", "17 july"], ["12:00", "12 pm", "12pm", "noon"]]},
+  "set_aside": {"any_of": ["buy indian", "indian economic", "iee", "biciv"]},
+  "naics_code": {"any_of": ["541519"]},
+  "size_standard": {"any_of": ["150"]},
+  "product_service_code": {"any_of": ["7g21"]},
+  "place_of_delivery": {"any_of": ["rockville", "albuquerque", "tucson", "bill of materials", "bom"]},
+  "delivery_or_period_of_performance": {"any_of": ["60 days", "60 day"]},
+  "contract_type": {"any_of": ["firm fixed", "firm-fixed", "ffp"]},
+  "evaluation_basis": {"any_of": ["lowest price technically acceptable", "lpta"]},
+  "brand_requirement": {"all_of": [["brand_name_only", "brand name only", "brand-name only"], ["cisco"]]},
+  "submission_method": {"any_of": ["carlton.taylor@hhs.gov"]},
+  "required_submission_documents": {"all_of": [["52.212-3", "representation"], ["reseller", "authorized"]]},
+  "other_requirements": {"any_of": ["authorized", "grey market", "gray market", "smart account", "smart virtual"]},
+  "line_items": {"all_of": [["c8375-e-g2"], ["iosxe-ctrl-mode"]]},
+  "amendments": {"null": true},
+  "suitable_for_it_reseller": {"all_of": [["partly", "no", "yes"], ["indian", "iee", "set-aside", "set aside"]]}
+ },
+ "issues": [
+  {"id": "G1", "kind": "gap", "match_any": ["indian economic enterprise", "iee", "representation form"], "note": "52.226-7 requires the IHS Indian Economic Enterprise Representation form, which is not in the package."},
+  {"id": "G2", "kind": "gap", "match_any": ["est", "edt", "time zone", "timezone"], "note": "Questions due 7/17/2026 12pm 'EST' during daylight time (EDT); notice gives America/New_York. Minor, but a rep should confirm."}
+ ],
+ "must_not_raise": ["Several delivery addresses (Rockville, Albuquerque, Tucson) are not a conflict: the BOM assigns units per site"]
+}

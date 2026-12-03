@@ -1,0 +1,27 @@
+{
+ "run_id": "20261201-002224-4745ff",
+ "run_type": "question",
+ "started": "2026-12-01T00:22:24-0600",
+ "prompt_version": "qa-v2",
+ "status": "finished_forced",
+ "question": "What time on September 11, 2026 are quotes due for the Coast Guard forensic laptops RFQ 70Z02326Q72110005?",
+ "scope": "all",
+ "model": "qwen3-4b-instruct-16k",
+ "server": "http://localhost:11434/v1",
+ "llm": {
+  "base_url": "http://localhost:11434/v1",
+  "model": "qwen3-4b-instruct-16k",
+  "temperature": 0.2,
+  "max_tokens": 1200
+ },
+ "reason": "all 1 citations verified against source text (run ended: finished_forced)",
+ "seconds": 505.0,
+ "finished": "2026-12-01T00:30:49-0600",
+ "steps": 18,
+ "tokens_in": 49103,
+ "tokens_out": 547,
+ "tool_errors": 0,
+ "repeated_calls": 1,
+ "model_calls": 7,
+ "tool_calls": 2
+}

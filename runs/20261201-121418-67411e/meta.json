@@ -1,0 +1,17 @@
+{
+ "run_id": "20261201-121418-67411e",
+ "run_type": "question",
+ "started": "2026-12-01T12:14:18-0600",
+ "prompt_version": "qa-v2",
+ "status": "running",
+ "question": "How many cranial patient reference arrays does the VA Baltimore neurosurgery navigation RFQ (36C24526Q0502) ask us to price, and which line item is it?",
+ "scope": "all",
+ "model": "qwen3-4b-instruct-16k",
+ "server": "http://localhost:11434/v1",
+ "llm": {
+  "base_url": "http://localhost:11434/v1",
+  "model": "qwen3-4b-instruct-16k",
+  "temperature": 0.2,
+  "max_tokens": 1200
+ }
+}

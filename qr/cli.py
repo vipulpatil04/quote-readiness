@@ -29,6 +29,16 @@ def main(argv=None):
     p.add_argument("--max-steps", type=int, default=8)
     p.add_argument("--json", action="store_true", help="print the full result as JSON")
 
+    p = sub.add_parser("task", help="quote-readiness package (intake, conflicts, questions, PDF) for solicitation(s)")
+    p.add_argument("sols", nargs="*", help="solicitation folder names (default: all 8)")
+    p.add_argument("--max-steps", type=int, default=20)
+    p.add_argument("--repeat", type=int, default=1)
+
+    sub.add_parser("eval-task", help="score task runs vs evals/cases/task_expected/, repeat spread, completion table")
+
+    p = sub.add_parser("ui", help="start the local chat interface at http://localhost:8501")
+    p.add_argument("--port", type=int, default=8501)
+
     p = sub.add_parser("eval", help="run eval cases and save scored results to evals/results/")
     p.add_argument("--set", default="qa_examples.jsonl", help="case file in evals/cases/")
     p.add_argument("--only", nargs="*", help="case ids")
@@ -36,6 +46,33 @@ def main(argv=None):
     p.add_argument("--scope", default="all")
 
     a = ap.parse_args(argv)
+    if a.cmd == "eval-task":
+        from .evals.task_score import run_task_evals
+        run_task_evals()
+        return
+    if a.cmd == "ui":
+        import subprocess
+        import sys
+        print(f"open http://localhost:{a.port}")
+        subprocess.run([sys.executable, "-m", "streamlit", "run", str(ROOT / "qr" / "ui" / "app.py"),
+                        "--server.port", str(a.port), "--server.address", "127.0.0.1",
+                        "--browser.gatherUsageStats", "false"])
+        return
+    if a.cmd == "task":
+        from .agent.task import run_task
+        from .config import DATA_DIR
+        sols = a.sols or sorted(p.name for p in DATA_DIR.iterdir() if p.is_dir())
+        for _ in range(a.repeat):
+            for s in sols:
+                try:
+                    r = run_task(s, max_steps=a.max_steps)
+                    st = r["stats"]
+                    print(f"{s}: {r['status']} fields {st['fields_recorded']}/{st['fields_total']} conflicts {len(r['conflicts'])} "
+                          f"gaps {len(r['gaps'])} steps {st['steps']} tool_errors {st['tool_errors']} repeated {st['repeated_calls']} "
+                          f"tokens {st['tokens_in']}/{st['tokens_out']} {r['seconds']} s -> outputs/{s}/task.pdf (run {r['run_id']})", flush=True)
+                except Exception as e:
+                    print(f"{s}: CRASH {type(e).__name__}: {e}", flush=True)
+        return
     if a.cmd == "eval":
         from .evals.run import run_qa
         run_qa(a.set, a.only, a.scope, a.repeat)

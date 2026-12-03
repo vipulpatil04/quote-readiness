@@ -1,59 +1,82 @@
-# Quote-readiness agent: project guide
+# Quote readiness
 
-> **Start with [ASSESSMENT.md](ASSESSMENT.md).** It explains the task. This guide covers the rules.
+Reads US government solicitation packages (PDF, Word, Excel, SAM.gov notice), answers questions about them with
+citations, and prepares a quote-readiness package (intake sheet, conflicts and gaps, draft questions for the contracting
+officer, PDF) — on open-weight models served locally. Every run leaves a step-by-step trace; a local web interface
+shows answers, sources and every step.
 
-You set up the whole project yourself. This folder contains only the documents, the solicitation files in `data/` (see `data/README.md`) and two example files in `examples/`.
+Docs: [ARCHITECTURE.md](ARCHITECTURE.md) · [MODELS.md](MODELS.md) · [EVALS.md](EVALS.md) · [DECISIONS.md](DECISIONS.md) ·
+[AI_LOG.md](AI_LOG.md) · original brief: [ASSESSMENT.md](ASSESSMENT.md), [PROJECT_GUIDE.md](PROJECT_GUIDE.md) (the provided README), [FAQ.md](FAQ.md)
 
-When you submit, replace this guide with your own README.
+## Hardware and models (what this was built and measured on)
 
-## Models
+| | |
+|---|---|
+| Machine | Laptop, Intel i5-1135G7 (4C/8T), **15 GB RAM**, NVIDIA GeForce **MX450 2 GB** (1.6 GB usable), Ubuntu 24.04 |
+| Language model | `qwen3:4b-instruct` (Qwen3-4B-Instruct-2507), **4.0 B, Q4_K_M GGUF (2.5 GB)**, 16k context, served by **Ollama 0.40** (OpenAI-compatible API); 18% of layers on the GPU |
+| Embeddings | `nomic-embed-text` v1.5, 137 M, F16 GGUF (274 MB), same Ollama server |
+| OCR | Tesseract 5.3.4 (system package), 300 dpi |
+| Full parse | **~2 min** for 41 files (33 attachments + 8 notices) + **~8.5 min** one-time embedding of 2 080 chunks |
+| One question | 40 s - 8 min (median ~2-4 min) |
+| One task run | see EVALS.md (completion table; ~10-30 min per solicitation) |
 
-There are three rules. Everything else is your decision.
+## Setup (fresh clone)
 
-1. **Open-weight models only, and you serve them.** That covers the language model, the embedding model and anything that reads scanned pages. Nothing in the system may call a service where a provider runs the model for you.
-2. **The language model is replaceable by configuration.** On the call we'll give you the address of a different model server that speaks the OpenAI-compatible chat API, and ask you to point your system at it. That must be a change to configuration, not to code. How you configure it is up to you; document it.
-3. **You can run it in front of us.** On the call you start the system yourself, on your own setup, and run it live.
+```bash
+# system packages
+sudo apt install -y tesseract-ocr python3.12-venv
+curl -fsSL https://ollama.com/install.sh | sh              # starts the Ollama server on 127.0.0.1:11434
 
-We don't tell you which models to use, how big they should be, what to serve them with, or what hardware to run on. Use what you have. We don't expect you to spend money. If you use compute that isn't your own machine, you still serve the models on it yourself, and MODELS.md says what it would take to rely on it and what you would do without it.
+# models (open weights, served locally)
+ollama pull qwen3:4b-instruct
+ollama pull nomic-embed-text
+ollama create qwen3-4b-instruct-16k -f serving/Modelfile.qwen3-4b-instruct-16k
 
-## Stack
+# python
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env                                       # model server settings live here
+```
 
-- **Preferred:** Python. If you choose something else, explain why in DECISIONS.md.
-- **Libraries and frameworks:** your choice, including agent frameworks. You must be able to explain what any framework does on your behalf.
-- **Storage:** your choice, as long as you run it yourself with nothing to sign up for.
-- **Interface:** a local web chat interface (Task 3) plus a command line. Any user-interface library or frontend you like. We don't score how it looks.
+Optional NVIDIA GPU: install the driver *and* the kernel module for the running kernel
+(`sudo apt install linux-modules-nvidia-595-open-$(uname -r)`), then `sudo systemctl restart ollama`. Works without it
+(CPU only, ~2-3× slower prompts).
 
-## Hard requirements
+## Commands
 
-- **No third-party services at run time:** no hosted models, no hosted vector stores, no hosted parsing or text-recognition services, no hosted tracing or analytics. Everything the system talks to, the chat interface included, is something you started.
-- **From a fresh clone, your README gets us running:** the setup steps, how to get and serve the models, and one command for each of these:
-  - parse the files in `data/`
-  - ask a question
-  - run the task on one solicitation and produce the PDF
-  - run your evals
-  - start the chat interface, and the address to open it at
-- **Every run leaves a trace on disk,** for questions and for the task: one record per step, in order, as JSON Lines. Add any fields you like, but every record has at least these:
+| What | Command |
+|---|---|
+| Parse `data/` (+ build the search index) | `python -m qr parse` → `parsed/chunks.jsonl`, `parsed/parse_report.md` |
+| Ask a question | `python -m qr ask "When are quotes due on FA460026Q0077?"` (add `--sol <folder>` to limit scope) |
+| Run the task on one solicitation (+ PDF) | `python -m qr task FA460026Q0077` → `outputs/FA460026Q0077/task.pdf` (no argument = all 8) |
+| Run the evals | `python -m qr eval` (QA cases) and `python -m qr eval-task` (task scores vs hand-written expectations) |
+| Start the chat interface | `python -m qr ui` → open **http://localhost:8501** |
+| Parse regression tests | `pytest -q tests/` |
 
-  | Field | What |
-  |---|---|
-  | `run_id` | The same for every step of one run |
-  | `step` | 1, 2, 3… in the order things happened |
-  | `parent_step` | The step that caused this one, or null |
-  | `kind` | For example `retrieval`, `model_call`, `tool_call`, `validation`, `error`, `final` |
-  | `tool` | The tool's name, or null |
-  | `input` | The arguments, the query, or the prompt sent |
-  | `output` | What came back (shorten long results, and say where the full result is kept) |
-  | `latency_ms` | How long the step took |
-  | `tokens_in`, `tokens_out` | For model calls; null otherwise |
-  | `model` | Which model served the step, for model calls |
-  | `prompt_version` | Which version of your prompts was used |
-  | `error` | The error, or null |
+Every question and task writes `runs/<run_id>/trace.jsonl` (one JSON record per step with `run_id, step, parent_step,
+kind, tool, input, output, latency_ms, tokens_in, tokens_out, model, prompt_version, error`), plus `meta.json`,
+`result.json` and full copies of long step inputs/outputs in `runs/<run_id>/full/`.
 
-  Keys and secrets never go into a trace.
-- **Your README states** your hardware (memory, and GPU with its memory if any), each model with its size and format, what serves it, and how long a full parse and one task run took.
+## Use a different model server
 
-## Advice
+Edit `.env` only — no code change:
 
-- Parse once and keep the results. Don't re-parse on every question.
-- Measure before you decide. "It felt slow" and "it seemed worse" aren't reasons.
-- Before you submit, clone your repository into a new folder and follow your own README.
+```
+LLM_BASE_URL=http://<host>:<port>/v1
+LLM_API_KEY=<key>
+LLM_MODEL=<model name on that server>
+```
+
+Embeddings and OCR stay as built (`EMBED_*` settings point at the local Ollama).
+
+## What is in the repo
+
+| Path | Contents |
+|---|---|
+| `qr/` | the system: `parse/`, `retrieve/`, `agent/` (qa, task, loop, tools, citations, pdf), `evals/`, `ui/`, `cli.py` |
+| `parsed/` | parse output, parse report, search index |
+| `outputs/<sol>/` | latest task output (`task.json`, `task.pdf`) per solicitation |
+| `runs/` | every run's trace, metadata and result (questions behind the evals, task runs) |
+| `evals/cases/` | QA cases and hand-written task expectations; `evals/results/` scored runs; `evals/feedback/` UI corrections |
+| `bench/` | raw benchmark logs and notes behind MODELS.md |
+| `screenshots/` | the interface |

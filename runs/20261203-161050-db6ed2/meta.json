@@ -1,0 +1,16 @@
+{
+ "run_id": "20261203-161050-db6ed2",
+ "run_type": "task",
+ "started": "2026-12-03T16:10:50-0600",
+ "prompt_version": "task-v4",
+ "status": "running",
+ "solicitation": "140A2326Q0259",
+ "model": "qwen3-4b-instruct-16k",
+ "server": "http://localhost:11434/v1",
+ "llm": {
+  "base_url": "http://localhost:11434/v1",
+  "model": "qwen3-4b-instruct-16k",
+  "temperature": 0.2,
+  "max_tokens": 600
+ }
+}

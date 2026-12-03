@@ -1,0 +1,26 @@
+{
+ "run_id": "20261203-151708-251b60",
+ "run_type": "task",
+ "started": "2026-12-03T15:17:08-0600",
+ "prompt_version": "task-v4",
+ "status": "stopped_at_limit",
+ "solicitation": "FA460026Q0077",
+ "model": "qwen3-4b-instruct-16k",
+ "server": "http://localhost:11434/v1",
+ "llm": {
+  "base_url": "http://localhost:11434/v1",
+  "model": "qwen3-4b-instruct-16k",
+  "temperature": 0.2,
+  "max_tokens": 600
+ },
+ "reason": "step limit 20 reached",
+ "seconds": 1560.3,
+ "finished": "2026-12-03T15:43:08-0600",
+ "steps": 43,
+ "tokens_in": 95249,
+ "tokens_out": 2786,
+ "tool_errors": 0,
+ "repeated_calls": 0,
+ "model_calls": 20,
+ "tool_calls": 11
+}

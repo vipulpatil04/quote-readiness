@@ -1,0 +1,286 @@
+{
+ "solicitation": "FA460026Q0077",
+ "run_id": "20261203-143944-72e66b",
+ "status": "error",
+ "reason": "model server error: APITimeoutError: Request timed out.",
+ "model": "qwen3-4b-instruct-16k",
+ "server": "http://localhost:11434/v1",
+ "prompt_version": "task-v3",
+ "seconds": 2233.0,
+ "intake": {
+  "solicitation_number": {
+   "value": "FA460026Q0077",
+   "sources": [
+    {
+     "file": "notice.json",
+     "location": "field solicitation_number",
+     "quote": "solicitation_number: FA460026Q0077",
+     "chunk_id": "588becaefb527c70",
+     "match": "exact"
+    }
+   ],
+   "note": null,
+   "replaced": null,
+   "failed_citations": [],
+   "revised": false
+  },
+  "title": {
+   "value": "Spectrum Analyzer",
+   "sources": [
+    {
+     "file": "notice.json",
+     "location": "field title",
+     "quote": "title: Spectrum Analyzer",
+     "chunk_id": "012867c9fe1fce9c",
+     "match": "exact"
+    }
+   ],
+   "note": null,
+   "replaced": null,
+   "failed_citations": [],
+   "revised": false
+  },
+  "notice_type": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "agency": {
+   "value": "Department of the Air Force",
+   "sources": [
+    {
+     "file": "attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+     "location": "p. 22, section 'FA460026Q00770002'",
+     "quote": "The issuing agency code-",
+     "chunk_id": "b7ee4c74d27e452c",
+     "match": "exact"
+    }
+   ],
+   "note": null,
+   "replaced": null,
+   "failed_citations": [],
+   "revised": false
+  },
+  "office": {
+   "value": "null",
+   "sources": [
+    {
+     "file": "notice.json",
+     "location": "field url",
+     "quote": "url: https://sam.gov/opp/0ab17b3974b6475e9071778c0b8b35a4/view",
+     "chunk_id": "c67fba28a1c4e11b",
+     "match": "exact"
+    }
+   ],
+   "note": null,
+   "replaced": null,
+   "failed_citations": [],
+   "revised": false
+  },
+  "contacts": {
+   "value": [
+    {
+     "email": "joi.harvey.2@us.af.mil",
+     "name": "Joi Harvey",
+     "phone": "4022322371",
+     "role": "primary"
+    },
+    {
+     "email": "tyler.imhoff.1@us.af.mil",
+     "name": "Tyler Imhoff",
+     "phone": "4022946005",
+     "role": "secondary"
+    }
+   ],
+   "sources": [
+    {
+     "file": "notice.json",
+     "location": "field contacts[0]",
+     "quote": "contacts[0]: type=primary; fullName=Joi Harvey; email=joi.harvey.2@us.af.mil; phone=4022322371",
+     "chunk_id": "750ac1c82b9df8a4",
+     "match": "exact"
+    },
+    {
+     "file": "notice.json",
+     "location": "field contacts[1]",
+     "quote": "contacts[1]: type=secondary; fullName=Tyler Imhoff; email=tyler.imhoff.1@us.af.mil; phone=4022946005",
+     "chunk_id": "40afddda8eb3aacc",
+     "match": "exact"
+    }
+   ],
+   "note": null,
+   "replaced": null,
+   "failed_citations": [],
+   "revised": false
+  },
+  "issue_date": {
+   "value": "2026-08-18",
+   "sources": [
+    {
+     "file": "attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+     "location": "p. 22, section 'FA460026Q00770002'",
+     "quote": "Current part number effective date (optional and only if current part number is used).",
+     "chunk_id": "c4493df4090f5676",
+     "match": "exact"
+    }
+   ],
+   "note": null,
+   "replaced": null,
+   "failed_citations": [],
+   "revised": false
+  },
+  "response_deadline": {
+   "value": "2026-08-18T11:00:00-05:00",
+   "sources": [
+    {
+     "file": "notice.json",
+     "location": "field response_deadline",
+     "quote": "response_deadline: 2026-08-18T11:00:00-05:00",
+     "chunk_id": "c6756a3ce99e028d",
+     "match": "exact"
+    }
+   ],
+   "note": null,
+   "replaced": null,
+   "failed_citations": [],
+   "revised": false
+  },
+  "questions_deadline": {
+   "value": "2026-08-18T11:00:00-05:00",
+   "sources": [
+    {
+     "file": "attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+     "location": "p. 1, section 'QUESTIONS DUE DATE AND TIME'",
+     "quote": "All questions concerning this solicitation shall be sent in writing to the Contracting Office by 6 August 2026, 11:00 AM.",
+     "chunk_id": "7bfb3baeb22331be",
+     "match": "exact"
+    }
+   ],
+   "note": null,
+   "replaced": null,
+   "failed_citations": [],
+   "revised": false
+  },
+  "set_aside": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "naics_code": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "size_standard": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "product_service_code": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "place_of_delivery": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "delivery_or_period_of_performance": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "contract_type": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "evaluation_basis": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "brand_requirement": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "submission_method": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "required_submission_documents": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "other_requirements": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "line_items": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "amendments": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "suitable_for_it_reseller": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  }
+ },
+ "conflicts": [],
+ "gaps": [],
+ "questions": [],
+ "stats": {
+  "steps": 25,
+  "tokens_in": 36590,
+  "tokens_out": 1485,
+  "tool_errors": 0,
+  "repeated_calls": 0,
+  "model_calls": 12,
+  "tool_calls": 5,
+  "fields_recorded": 8,
+  "fields_total": 24
+ }
+}

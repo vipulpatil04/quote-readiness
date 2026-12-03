@@ -27,9 +27,16 @@ source .venv/bin/activate              # Python 3.12; deps in requirements.txt; 
 python -m qr parse                     # data/ -> parsed/chunks.jsonl + parsed/parse_report.{json,md} (~2 min, 6 workers)
 python -m qr parse --only FA460026Q0077 --no-verify   # one solicitation, skip OCR spot check
 pytest -q tests/test_parse.py          # parse regression checks (hand-verified facts); single test: -k bom
+python -m qr ask "question" [--sol FOLDER]        # QA with citations -> runs/<run_id>/
+python -m qr task [FOLDER ...] [--repeat N]       # quote-readiness package -> outputs/<sol>/task.{json,pdf}
+python -m qr eval [--only E1 E2]                  # QA eval -> evals/results/<stamp>_qa_examples/
+python -m qr eval-task                            # task scores vs evals/cases/task_expected/, spread, completion
+python -m qr ui                                   # Streamlit at http://localhost:8501
 ```
 
-Still to add (README must give one command each): ask a question, run the task + PDF, run evals, start the UI.
+Model calls are slow on this laptop (~15-60 s per turn; a task run ~15-30 min): run batches in the background and
+never start a second model job while one runs (Ollama queues them). Kill processes by PID, not `pkill -f` (it matches
+the calling shell). Bump `PROMPT_VERSION` (qa) / `TASK_PROMPT_VERSION` (task) whenever prompts or loop constraints change.
 
 ## Architecture
 

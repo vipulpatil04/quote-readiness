@@ -1,0 +1,194 @@
+{
+ "solicitation": "FA460026Q0077",
+ "run_id": "20261203-124605-d95918",
+ "status": "error",
+ "reason": "model server error: InternalServerError: Error code: 500 - llama-server returned invalid tool call arguments for \"record_fields\": unexpected end of JSON input",
+ "model": "qwen3-4b-instruct-16k",
+ "server": "http://localhost:11434/v1",
+ "prompt_version": "task-v2",
+ "seconds": 836.6,
+ "intake": {
+  "solicitation_number": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "title": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "notice_type": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "agency": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "office": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "contacts": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "issue_date": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "response_deadline": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "questions_deadline": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "set_aside": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "naics_code": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "size_standard": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "product_service_code": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "place_of_delivery": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "delivery_or_period_of_performance": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "contract_type": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "evaluation_basis": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "brand_requirement": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "submission_method": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "required_submission_documents": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "other_requirements": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "line_items": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "amendments": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "suitable_for_it_reseller": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  }
+ },
+ "conflicts": [],
+ "gaps": [],
+ "questions": [],
+ "stats": {
+  "steps": 7,
+  "tokens_in": 4689,
+  "tokens_out": 32,
+  "tool_errors": 0,
+  "repeated_calls": 0,
+  "model_calls": 3,
+  "tool_calls": 2,
+  "fields_recorded": 0,
+  "fields_total": 24
+ }
+}

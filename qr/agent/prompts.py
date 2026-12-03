@@ -1,6 +1,8 @@
 """Prompts are versioned; every trace record carries PROMPT_VERSION so eval changes can be tied to prompt changes."""
 
-PROMPT_VERSION = "qa-v1"
+PROMPT_VERSION = "qa-v3"
+# qa-v2: forced JSON finalize when the model replies without a tool call or hits the step limit;
+#        initial search scoped to the solicitation named in the question
 
 QA_SYSTEM = """You answer questions about US government solicitation packages for an IT reseller's sales reps.
 
@@ -28,6 +30,11 @@ REWRITE_SYSTEM = """Rewrite the user's latest question so it can be understood w
 Reply with JSON only: {"question": "..."}"""
 
 NUDGE_FINAL = "You must finish by calling the final_answer tool (with citations, or found=false)."
+
+FINALIZE_JSON = """Stop searching now ({why}). Give your final answer using only the tool results above.
+Reply with JSON only, in exactly this shape:
+{{"answer": "short answer for a sales rep", "found": true, "citations": [{{"chunk_id": "<chunk_id from a <doc> tag>", "quote": "<text copied exactly from that chunk>"}}]}}
+If the tool results do not contain the answer, use "found": false and say in "answer" what you searched for."""
 
 CITATION_RETRY = """Your citations could not be verified: {problems}
 Each quote must be copied exactly from the text of the cited chunk_id, and the chunk must come from your tool results. Call final_answer again with corrected citations, or with found=false."""

@@ -1,0 +1,337 @@
+{
+ "solicitation": "7571TE26Q00072",
+ "run_id": "20261203-154308-b56946",
+ "status": "error",
+ "reason": "model server error: APITimeoutError: Request timed out.",
+ "model": "qwen3-4b-instruct-16k",
+ "server": "http://localhost:11434/v1",
+ "prompt_version": "task-v4",
+ "seconds": 1661.7,
+ "intake": {
+  "solicitation_number": {
+   "value": "7571TE26Q00072",
+   "sources": [
+    {
+     "file": "notice.json",
+     "location": "field solicitation_number",
+     "quote": "solicitation_number: 7571TE26Q00072",
+     "chunk_id": "d3accb0427117d68",
+     "match": "exact"
+    }
+   ],
+   "note": null,
+   "replaced": null,
+   "failed_citations": [],
+   "revised": false
+  },
+  "title": {
+   "value": "IHS- Cisco Network Hardware and Software",
+   "sources": [
+    {
+     "file": "notice.json",
+     "location": "field title",
+     "quote": "title: IHS- Cisco Network Hardware and Software",
+     "chunk_id": "f4d2e957849eb120",
+     "match": "exact"
+    }
+   ],
+   "note": null,
+   "replaced": null,
+   "failed_citations": [],
+   "revised": false
+  },
+  "notice_type": {
+   "value": "combined synopsis/solicitation",
+   "sources": [
+    {
+     "file": "notice.json",
+     "location": "field notice_type",
+     "quote": "notice_type: Combined Synopsis/Solicitation",
+     "chunk_id": "486f4c04bc5add82",
+     "match": "exact"
+    }
+   ],
+   "note": null,
+   "replaced": null,
+   "failed_citations": [],
+   "revised": false
+  },
+  "agency": {
+   "value": "Indian Health Service (IHS)",
+   "sources": [
+    {
+     "file": "attachments/SOW Cisco Network Hardware and Software.pdf",
+     "location": "p. 1",
+     "quote": "The Indian Health Service (IHS) is responsible for providing federal health services to American Indians and Alaska Natives.",
+     "chunk_id": "410a7cbb70da9da1",
+     "match": "exact"
+    }
+   ],
+   "note": null,
+   "replaced": null,
+   "failed_citations": [],
+   "revised": false
+  },
+  "office": {
+   "value": "null",
+   "sources": [
+    {
+     "file": "attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+     "location": "p. 3, section '52.204-7'",
+     "quote": "52.204-7 System for Award Management—Registration, with Alternate I Statute",
+     "chunk_id": "c4a786362e1e7a12",
+     "match": "exact"
+    }
+   ],
+   "note": null,
+   "replaced": null,
+   "failed_citations": [],
+   "revised": false
+  },
+  "contacts": {
+   "value": "null",
+   "sources": [
+    {
+     "file": "notice.json",
+     "location": "field title",
+     "quote": "title: IHS- Cisco Network Hardware and Software",
+     "chunk_id": "f4d2e957849eb120",
+     "match": "exact"
+    }
+   ],
+   "note": null,
+   "replaced": null,
+   "failed_citations": [],
+   "revised": false
+  },
+  "issue_date": {
+   "value": "2023-10-03",
+   "sources": [
+    {
+     "file": "notice.json",
+     "location": "part 1, field description",
+     "quote": "This is a combined synopsis/solicitation for commercial products prepared in accordance with the FAR Subpart 12.6...",
+     "chunk_id": "64983815a83be1a7",
+     "match": "approximate"
+    }
+   ],
+   "note": null,
+   "replaced": null,
+   "failed_citations": [],
+   "revised": false
+  },
+  "response_deadline": {
+   "value": "2023-11-15T17:00:00-05:00",
+   "sources": [
+    {
+     "file": "attachments/SOW Cisco Network Hardware and Software.pdf",
+     "location": "p. 3, section '10. Post-Award Administration & Performance', table 2, row 2",
+     "quote": "An equipment delivery schedule is created and updated monthly with estimated delivery dates.",
+     "chunk_id": "35d114e184491e79",
+     "match": "exact"
+    }
+   ],
+   "note": null,
+   "replaced": null,
+   "failed_citations": [],
+   "revised": false
+  },
+  "questions_deadline": {
+   "value": "null",
+   "sources": [
+    {
+     "file": "attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+     "location": "p. 1",
+     "quote": "This announcement constitutes the only solicitation; quotes are being requested and a written solicitation will not be issued.",
+     "chunk_id": "e3a3425fa399e06c",
+     "match": "exact"
+    }
+   ],
+   "note": null,
+   "replaced": null,
+   "failed_citations": [],
+   "revised": false
+  },
+  "set_aside": {
+   "value": "none",
+   "sources": [
+    {
+     "file": "attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+     "location": "p. 3, section '52.204-7'",
+     "quote": "Solicitation of Offers from Small Business Concerns and Small Business",
+     "chunk_id": "c4a786362e1e7a12",
+     "match": "exact"
+    }
+   ],
+   "note": null,
+   "replaced": null,
+   "failed_citations": [],
+   "revised": false
+  },
+  "naics_code": {
+   "value": "null",
+   "sources": [
+    {
+     "file": "attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+     "location": "p. 1",
+     "quote": "This is a combined synopsis/solicitation for commercial products prepared in accordance with the FAR Subpart 12.6...",
+     "chunk_id": "e3a3425fa399e06c",
+     "match": "approximate"
+    }
+   ],
+   "note": null,
+   "replaced": null,
+   "failed_citations": [],
+   "revised": false
+  },
+  "size_standard": {
+   "value": "null",
+   "sources": [
+    {
+     "file": "attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+     "location": "p. 3, section '52.204-7'",
+     "quote": "Solicitation of Offers from Small Business Concerns and Small Business",
+     "chunk_id": "c4a786362e1e7a12",
+     "match": "exact"
+    }
+   ],
+   "note": null,
+   "replaced": null,
+   "failed_citations": [],
+   "revised": false
+  },
+  "product_service_code": {
+   "value": "52.222-48",
+   "sources": [
+    {
+     "file": "attachments/Combined Synopsis Cisco Network Hardware and Software.pdf",
+     "location": "p. 1, section '52.222-48 Exemption from Application of the Service Contract Labor Standards for Other'",
+     "quote": "52.222-48 Exemption from Application of the Service Contract Labor Standards for Other",
+     "chunk_id": "b88e44cc118e59e0",
+     "match": "exact"
+    }
+   ],
+   "note": null,
+   "replaced": null,
+   "failed_citations": [],
+   "revised": false
+  },
+  "place_of_delivery": {
+   "value": "IHS locations specified in the Bill of Materials",
+   "sources": [
+    {
+     "file": "attachments/SOW Cisco Network Hardware and Software.pdf",
+     "location": "p. 2, section '8. Equipment Delivery'",
+     "quote": "The equipment shall be delivered to IHS locations specified in the Bill of Materials.",
+     "chunk_id": "d420c8784e826d42",
+     "match": "exact"
+    }
+   ],
+   "note": null,
+   "replaced": null,
+   "failed_citations": [],
+   "revised": false
+  },
+  "delivery_or_period_of_performance": {
+   "value": "An equipment delivery schedule is created and updated monthly with estimated delivery dates; service start date for maintenance and subscription services is approved by IHS for each item",
+   "sources": [
+    {
+     "file": "attachments/SOW Cisco Network Hardware and Software.pdf",
+     "location": "p. 3, section '10. Post-Award Administration & Performance'",
+     "quote": "An equipment delivery schedule is created and updated monthly with estimated delivery dates.",
+     "chunk_id": "028a6849a6a8cd9d",
+     "match": "exact"
+    },
+    {
+     "file": "attachments/SOW Cisco Network Hardware and Software.pdf",
+     "location": "p. 3, section '10. Post-Award Administration & Performance', table 2",
+     "quote": "An equipment delivery schedule is created and updated monthly with estimated delivery dates.",
+     "chunk_id": "44afd9717e0d728e",
+     "match": "exact"
+    }
+   ],
+   "note": null,
+   "replaced": null,
+   "failed_citations": [],
+   "revised": false
+  },
+  "contract_type": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "evaluation_basis": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "brand_requirement": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "submission_method": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "required_submission_documents": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "other_requirements": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "line_items": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "amendments": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  },
+  "suitable_for_it_reseller": {
+   "value": null,
+   "sources": [],
+   "note": "not recorded by the agent (run ended before this field)",
+   "replaced": null,
+   "missing": true
+  }
+ },
+ "conflicts": [],
+ "gaps": [],
+ "questions": [],
+ "stats": {
+  "steps": 29,
+  "tokens_in": 45479,
+  "tokens_out": 1531,
+  "tool_errors": 0,
+  "repeated_calls": 0,
+  "model_calls": 13,
+  "tool_calls": 6,
+  "fields_recorded": 15,
+  "fields_total": 24
+ },
+ "pdf": "runs/20261203-154308-b56946/task.pdf"
+}

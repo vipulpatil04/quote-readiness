@@ -1,0 +1,26 @@
+{
+ "run_id": "20261203-154308-b56946",
+ "run_type": "task",
+ "started": "2026-12-03T15:43:08-0600",
+ "prompt_version": "task-v4",
+ "status": "error",
+ "solicitation": "7571TE26Q00072",
+ "model": "qwen3-4b-instruct-16k",
+ "server": "http://localhost:11434/v1",
+ "llm": {
+  "base_url": "http://localhost:11434/v1",
+  "model": "qwen3-4b-instruct-16k",
+  "temperature": 0.2,
+  "max_tokens": 600
+ },
+ "reason": "model server error: APITimeoutError: Request timed out.",
+ "seconds": 1661.7,
+ "finished": "2026-12-03T16:10:50-0600",
+ "steps": 30,
+ "tokens_in": 45479,
+ "tokens_out": 1531,
+ "tool_errors": 0,
+ "repeated_calls": 0,
+ "model_calls": 13,
+ "tool_calls": 6
+}

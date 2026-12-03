@@ -1,0 +1,97 @@
+{
+ "question": "For the Coast Guard forensic laptops RFQ, what are the minimum RAM, storage capacity and GPU memory an 'or equal' laptop has to have?",
+ "rewritten": null,
+ "scope": "all",
+ "answer": "The minimum requirements for an 'or equal' laptop are: 96 GB RAM (DDR5 SODIMM, dual rank), 24 GB GPU memory (NVIDIA GeForce RTX 5090 Mobile or equivalent), and storage capacity is not specified in the documents.",
+ "citations": [
+  {
+   "chunk_id": "cd179839ec1f4bcd",
+   "quote": "RAM: 96 GB total minimum",
+   "verified": true,
+   "match": "exact",
+   "ratio": 1.0,
+   "solicitation": "70Z02326Q72130001",
+   "file": "attachments/Statement of Requirements.docx",
+   "location": "section '6.0 Salient Characteristics', table 1, row 9",
+   "reason": null,
+   "text": "RAM: 96 GB total minimum",
+   "location_detail": {
+    "section": "6.0 Salient Characteristics",
+    "table": 1,
+    "row": 9
+   },
+   "parse_method": "docx"
+  },
+  {
+   "chunk_id": "f1934c62bb86bf3d",
+   "quote": "GPU Memory: 24 GB minimum",
+   "verified": true,
+   "match": "exact",
+   "ratio": 1.0,
+   "solicitation": "70Z02326Q72130001",
+   "file": "attachments/Statement of Requirements.docx",
+   "location": "section '6.0 Salient Characteristics', table 1, row 8",
+   "reason": null,
+   "text": "GPU Memory: 24 GB minimum",
+   "location_detail": {
+    "section": "6.0 Salient Characteristics",
+    "table": 1,
+    "row": 8
+   },
+   "parse_method": "docx"
+  },
+  {
+   "chunk_id": "96b64e059a369389",
+   "quote": "GPU: NVIDIA GeForce RTX 5090 Mobile or equivalent",
+   "verified": true,
+   "match": "exact",
+   "ratio": 1.0,
+   "solicitation": "70Z02326Q72130001",
+   "file": "attachments/Statement of Requirements.docx",
+   "location": "section '6.0 Salient Characteristics', table 1, row 7",
+   "reason": null,
+   "text": "GPU: NVIDIA GeForce RTX 5090 Mobile or equivalent",
+   "location_detail": {
+    "section": "6.0 Salient Characteristics",
+    "table": 1,
+    "row": 7
+   },
+   "parse_method": "docx"
+  }
+ ],
+ "failed_citations": [],
+ "searched": [
+  {
+   "query": "For the Coast Guard forensic laptops RFQ, what are the minimum RAM, storage capacity and GPU memory an 'or equal' laptop has to have?",
+   "solicitation": "all",
+   "results": 6
+  },
+  {
+   "query": "minimum RAM, storage capacity, GPU memory for forensic laptops or equal",
+   "solicitation": "70Z02326Q72130001",
+   "results": 6
+  },
+  {
+   "query": "minimum RAM and storage capacity for forensic laptops or equal",
+   "solicitation": "70Z02326Q72130001",
+   "results": 6
+  },
+  {
+   "query": "minimum RAM and storage capacity for Puget Systems Clevo X560WNT1-G",
+   "solicitation": "70Z02326Q72130001",
+   "results": 6
+  },
+  {
+   "query": "minimum storage capacity for Puget Systems Clevo X560WNT1-G or equivalent",
+   "solicitation": "70Z02326Q72130001",
+   "results": 6
+  }
+ ],
+ "status": "answered",
+ "decision_reason": "all 3 citations verified against source text (run ended: stopped_at_limit)",
+ "run_id": "20261201-001351-ead10c",
+ "model": "qwen3-4b-instruct-16k",
+ "server": "http://localhost:11434/v1",
+ "prompt_version": "qa-v2",
+ "seconds": 513.4
+}

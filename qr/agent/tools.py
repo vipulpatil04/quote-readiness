@@ -35,6 +35,27 @@ def _as_result(c: dict) -> dict:
             "kind": c["kind"], "text": c["text"]}
 
 
+_SOLNUM = re.compile(r"\b[A-Z0-9]{4,8}\d{2}[A-Z]\d{4,9}\b", re.I)
+
+
+def resolve_solicitation(text: str) -> tuple[str | None, list[str]]:
+    """Map solicitation numbers mentioned in a question to folder names (folder name, or any number that
+    appears in a notice field such as solicitation_number/title/description). Returns (folder or None, numbers)."""
+    idx = get_index()
+    nums = [m.group(0).upper() for m in _SOLNUM.finditer(text)]
+    folders = set()
+    known = {c["solicitation"] for c in idx.chunks}
+    for n in nums:
+        if n in known:
+            folders.add(n)
+            continue
+        for c in idx.chunks:
+            if c["file"] == "notice.json" and n in c["text"].upper():
+                folders.add(c["solicitation"])
+                break
+    return (folders.pop() if len(folders) == 1 else None), nums
+
+
 # ---------------- tool implementations ----------------
 
 def list_solicitations(**_) -> tuple[str, list[dict]]:

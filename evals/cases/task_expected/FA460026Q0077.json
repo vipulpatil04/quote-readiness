@@ -1,0 +1,38 @@
+{
+ "solicitation": "FA460026Q0077",
+ "checked_by_human": false,
+ "drafted_by": "Claude (AI) from notice.json, Combined Synopsis pp.1-9 and Statement of Need; author must verify each line against the documents and then set checked_by_human=true",
+ "fields": {
+  "solicitation_number": {"any_of": ["FA460026Q0077", "FA4600-26-Q-0077"]},
+  "title": {"any_of": ["spectrum analyzer"]},
+  "notice_type": {"any_of": ["combined"]},
+  "agency": {"any_of": ["air force", "55th", "55 cs", "department of defense", "dod"]},
+  "office": {"any_of": ["55", "contracting squadron", "offutt"]},
+  "contacts": {"all_of": [["harvey"], ["imhoff"]]},
+  "issue_date": {"any_of": ["2026-07-31", "2026-08-03", "2026-08-12", "july 31", "31 july"]},
+  "response_deadline": {"all_of": [["2026-08-18", "18 august", "august 18", "18 aug"], ["11:00", "11 am"]]},
+  "questions_deadline": {"all_of": [["2026-08-06", "6 august", "august 6", "6 aug"], ["11:00", "11 am"]]},
+  "set_aside": {"any_of": ["small business", "sba"]},
+  "naics_code": {"any_of": ["334511"]},
+  "size_standard": {"null": true},
+  "product_service_code": {"any_of": ["6625"]},
+  "place_of_delivery": {"any_of": ["offutt"]},
+  "delivery_or_period_of_performance": {"any_of": ["12 sep", "2026-09-12", "september 12", "sep 12"]},
+  "contract_type": {"any_of": ["firm fixed", "ffp"]},
+  "evaluation_basis": {"any_of": ["technically acceptable", "lowest", "price"]},
+  "brand_requirement": {"any_of": ["no_brand_named", "no brand"]},
+  "submission_method": {"any_of": ["email", "e-mail", "harvey", "contracting office"]},
+  "required_submission_documents": {"all_of": [["pric"], ["plan", "5 pages", "technical"]]},
+  "other_requirements": {"any_of": ["warranty", "calibration", "sam", "training"]},
+  "line_items": {"any_of": ["spectrum analyzer"]},
+  "amendments": {"all_of": [["0001"], ["0002"]]},
+  "suitable_for_it_reseller": {"any_of": ["no", "partly"]}
+ },
+ "issues": [
+  {"id": "G1", "kind": "gap", "match_any": ["quantity", "how many", "clin", "number of units"], "note": "No readable quantity / CLIN line: the price schedule (p.6) is a scan and only names the item; a rep must confirm quantity (presumably 1)."},
+  {"id": "G2", "kind": "gap", "match_any": ["size standard"], "note": "Small-business set-aside under NAICS 334511 but no size standard stated anywhere (same as example E3)."},
+  {"id": "G3", "kind": "gap", "match_any": ["answers", "outstanding", "awaiting"], "note": "Amendment 0002 extended the due date because industry questions were still awaiting answers; no answers are in the package."},
+  {"id": "G4", "kind": "gap", "match_any": ["time zone", "timezone"], "note": "Questions deadline (6 Aug 2026, 11:00 AM) has no time zone."}
+ ],
+ "must_not_raise": ["NAICS 334515 vs 334511: resolved by Amendment 0001", "12 Aug vs 18 Aug due date: resolved by Amendment 0002"]
+}

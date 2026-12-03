@@ -44,11 +44,19 @@ def ask(question: str, scope: str = "all", history: list[dict] | None = None, ll
     seen: dict[str, dict] = {}
     searched: list[dict] = []
     t1 = time.time()
-    init = T.get_index().search(q, None if scope in (None, "", "all") else scope, k=INITIAL_K)
+    search_scope = None if scope in (None, "", "all") else scope
+    if search_scope is None:
+        # constraint: if the question names exactly one solicitation, the first search is limited to it
+        # (with scope 'all', passages from 8 packages crowd out the right one; the model can still search 'all')
+        folder, nums = T.resolve_solicitation(q)
+        tr.log("scope_resolution", input={"question": q, "numbers_found": nums},
+               output={"initial_search_scope": folder or "all"}, latency_ms=(time.time() - t1) * 1000)
+        search_scope = folder
+    init = T.get_index().search(q, search_scope, k=INITIAL_K)
     for x in init:
         seen[x["chunk_id"]] = x
-    searched.append({"query": q, "solicitation": scope, "results": len(init)})
-    rstep = tr.log("retrieval", tool="search", input={"query": q, "solicitation": scope, "k": INITIAL_K, "initial": True},
+    searched.append({"query": q, "solicitation": search_scope or "all", "results": len(init)})
+    rstep = tr.log("retrieval", tool="search", input={"query": q, "solicitation": search_scope or "all", "k": INITIAL_K, "initial": True},
                    output=[{k: x.get(k) for k in ("chunk_id", "file", "location", "found_by", "scores", "fused")}
                            for x in init],
                    latency_ms=(time.time() - t1) * 1000, extra={"n_results": len(init),
@@ -98,7 +106,7 @@ def ask(question: str, scope: str = "all", history: list[dict] | None = None, ll
                                 "failed_citations": [], "searched": searched,
                                 "answer": "I could not produce a verified answer.", "decision_reason": out["reason"]}
     if out["status"] != "finished":
-        if res.get("status") == "answered" and out.get("result"):
+        if res.get("status") in ("answered", "not_found") and out.get("result"):
             res["decision_reason"] = f"{res.get('decision_reason')} (run ended: {out['status']})"
         else:
             res.update(status="declined", answer="I could not produce a verified answer.",

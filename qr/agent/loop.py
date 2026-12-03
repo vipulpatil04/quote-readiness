@@ -34,18 +34,13 @@ def run_loop(llm: LLM, tracer, messages: list[dict], tools: list[dict], final_to
         msg_step = resp["step"]
         tcs = resp["tool_calls"]
         if not tcs:
+            # Small models often write the answer as plain text instead of calling the final tool.
+            # Constraint: convert that into a structured JSON final answer and validate it like a tool call.
             messages.append({"role": "assistant", "content": resp["content"] or ""})
-            if nudged >= 1:
-                tracer.log("validation", input="no tool call after nudge", output=resp["content"], parent_step=msg_step,
-                           error="model did not call the final tool")
-                return {"status": "no_final", "result": last_valid,
-                        "reason": "model answered in plain text twice instead of calling the final tool",
-                        "draft": resp["content"]}
-            nudged += 1
-            from .prompts import NUDGE_FINAL
-            messages.append({"role": "user", "content": NUDGE_FINAL})
-            tracer.log("validation", input="no tool call", output="nudged toward final tool", parent_step=msg_step)
-            continue
+            tracer.log("validation", input="model replied without a tool call", output=resp["content"],
+                       parent_step=msg_step, extra={"action": "forced JSON finalize"})
+            return _finalize(llm, tracer, messages, validate, seen, "you replied without calling a tool",
+                             msg_step, "finished_forced", max_retries)
 
         messages.append({"role": "assistant", "content": resp["content"] or "",
                          "tool_calls": [{"id": tc["id"], "type": "function",
@@ -103,8 +98,40 @@ def run_loop(llm: LLM, tracer, messages: list[dict], tools: list[dict], final_to
                        latency_ms=(time.time() - t0) * 1000, parent_step=msg_step, error=err,
                        extra={"n_results": len(results)})
             _tool_msg(messages, tc, text)
-    tracer.log("error", input=f"step limit {max_steps} reached", error="stopped_at_limit")
-    return {"status": "stopped_at_limit", "result": last_valid, "reason": f"no accepted final answer within {max_steps} model turns"}
+    lim = tracer.log("error", input=f"step limit {max_steps} reached", error="stopped_at_limit")
+    out = _finalize(llm, tracer, messages, validate, seen, f"the {max_steps}-turn step limit was reached", lim,
+                    "stopped_at_limit", max_retries)
+    out["reason"] = f"step limit {max_steps} reached; forced final answer: {out.get('reason')}"
+    return out
+
+
+def _finalize(llm, tracer, messages, validate, seen, why: str, parent, status: str, max_retries: int) -> dict:
+    """One JSON-mode call (no tools) that must return {answer, found, citations}; validated like final_answer,
+    with up to max_retries corrections. The run status records that the answer was forced."""
+    from .prompts import FINALIZE_JSON
+    messages = messages + [{"role": "user", "content": FINALIZE_JSON.format(why=why)}]
+    result = None
+    for attempt in range(max_retries + 1):
+        r = llm.chat(messages, tracer=tracer, parent_step=parent, label=f"finalize_json_{attempt+1}", json_mode=True)
+        if r["error"]:
+            tracer.log("error", input="finalize call failed", error=r["error"], parent_step=r.get("step"))
+            return {"status": "error", "result": result, "reason": f"model server error: {r['error']}"}
+        args, perr = parse_args(r["content"])
+        if perr:
+            tracer.log("validation", tool="finalize_json", input=r["content"], parent_step=r["step"], error=perr)
+            messages = messages + [{"role": "assistant", "content": r["content"] or ""},
+                                   {"role": "user", "content": f"That was not valid JSON ({perr}). Reply with JSON only."}]
+            continue
+        ok, result, feedback = validate(args, seen)
+        tracer.log("validation", tool="finalize_json", input=args, output=result, parent_step=r["step"],
+                   error=None if ok else feedback)
+        if ok:
+            break
+        messages = messages + [{"role": "assistant", "content": r["content"] or ""},
+                               {"role": "user", "content": feedback + " Reply with JSON only."}]
+    if result is None:
+        return {"status": "no_final", "result": None, "reason": f"{why}; no valid JSON final answer"}
+    return {"status": status, "result": result, "reason": result.get("decision_reason")}
 
 
 def _tool_msg(messages, tc, content: str):

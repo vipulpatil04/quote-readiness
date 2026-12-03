@@ -18,7 +18,7 @@ import numpy as np
 from ..config import PARSED_DIR, EmbedConfig
 from ..llm import Embedder
 
-INDEX_VERSION = "idx-v1"
+INDEX_VERSION = "idx-v2"
 _TOK = re.compile(r"[a-z0-9]+(?:[.\-/][a-z0-9]+)*")
 
 
@@ -29,6 +29,26 @@ def tokenize(text: str) -> list[str]:
         out.append(t)
         if re.search(r"[.\-/]", t):          # "c8375-e-g2" also indexed as parts
             out += [p for p in re.split(r"[.\-/]", t) if p]
+    return out
+
+
+# Rep vocabulary -> solicitation vocabulary. Found by evals: "where do we send our quote" missed
+# "Quotes must be submitted to ..." (E6). Applied to BM25 query terms only; kept small and explicit.
+SYNONYMS = {
+    "send": ["submit", "submitted", "submission", "email"], "sent": ["submitted"],
+    "due": ["deadline", "submitted", "offers", "closing"], "deadline": ["due", "closing"],
+    "quote": ["quotes", "quotation", "offer", "offers"], "quotes": ["quote", "quotation", "offers"],
+    "mail": ["mailed", "hard", "copy", "copies"], "storage": ["ssd", "drive", "capacity"],
+    "ram": ["memory"], "warranty": ["support", "service"], "buy": ["purchase", "acquisition"],
+    "deliver": ["delivery", "ship", "shipped"], "ship": ["delivery", "deliver"],
+    "questions": ["inquiries", "rfi", "question"], "visit": ["site", "walk"],
+}
+
+
+def expand(tokens: list[str]) -> list[str]:
+    out = list(tokens)
+    for t in tokens:
+        out += SYNONYMS.get(t, [])
     return out
 
 
@@ -119,7 +139,7 @@ class Index:
                         hits.append((n, -len(c["text"]), i))   # more ids matched, then shorter (row > table)
             for r, (n, _, i) in enumerate(sorted(hits, reverse=True)[:pool]):
                 cand.setdefault(i, {})["exact_id"] = {"rank": r + 1, "score": n, "ids": ids}
-        bm = self.bm25.scores(tokenize(query))
+        bm = self.bm25.scores(expand(tokenize(query)))
         bm[~mask] = -1
         for r, i in enumerate(np.argsort(-bm)[:pool]):
             if bm[i] <= 0:
@@ -144,7 +164,8 @@ class Index:
                             "location": c["location_str"], "kind": c["kind"], "method_parse": c["method"],
                             "found_by": sorted(m), "scores": m, "fused": round(rrf, 5), "text": c["text"]})
         results.sort(key=lambda r: -r["fused"])
-        return _diversify(results, k, per_file=max(4, k // 2))
+        # per-file cap only across all solicitations; inside one package it hid answers (E1: 5 of top 6 from one docx)
+        return _diversify(results, k, per_file=max(4, k // 2) if solicitation in (None, "", "all") else k)
 
     def get(self, chunk_id: str) -> dict | None:
         i = self.by_id.get(chunk_id)

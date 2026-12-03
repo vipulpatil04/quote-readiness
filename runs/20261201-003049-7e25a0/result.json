@@ -1,0 +1,89 @@
+{
+ "question": "What is the small business size standard for the Offutt spectrum analyzer set-aside, FA460026Q0077?",
+ "rewritten": null,
+ "scope": "all",
+ "answer": "The documents do not specify the small business size standard for NAICS 334511. The solicitation references the NAICS code and small business set-aside provisions but does not provide the size standard.",
+ "citations": [
+  {
+   "chunk_id": "bcfae82f10c68291",
+   "quote": "naics: [\"334511\"]",
+   "verified": true,
+   "match": "exact",
+   "ratio": 1.0,
+   "solicitation": "FA460026Q0077",
+   "file": "notice.json",
+   "location": "field naics",
+   "reason": null,
+   "text": "naics: [\"334511\"]",
+   "location_detail": {
+    "json_path": "naics"
+   },
+   "parse_method": "json"
+  },
+  {
+   "chunk_id": "8229e095f1cf0770",
+   "quote": "Amendment 0002 (8/12/2026): The purpose of this amendment is to extend the solicitation due date to 18 August 2026 at 11:00 AM CDT due to outstanding questions from the industry still awaiting answers.",
+   "verified": true,
+   "match": "exact",
+   "ratio": 1.0,
+   "solicitation": "FA460026Q0077",
+   "file": "notice.json",
+   "location": "part 1, field description",
+   "reason": null,
+   "text": "Notice description (part 1):\nAmendment 0002 (8/12/2026): The purpose of this amendment is to extend the solicitation due date to 18 August 2026 at 11:00 AM CDT due to outstanding questions from the industry still awaiting answers.\n\nAmendment 0001 (8/3/2026): The purpose of this amendment is to update the NAICS of this solicitation to 334511 to utilize the non-manufacturer rule class waiver for this NAICS.\n\n---\n\nThis is a combined presolicitation/solicitation for a commercial commodity in accordance with the format in Revolutionary Federal Acquisition Regulation Overhaul (RFO) Subpart 12.202(b)(1), as supplemented with additional information included in the notice. This announcement constitutes the only solicitation; quotes are being requested, and a separate solicitation will not be issued.\n\nThe 55th Contracting Squadron has an ongoing requirement to purchase a spectrum analyzer that meets or exceeds the salient characteristics outlined in the Statement of Need.\n\nTotal Small Business Set-Aside under NAICS 334515 - Instrument Manufacturing for Measuring and Testing Electricity and Electrical Signals\n\nQUESTIONS: All questions concerning this solicitation shall be sent in writing to the Contracting Office by 6 August 2026, 11:00 AM. Answers to all questions will be posted via amendment to www.sam.gov as soon as readily available.\n\nQUOTES: All offers must be submitted to the Contracting Office by 12 August 2026, 11:00 AM CDT.",
+   "location_detail": {
+    "json_path": "description",
+    "section": null,
+    "part": "part 1"
+   },
+   "parse_method": "json"
+  },
+  {
+   "chunk_id": "7c4616df3a401d36",
+   "quote": "52.219-6 Notice of Total Small Business Set-Aside. (Deviation 2026-00038) Feb 2026",
+   "verified": true,
+   "match": "exact",
+   "ratio": 1.0,
+   "solicitation": "FA460026Q0077",
+   "file": "attachments/Combined Synopsis and Solicitation - FA460026Q00770002.pdf",
+   "location": "p. 17, section '52.219-6 Notice of Total Small Business Set-Aside. (Deviation 2026-00038) Feb 2026'",
+   "reason": null,
+   "text": "52.219-6 Notice of Total Small Business Set-Aside. (Deviation 2026-00038) Feb 2026\n52.219-8 Utilization of Small Business Concerns. (Deviation 2026-00038) Feb 2026\n52.219-33 Nonmanufacturer Rule. (Deviation 2026-00038) Feb 2026",
+   "location_detail": {
+    "page": 17,
+    "section": "52.219-6 Notice of Total Small Business Set-Aside. (Deviation 2026-00038) Feb 2026"
+   },
+   "parse_method": "ocr"
+  }
+ ],
+ "failed_citations": [],
+ "searched": [
+  {
+   "query": "What is the small business size standard for the Offutt spectrum analyzer set-aside, FA460026Q0077?",
+   "solicitation": "FA460026Q0077",
+   "results": 6
+  },
+  {
+   "query": "small business size standard",
+   "solicitation": "FA460026Q0077",
+   "results": 6
+  },
+  {
+   "query": "small business size standard for NAICS 334511",
+   "solicitation": "FA460026Q0077",
+   "results": 6
+  },
+  {
+   "query": "small business size standard NAICS 334511",
+   "solicitation": "FA460026Q0077",
+   "results": 6
+  }
+ ],
+ "status": "not_found",
+ "decision_reason": "model reported the documents do not contain the answer; searched 4 queries (run ended: finished_forced)",
+ "run_id": "20261201-003049-7e25a0",
+ "model": "qwen3-4b-instruct-16k",
+ "server": "http://localhost:11434/v1",
+ "prompt_version": "qa-v2",
+ "seconds": 41377.4
+}
