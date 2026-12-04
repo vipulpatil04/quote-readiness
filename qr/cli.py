@@ -56,7 +56,7 @@ def main(argv=None):
         print(f"open http://localhost:{a.port}")
         subprocess.run([sys.executable, "-m", "streamlit", "run", str(ROOT / "qr" / "ui" / "app.py"),
                         "--server.port", str(a.port), "--server.address", "127.0.0.1",
-                        "--browser.gatherUsageStats", "false"])
+                        "--browser.gatherUsageStats", "false", "--server.headless", "true"])
         return
     if a.cmd == "task":
         from .agent.task import run_task

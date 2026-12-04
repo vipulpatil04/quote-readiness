@@ -57,6 +57,8 @@ structured outputs and at finishing. Constraints, each visible in the trace:
 | Task: progress line listing unrecorded fields after every tool result | `task.py` | checklist, not a plan: the model still chooses tools and order |
 | Task: older tool results shortened once per gather→record cycle | `task.py` | 16k context; shortening every turn broke the server's prompt cache (25 s → 250 s turns) |
 | A conflict needs two verified sides from different chunks | `task.py` | stops one-sided "conflicts" |
+| Task: if no issue is recorded, the last 4 turns offer only record_issues/search_many/finish, with a reminder of what to compare and the verified sources so far; finish refused once while no issue is recorded | `task.py` (task-v5) | task-v4 runs spent every turn on fields: 0 conflicts on FA460026Q0077 |
+| Task: ≤3 fields per record call, 600 output tokens, cut-off calls and timeouts retried (compact + short call) | `task.py` | task-v2/v3: 795 s calls cut off at the token cap; task-v4: one 300 s timeout ended the 7571TE26Q00072 run |
 
 The model still plans: it chooses which notice fields to trust, what to search for, when to read neighbouring chunks,
 what counts as a conflict and when it is done. Different packages produce different tool sequences (see `runs/`).

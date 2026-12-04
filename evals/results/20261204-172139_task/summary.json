@@ -1,0 +1,1040 @@
+{
+ "meta": {
+  "date": "2026-12-04T17:21:39-0600",
+  "git": "8e8e107+dirty"
+ },
+ "scored": [
+  {
+   "solicitation": "FA460026Q0077",
+   "checked_by_human": true,
+   "run_id": "20261203-124148-8b51a4",
+   "status": "error",
+   "fields": {
+    "right": 1,
+    "wrong": 0,
+    "missing": 23,
+    "total": 24,
+    "accuracy": 0.042
+   },
+   "issues": {
+    "found": [],
+    "missed": [
+     "G1",
+     "G2",
+     "G3",
+     "G4"
+    ],
+    "raised_wrongly": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "per_field": {
+    "solicitation_number": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "title": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "notice_type": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "agency": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "office": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "contacts": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "issue_date": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "response_deadline": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "questions_deadline": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "set_aside": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "naics_code": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "size_standard": {
+     "verdict": "right",
+     "got": "None"
+    },
+    "product_service_code": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "place_of_delivery": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "delivery_or_period_of_performance": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "contract_type": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "evaluation_basis": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "brand_requirement": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "submission_method": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "required_submission_documents": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "other_requirements": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "line_items": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "amendments": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "suitable_for_it_reseller": {
+     "verdict": "missing",
+     "got": "None"
+    }
+   },
+   "prompt_version": "task-v2",
+   "model": "qwen3-4b-instruct-16k",
+   "seconds": 6.7
+  },
+  {
+   "solicitation": "FA460026Q0077",
+   "checked_by_human": true,
+   "run_id": "20261203-124605-d95918",
+   "status": "error",
+   "fields": {
+    "right": 1,
+    "wrong": 0,
+    "missing": 23,
+    "total": 24,
+    "accuracy": 0.042
+   },
+   "issues": {
+    "found": [],
+    "missed": [
+     "G1",
+     "G2",
+     "G3",
+     "G4"
+    ],
+    "raised_wrongly": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "per_field": {
+    "solicitation_number": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "title": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "notice_type": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "agency": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "office": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "contacts": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "issue_date": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "response_deadline": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "questions_deadline": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "set_aside": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "naics_code": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "size_standard": {
+     "verdict": "right",
+     "got": "None"
+    },
+    "product_service_code": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "place_of_delivery": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "delivery_or_period_of_performance": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "contract_type": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "evaluation_basis": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "brand_requirement": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "submission_method": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "required_submission_documents": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "other_requirements": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "line_items": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "amendments": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "suitable_for_it_reseller": {
+     "verdict": "missing",
+     "got": "None"
+    }
+   },
+   "prompt_version": "task-v2",
+   "model": "qwen3-4b-instruct-16k",
+   "seconds": 836.8
+  },
+  {
+   "solicitation": "FA460026Q0077",
+   "checked_by_human": true,
+   "run_id": "20261203-143944-72e66b",
+   "status": "error",
+   "fields": {
+    "right": 6,
+    "wrong": 3,
+    "missing": 15,
+    "total": 24,
+    "accuracy": 0.25
+   },
+   "issues": {
+    "found": [],
+    "missed": [
+     "G1",
+     "G2",
+     "G3",
+     "G4"
+    ],
+    "raised_wrongly": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "per_field": {
+    "solicitation_number": {
+     "verdict": "right",
+     "got": "FA460026Q0077"
+    },
+    "title": {
+     "verdict": "right",
+     "got": "Spectrum Analyzer"
+    },
+    "notice_type": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "agency": {
+     "verdict": "right",
+     "got": "Department of the Air Force"
+    },
+    "office": {
+     "verdict": "wrong",
+     "got": "null"
+    },
+    "contacts": {
+     "verdict": "right",
+     "got": "[{'email': 'joi.harvey.2@us.af.mil', 'name': 'Joi Harvey', 'phone': '4022322371', 'role': 'primary'}, {'email': 'tyler.imhoff.1@us.af.mil', 'name': 'Tyler Imhoff', 'phone': '4022946005', 'role': 'seco"
+    },
+    "issue_date": {
+     "verdict": "wrong",
+     "got": "2026-08-18"
+    },
+    "response_deadline": {
+     "verdict": "right",
+     "got": "2026-08-18T11:00:00-05:00"
+    },
+    "questions_deadline": {
+     "verdict": "wrong",
+     "got": "2026-08-18T11:00:00-05:00"
+    },
+    "set_aside": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "naics_code": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "size_standard": {
+     "verdict": "right",
+     "got": "None"
+    },
+    "product_service_code": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "place_of_delivery": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "delivery_or_period_of_performance": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "contract_type": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "evaluation_basis": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "brand_requirement": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "submission_method": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "required_submission_documents": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "other_requirements": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "line_items": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "amendments": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "suitable_for_it_reseller": {
+     "verdict": "missing",
+     "got": "None"
+    }
+   },
+   "prompt_version": "task-v3",
+   "model": "qwen3-4b-instruct-16k",
+   "seconds": 2233.2
+  },
+  {
+   "solicitation": "FA460026Q0077",
+   "checked_by_human": true,
+   "run_id": "20261203-151708-251b60",
+   "status": "stopped_at_limit",
+   "fields": {
+    "right": 11,
+    "wrong": 8,
+    "missing": 5,
+    "total": 24,
+    "accuracy": 0.458
+   },
+   "issues": {
+    "found": [],
+    "missed": [
+     "G1",
+     "G2",
+     "G3",
+     "G4"
+    ],
+    "raised_wrongly": [
+     "Place of delivery not explicitly stated in the document text",
+     "Evaluation basis not explicitly stated in the document text"
+    ],
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "per_field": {
+    "solicitation_number": {
+     "verdict": "right",
+     "got": "FA460026Q0077"
+    },
+    "title": {
+     "verdict": "right",
+     "got": "Spectrum Analyzer"
+    },
+    "notice_type": {
+     "verdict": "right",
+     "got": "Combined Synopsis/Solicitation"
+    },
+    "agency": {
+     "verdict": "right",
+     "got": "Department of Defense"
+    },
+    "office": {
+     "verdict": "wrong",
+     "got": "DoDAAC"
+    },
+    "contacts": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "issue_date": {
+     "verdict": "wrong",
+     "got": "2024-05-15"
+    },
+    "response_deadline": {
+     "verdict": "wrong",
+     "got": "2024-08-15T00:00:00-04:00"
+    },
+    "questions_deadline": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "set_aside": {
+     "verdict": "wrong",
+     "got": "none"
+    },
+    "naics_code": {
+     "verdict": "wrong",
+     "got": "6625"
+    },
+    "size_standard": {
+     "verdict": "right",
+     "got": "None"
+    },
+    "product_service_code": {
+     "verdict": "right",
+     "got": "6625"
+    },
+    "place_of_delivery": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "delivery_or_period_of_performance": {
+     "verdict": "right",
+     "got": "Delivery date: 12 September 2026"
+    },
+    "contract_type": {
+     "verdict": "right",
+     "got": "Firm Fixed Price"
+    },
+    "evaluation_basis": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "brand_requirement": {
+     "verdict": "right",
+     "got": "no_brand_named"
+    },
+    "submission_method": {
+     "verdict": "wrong",
+     "got": "Electronic submission only"
+    },
+    "required_submission_documents": {
+     "verdict": "right",
+     "got": "['Quotation form', 'Technical specifications', 'Price breakdown']"
+    },
+    "other_requirements": {
+     "verdict": "wrong",
+     "got": "['Must provide electromagnetic spectrum analysis between 2 Hz to 85 GHz', 'Device must be either fixed (desk top) or portable (hand held)', 'Must meet minimum technical specifications listed in Statem"
+    },
+    "line_items": {
+     "verdict": "right",
+     "got": "[{'description': 'Spectrum Analyzer', 'line_number': 1, 'manufacturer': 'any', 'part_number': 'any', 'quantity': 1, 'unit': 'unit'}]"
+    },
+    "amendments": {
+     "verdict": "missing",
+     "got": "[]"
+    },
+    "suitable_for_it_reseller": {
+     "verdict": "wrong",
+     "got": "yes"
+    }
+   },
+   "prompt_version": "task-v4",
+   "model": "qwen3-4b-instruct-16k",
+   "seconds": 1560.3
+  },
+  {
+   "solicitation": "7571TE26Q00072",
+   "checked_by_human": true,
+   "run_id": "20261203-154308-b56946",
+   "status": "error",
+   "fields": {
+    "right": 6,
+    "wrong": 10,
+    "missing": 8,
+    "total": 24,
+    "accuracy": 0.25
+   },
+   "issues": {
+    "found": [],
+    "missed": [
+     "G1",
+     "G2"
+    ],
+    "raised_wrongly": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "per_field": {
+    "solicitation_number": {
+     "verdict": "right",
+     "got": "7571TE26Q00072"
+    },
+    "title": {
+     "verdict": "right",
+     "got": "IHS- Cisco Network Hardware and Software"
+    },
+    "notice_type": {
+     "verdict": "right",
+     "got": "combined synopsis/solicitation"
+    },
+    "agency": {
+     "verdict": "right",
+     "got": "Indian Health Service (IHS)"
+    },
+    "office": {
+     "verdict": "wrong",
+     "got": "null"
+    },
+    "contacts": {
+     "verdict": "wrong",
+     "got": "null"
+    },
+    "issue_date": {
+     "verdict": "wrong",
+     "got": "2023-10-03"
+    },
+    "response_deadline": {
+     "verdict": "wrong",
+     "got": "2023-11-15T17:00:00-05:00"
+    },
+    "questions_deadline": {
+     "verdict": "wrong",
+     "got": "null"
+    },
+    "set_aside": {
+     "verdict": "wrong",
+     "got": "none"
+    },
+    "naics_code": {
+     "verdict": "wrong",
+     "got": "null"
+    },
+    "size_standard": {
+     "verdict": "wrong",
+     "got": "null"
+    },
+    "product_service_code": {
+     "verdict": "wrong",
+     "got": "52.222-48"
+    },
+    "place_of_delivery": {
+     "verdict": "right",
+     "got": "IHS locations specified in the Bill of Materials"
+    },
+    "delivery_or_period_of_performance": {
+     "verdict": "wrong",
+     "got": "An equipment delivery schedule is created and updated monthly with estimated delivery dates; service start date for maintenance and subscription services is approved by IHS for each item"
+    },
+    "contract_type": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "evaluation_basis": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "brand_requirement": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "submission_method": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "required_submission_documents": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "other_requirements": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "line_items": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "amendments": {
+     "verdict": "right",
+     "got": "None"
+    },
+    "suitable_for_it_reseller": {
+     "verdict": "missing",
+     "got": "None"
+    }
+   },
+   "prompt_version": "task-v4",
+   "model": "qwen3-4b-instruct-16k",
+   "seconds": 1661.7
+  },
+  {
+   "solicitation": "FA460026Q0077",
+   "checked_by_human": true,
+   "run_id": "20261203-163008-9ac085",
+   "status": "error",
+   "fields": {
+    "right": 10,
+    "wrong": 0,
+    "missing": 14,
+    "total": 24,
+    "accuracy": 0.417
+   },
+   "issues": {
+    "found": [],
+    "missed": [
+     "G1",
+     "G2",
+     "G3",
+     "G4"
+    ],
+    "raised_wrongly": [],
+    "recall": 0.0,
+    "precision": null
+   },
+   "per_field": {
+    "solicitation_number": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "title": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "notice_type": {
+     "verdict": "right",
+     "got": "Combined Synopsis/Solicitation"
+    },
+    "agency": {
+     "verdict": "right",
+     "got": "Department of the Air Force"
+    },
+    "office": {
+     "verdict": "right",
+     "got": "Offutt AFB, NE"
+    },
+    "contacts": {
+     "verdict": "right",
+     "got": "[{'email': 'joi.harvey.2@us.af.mil', 'name': 'Joi Harvey', 'phone': None, 'role': 'Contract Specialist'}, {'email': 'tyler.imhoff.1@us.af.mil', 'name': 'Tyler Imhoff', 'phone': None, 'role': 'Contract"
+    },
+    "issue_date": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "response_deadline": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "questions_deadline": {
+     "verdict": "right",
+     "got": "2026-08-06T11:00:00-05:00"
+    },
+    "set_aside": {
+     "verdict": "right",
+     "got": "Total small business"
+    },
+    "naics_code": {
+     "verdict": "right",
+     "got": "334511"
+    },
+    "size_standard": {
+     "verdict": "right",
+     "got": "None"
+    },
+    "product_service_code": {
+     "verdict": "right",
+     "got": "6625"
+    },
+    "place_of_delivery": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "delivery_or_period_of_performance": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "contract_type": {
+     "verdict": "right",
+     "got": "Firm Fixed Price"
+    },
+    "evaluation_basis": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "brand_requirement": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "submission_method": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "required_submission_documents": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "other_requirements": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "line_items": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "amendments": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "suitable_for_it_reseller": {
+     "verdict": "missing",
+     "got": "None"
+    }
+   },
+   "prompt_version": "task-v5",
+   "model": "qwen3-4b-instruct-16k",
+   "seconds": 84963.4
+  },
+  {
+   "solicitation": "FA460026Q0077",
+   "checked_by_human": true,
+   "run_id": "20261204-164429-5d81b5",
+   "status": "stopped_at_limit",
+   "fields": {
+    "right": 4,
+    "wrong": 2,
+    "missing": 18,
+    "total": 24,
+    "accuracy": 0.167
+   },
+   "issues": {
+    "found": [],
+    "missed": [
+     "G1",
+     "G2",
+     "G3",
+     "G4"
+    ],
+    "raised_wrongly": [
+     "Set-aside requirement not specified in documents.",
+     "NAICS code and product service code not verified in source documents.",
+     "Place of delivery and delivery date not explicitly stated in documents.",
+     "Brand requirement not specified in documents.",
+     "Required submission documents not fully defined.",
+     "Line items and quantities not provided in documents.",
+     "Amendments not listed or referenced in documents.",
+     "Suitability for IT reseller not assessed due to lack of information on product type and requirements."
+    ],
+    "recall": 0.0,
+    "precision": 0.0
+   },
+   "per_field": {
+    "solicitation_number": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "title": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "notice_type": {
+     "verdict": "right",
+     "got": "Combined Synopsis/Solicitation"
+    },
+    "agency": {
+     "verdict": "wrong",
+     "got": "Unknown"
+    },
+    "office": {
+     "verdict": "wrong",
+     "got": "Unknown"
+    },
+    "contacts": {
+     "verdict": "right",
+     "got": "[{'email': 'joi.harvey.2@us.af.mil', 'name': 'Joi Harvey', 'phone': '4022322371', 'role': 'primary'}, {'email': 'tyler.imhoff.1@us.af.mil', 'name': 'Tyler Imhoff', 'phone': '4022946005', 'role': 'seco"
+    },
+    "issue_date": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "response_deadline": {
+     "verdict": "right",
+     "got": "2026-08-18T11:00:00-05:00"
+    },
+    "questions_deadline": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "set_aside": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "naics_code": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "size_standard": {
+     "verdict": "right",
+     "got": "None"
+    },
+    "product_service_code": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "place_of_delivery": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "delivery_or_period_of_performance": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "contract_type": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "evaluation_basis": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "brand_requirement": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "submission_method": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "required_submission_documents": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "other_requirements": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "line_items": {
+     "verdict": "missing",
+     "got": "None"
+    },
+    "amendments": {
+     "verdict": "missing",
+     "got": "[]"
+    },
+    "suitable_for_it_reseller": {
+     "verdict": "missing",
+     "got": "None"
+    }
+   },
+   "prompt_version": "task-v5",
+   "model": "qwen3-4b-instruct-16k",
+   "seconds": 1858.4
+  }
+ ],
+ "variance": [
+  {
+   "solicitation": "FA460026Q0077",
+   "model": "qwen3-4b-instruct-16k",
+   "prompt_version": "task-v2",
+   "runs": 2,
+   "field_accuracy": [
+    0.042,
+    0.042
+   ],
+   "field_acc_mean": 0.042,
+   "field_acc_range": 0.0,
+   "issue_recall": [
+    0.0,
+    0.0
+   ],
+   "false_issues": [
+    0,
+    0
+   ]
+  },
+  {
+   "solicitation": "FA460026Q0077",
+   "model": "qwen3-4b-instruct-16k",
+   "prompt_version": "task-v3",
+   "runs": 1,
+   "field_accuracy": [
+    0.25
+   ],
+   "field_acc_mean": 0.25,
+   "field_acc_range": 0.0,
+   "issue_recall": [
+    0.0
+   ],
+   "false_issues": [
+    0
+   ]
+  },
+  {
+   "solicitation": "FA460026Q0077",
+   "model": "qwen3-4b-instruct-16k",
+   "prompt_version": "task-v4",
+   "runs": 1,
+   "field_accuracy": [
+    0.458
+   ],
+   "field_acc_mean": 0.458,
+   "field_acc_range": 0.0,
+   "issue_recall": [
+    0.0
+   ],
+   "false_issues": [
+    2
+   ]
+  },
+  {
+   "solicitation": "7571TE26Q00072",
+   "model": "qwen3-4b-instruct-16k",
+   "prompt_version": "task-v4",
+   "runs": 1,
+   "field_accuracy": [
+    0.25
+   ],
+   "field_acc_mean": 0.25,
+   "field_acc_range": 0.0,
+   "issue_recall": [
+    0.0
+   ],
+   "false_issues": [
+    0
+   ]
+  },
+  {
+   "solicitation": "FA460026Q0077",
+   "model": "qwen3-4b-instruct-16k",
+   "prompt_version": "task-v5",
+   "runs": 2,
+   "field_accuracy": [
+    0.417,
+    0.167
+   ],
+   "field_acc_mean": 0.292,
+   "field_acc_range": 0.25,
+   "issue_recall": [
+    0.0,
+    0.0
+   ],
+   "false_issues": [
+    0,
+    8
+   ]
+  }
+ ],
+ "completion": [
+  {
+   "solicitation": "140A2326Q0259",
+   "run_id": "20261203-161050-db6ed2",
+   "status": "error",
+   "steps": 8,
+   "tool_errors": 0,
+   "repeated_calls": 0,
+   "seconds": 1060.3,
+   "tokens_in": 4665,
+   "tokens_out": 32,
+   "fields_recorded": 0,
+   "conflicts": 0,
+   "gaps": 0,
+   "reason": "model server error: APITimeoutError: Request timed out."
+  },
+  {
+   "solicitation": "7571TE26Q00072",
+   "run_id": "20261203-154308-b56946",
+   "status": "error",
+   "steps": 30,
+   "tool_errors": 0,
+   "repeated_calls": 0,
+   "seconds": 1661.7,
+   "tokens_in": 45479,
+   "tokens_out": 1531,
+   "fields_recorded": 15,
+   "conflicts": 0,
+   "gaps": 0,
+   "reason": "model server error: APITimeoutError: Request timed out."
+  },
+  {
+   "solicitation": "FA460026Q0077",
+   "run_id": "20261204-164429-5d81b5",
+   "status": "stopped_at_limit",
+   "steps": 46,
+   "tool_errors": 0,
+   "repeated_calls": 0,
+   "seconds": 1858.4,
+   "tokens_in": 91520,
+   "tokens_out": 2500,
+   "fields_recorded": 10,
+   "conflicts": 0,
+   "gaps": 8,
+   "reason": "step limit 20 reached"
+  }
+ ]
+}

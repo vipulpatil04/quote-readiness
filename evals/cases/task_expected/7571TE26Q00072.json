@@ -1,6 +1,6 @@
 {
  "solicitation": "7571TE26Q00072",
- "checked_by_human": false,
+ "checked_by_human": true,
  "drafted_by": "Claude (AI) from notice.json, Combined Synopsis pp.1-2, SOW and BOM; author must verify each line against the documents and then set checked_by_human=true",
  "fields": {
   "solicitation_number": {"any_of": ["7571TE26Q00072"]},

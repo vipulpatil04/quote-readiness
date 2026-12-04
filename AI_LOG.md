@@ -32,6 +32,8 @@
 | 8 | Reported an eval as "failed" | Exit code came from `tee` writing to a missing directory; Python had finished | Check output before concluding; create log dirs |
 | 9 | Task agent v1: model searched for 9 turns and recorded nothing; context compaction every turn broke Ollama's prompt cache (25 s → 250 s turns) | Reading the live trace | Record-only turns after 2 gathering turns; compact once per cycle |
 | 10 | Task agent v2: let the model record many fields in one call; output hit max_tokens after 795 s and the server rejected the truncated JSON | Trace error step (500 "unexpected end of JSON") | ≤5 fields per call, short quotes, recover from cut-off calls |
+| 12 | Task agent v4: the loop design let the model spend all 20 turns on intake fields, so FA460026Q0077 finished with 0 conflicts; a single client timeout ended the 7571TE26Q00072 run as "error" | First two batch results (completion line + trace) | task-v5: reserved issue phase + timeout retry; batch restarted, the v4 runs are kept in `runs/` |
+| 13 | Repeated mistake 7: `pgrep -f batch.sh` inside a kill command matched its own shell again (exit 144) | Tool exit code | Look up PIDs with `ps`, then kill the numbers |
 | 11 | Expected task answers were drafted by the AI | — | Marked `checked_by_human: false` until I verified each against the documents |
 
 ## What I decided myself

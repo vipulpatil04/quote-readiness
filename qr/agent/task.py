@@ -23,7 +23,9 @@ from ..trace import Tracer
 from . import tools as T
 from .citations import verify
 
-TASK_PROMPT_VERSION = "task-v4"
+TASK_PROMPT_VERSION = "task-v5"
+ISSUE_PHASE_TURNS = 4      # task-v4 runs used all turns on fields and reported 0 conflicts: reserve the last turns for issues
+MAX_TIMEOUT_RETRIES = 2    # task-v4 Cisco run died on one 300 s client timeout; compact and retry instead
 TASK_MAX_TOKENS = 600     # task-v3 test: a 20-field record call ran 788 s to the 1200-token cap and was cut off
 MAX_CUTOFF_RETRIES = 3   # tool calls truncated at max_tokens (server returns 500 invalid tool call arguments)
 MAX_GATHER_STREAK = 2      # after this many evidence-gathering turns without recording, only record tools are offered
@@ -200,11 +202,24 @@ def run_task(sol: str, llm: LLM | None = None, max_steps: int = 20, run_id: str 
     calls_done: set[str] = set()
     finish_refused = False
     status, reason = "stopped_at_limit", f"step limit {max_steps} reached"
-    gather_streak = cutoffs = 0
+    gather_streak = cutoffs = timeouts = 0
+    issue_phase_started = finish_no_issues_refused = False
     for turn in range(max_steps):
+        issue_phase = not ws.issues and turn >= max_steps - ISSUE_PHASE_TURNS
         record_only = gather_streak >= MAX_GATHER_STREAK
-        tools = [t for t in TOOLS if t["function"]["name"] in ("record_fields", "record_issues", "finish")] if record_only else TOOLS
-        if record_only:
+        if issue_phase and not issue_phase_started:
+            issue_phase_started = True
+            _compact(messages)
+            messages.append({"role": "user", "content": _issue_prompt(ws)})
+            tr.log("validation", input=f"turn {turn+1} of {max_steps}, no issues recorded",
+                   output="issue phase: only record_issues/search_many/finish offered", extra={"action": "issue_phase"})
+        if issue_phase:
+            tools = [t for t in TOOLS if t["function"]["name"] in ("record_issues", "search_many", "finish")]
+        elif record_only:
+            tools = [t for t in TOOLS if t["function"]["name"] in ("record_fields", "record_issues", "finish")]
+        else:
+            tools = TOOLS
+        if record_only and not issue_phase:
             tr.log("validation", input=f"{gather_streak} gathering turns without recording",
                    output="only record_fields/record_issues/finish offered this turn", extra={"action": "force_record"})
         resp = llm.chat(messages, tools=tools, tracer=tr, label=f"task_turn_{turn+1}" + ("_record_only" if record_only else ""))
@@ -216,6 +231,11 @@ def run_task(sol: str, llm: LLM | None = None, max_steps: int = 20, run_id: str 
                 cutoffs += 1
                 messages.append({"role": "user", "content": "Your last tool call was cut off because it was too long. "
                                  "Record at most 3 fields per call, with quotes of at most 12 words." + ws.progress()})
+                continue
+            if "timed out" in resp["error"].lower() and timeouts < MAX_TIMEOUT_RETRIES:
+                timeouts += 1
+                _compact(messages)
+                messages.append({"role": "user", "content": "Your last reply timed out. Make one short tool call." + ws.progress()})
                 continue
             status, reason = "error", f"model server error: {resp['error']}"
             break
@@ -241,6 +261,12 @@ def run_task(sol: str, llm: LLM | None = None, max_steps: int = 20, run_id: str 
                     txt = ("Not finished: record these fields first (value null with a note if the package does not say): "
                            + ", ".join(ws.missing()))
                     tr.log("validation", tool="finish", input=args, output=txt, parent_step=resp["step"], error="fields missing")
+                    _tool(messages, tc, txt)
+                    continue
+                if not ws.issues and not finish_no_issues_refused:
+                    finish_no_issues_refused = True
+                    txt = _issue_prompt(ws)
+                    tr.log("validation", tool="finish", input=args, output=txt, parent_step=resp["step"], error="no issues recorded")
                     _tool(messages, tc, txt)
                     continue
                 tr.log("validation", tool="finish", input=args, output={"missing": ws.missing()}, parent_step=resp["step"])
@@ -292,6 +318,20 @@ def run_task(sol: str, llm: LLM | None = None, max_steps: int = 20, run_id: str 
     tr.finish(status, result, reason)
     _write_outputs(result, tr)
     return result
+
+
+def _issue_prompt(ws) -> str:
+    """Reminder of the verified sources recorded so far, so conflicts can cite them after older results were shortened."""
+    lines = []
+    for f, v in ws.fields.items():
+        for src in v["sources"][:2]:
+            lines.append(f'- {f} = {str(v["value"])[:80]} | chunk_id {src["chunk_id"]} quote "{src["quote"]}"')
+    return ("Now report conflicts and gaps with record_issues (or finish if there truly are none). Compare the notice with "
+            "the attachments and amendments: dates and times (time zones), quantities and line items, set-aside, NAICS and "
+            "size standard, required forms or documents that are referenced but missing, open questions. A conflict needs "
+            "two sides (chunk_id + exact quote) from different chunks; a gap needs a draft question for the contracting "
+            "officer. Do not report what an amendment already resolved.\nVerified sources recorded so far:\n"
+            + "\n".join(lines[:40]) + ws.progress())
 
 
 def _short_passage(r: dict) -> str:

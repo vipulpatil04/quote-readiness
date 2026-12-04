@@ -1,9 +1,10 @@
-.venv/
-__pycache__
-*.pyc
-.env
-models/
-*.gguf
 cache/
 .claude/
-.claude/
+.env
+*.gguf
+models/
+*.pyc
+__pycache__
+.pytest_cache/
+.venv/
+.vscode/
